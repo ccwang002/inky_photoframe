@@ -1,4 +1,4 @@
-"""Convert a single image to the six colors supported by Spectra 6 panels."""
+"""Prepare images for Inky or convert them to the Spectra 6 palette."""
 
 from __future__ import annotations
 
@@ -9,7 +9,7 @@ from typing import Literal
 
 from PIL import Image, ImageOps
 
-DitherMethod = Literal["floyd-steinberg", "atkinson"]
+DitherMethod = Literal["none", "floyd-steinberg", "atkinson"]
 Orientation = Literal["landscape", "portrait"]
 DisplayMode = Literal["scale", "cut"]
 Size = tuple[int, int]
@@ -122,7 +122,11 @@ def _prepare_for_display(
     return cropped, (0, 0, target_width, target_height)
 
 
-def _nearest_palette_color(red: float, green: float, blue: float) -> tuple[int, int, int]:
+def _nearest_palette_color(
+    red: float,
+    green: float,
+    blue: float,
+) -> tuple[int, int, int]:
     best_color = SPECTRA_6_PALETTE[0]
     best_distance = float("inf")
     for color in SPECTRA_6_PALETTE:
@@ -140,26 +144,29 @@ def _nearest_palette_color(red: float, green: float, blue: float) -> tuple[int, 
 def convert_image(
     image: Image.Image | str | PathLike[str],
     *,
-    dither: DitherMethod = "floyd-steinberg",
+    dither: DitherMethod = "none",
     orientation: Orientation = "landscape",
     display_mode: DisplayMode = "cut",
     target_size: Size = (800, 480),
 ) -> Image.Image:
-    """Return one image converted to Spectra 6 colors with error diffusion.
+    """Prepare an image for Inky, optionally converting it to Spectra 6 colors.
 
     ``image`` may be a Pillow image or a path to an image file. The input is
-    not modified. The returned image is RGB and contains only the six
-    Spectra 6 palette colors. Transparent pixels are composited over white.
+    not modified. The returned image is RGB. Transparent pixels are composited
+    over white. The default ``"none"`` mode preserves full color without
+    custom dithering, for Inky to quantize and dither when displayed. The
+    custom dithering modes return an image containing only the six Spectra 6
+    palette colors.
 
-    ``dither`` selects either ``"floyd-steinberg"`` or ``"atkinson"``.
-    ``orientation`` selects landscape or portrait output. ``display_mode``
-    fits the full image with black padding (``"scale"``) or fills the target
-    and center-crops excess (``"cut"``). ``target_size`` is width, height;
-    portrait orientation swaps them when needed. Resizing happens before
-    dithering.
+    ``dither`` selects ``"none"`` (default), ``"floyd-steinberg"``, or
+    ``"atkinson"``. ``orientation`` selects landscape or portrait output.
+    ``display_mode`` fits the full image with black padding (``"scale"``) or
+    fills the target and center-crops excess (``"cut"``). ``target_size`` is
+    width, height; portrait orientation swaps them when needed. Resizing
+    happens before dithering.
     """
-    if dither not in ("floyd-steinberg", "atkinson"):
-        raise ValueError("dither must be 'floyd-steinberg' or 'atkinson'")
+    if dither not in ("none", "floyd-steinberg", "atkinson"):
+        raise ValueError("dither must be 'none', 'floyd-steinberg', or 'atkinson'")
 
     if isinstance(image, Image.Image):
         rgb_image = _to_rgb(image)
@@ -173,6 +180,9 @@ def convert_image(
         display_mode=display_mode,
         target_size=target_size,
     )
+
+    if dither == "none":
+        return rgb_image
 
     width, height = rgb_image.size
     source = rgb_image.load()

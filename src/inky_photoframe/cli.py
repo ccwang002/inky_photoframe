@@ -10,7 +10,7 @@ from typing import cast
 
 from PIL import Image
 
-from .processing import DitherMethod, DisplayMode, Orientation, Size, convert_image
+from .processing import DisplayMode, DitherMethod, Orientation, Size, convert_image
 
 DEFAULT_CONVERTED_DIRECTORY = Path.home() / "Pictures" / "photoframe" / "converted"
 DISPLAY_TARGET_SIZE: Size = (800, 480)
@@ -26,7 +26,8 @@ def _parse_size(value: str) -> Size:
         width_text, height_text = value.lower().split("x", maxsplit=1)
         width, height = int(width_text), int(height_text)
     except ValueError as error:
-        raise argparse.ArgumentTypeError("size must be written WIDTHxHEIGHT, e.g. 800x480") from error
+        message = "size must be written WIDTHxHEIGHT, e.g. 800x480"
+        raise argparse.ArgumentTypeError(message) from error
     if width <= 0 or height <= 0:
         raise argparse.ArgumentTypeError("size dimensions must be positive")
     return width, height
@@ -57,9 +58,9 @@ def _show_image(image_path: Path, parser: argparse.ArgumentParser) -> None:
             image.load()
             print(f"Loaded image: {image_path.name} ({image.width}x{image.height})")
 
-            from inky.auto import auto
+            from inky.inky_e673 import Inky
 
-            display = auto()
+            display = Inky()
             display.set_image(image)
         print("Refreshing display...")
         display.show()
@@ -163,9 +164,12 @@ def _convert_main(argv: list[str]) -> None:
     parser.add_argument(
         "-d",
         "--dither",
-        choices=("floyd-steinberg", "atkinson"),
-        default="floyd-steinberg",
-        help="error-diffusion method (default: floyd-steinberg)",
+        choices=("none", "floyd-steinberg", "atkinson"),
+        default="none",
+        help=(
+            "dithering method (default: none; Inky applies its built-in "
+            "Floyd-Steinberg dithering when displayed)"
+        ),
     )
     parser.add_argument(
         "--orientation",
