@@ -1,7 +1,7 @@
 [project]
 name = "inky-photoframe"
 version = "0.1.0"
-description = "Add your description here"
+description = "Prepare photos for an Inky Impression Spectra 6 display"
 readme = "README.md"
 authors = [
     { name = "Liang-Bo Wang", email = "me@liang2.tw" }
@@ -9,10 +9,11 @@ authors = [
 requires-python = ">=3.11"
 dependencies = [
     "inky>=2.7.1",
+    "pillow>=11.0.0",
 ]
 
 [project.scripts]
-inky-photoframe = "inky_photoframe:main"
+inky-photoframe = "inky_photoframe.cli:main"
 
 [build-system]
 requires = ["uv_build>=0.13.12,<0.14.0"]
