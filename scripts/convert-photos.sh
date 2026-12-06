@@ -81,7 +81,10 @@ project_dir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 mkdir -p -- "$output_dir"
 output_dir=$(cd -- "$output_dir" && pwd)
 
-mapfile -d '' -t images < <(
+images=()
+while IFS= read -r -d '' image; do
+  images+=("$image")
+done < <(
   find "$input_dir" -maxdepth 1 -type f \
     \( -iname '*.jpg' -o -iname '*.jpeg' \) -print0
 )
