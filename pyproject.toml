@@ -8,7 +8,7 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
-    "inky>=2.7.1",
+    "inky>=2.7.1; sys_platform == 'linux'",
     "pillow>=11.0.0",
 ]
 

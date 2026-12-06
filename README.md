@@ -53,6 +53,8 @@ dtoverlay=spi0-0cs  # For Inky Impression display
 uv sync
 ```
 
+On macOS, `uv sync` installs the image-conversion dependencies but skips the Linux-only Inky hardware driver. Run the `display` command on a Raspberry Pi or other Linux device connected to an Inky display.
+
 
 ## Commands
 
