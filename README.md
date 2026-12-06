@@ -24,91 +24,74 @@ Sources:
 </details>
 
 
-### Tutorial
+### Tutorial and references
 
-- Official guide: <https://github.com/pimoroni/inky/tree/main>
-- Dithering reference: [PhotoPainter E-Ink Spectra 6 converter script](https://github.com/Toon-nooT/PhotoPainter-E-Ink-Spectra-6-image-converter/blob/main/ConvertTo6ColorsForEInkSpectra6.py), which demonstrates Floyd–Steinberg and Atkinson dithering.
+- [Inky's official guide][official-guide]
+- Dithering reference: [Toon-nooT's PhotoPainter E-Ink Spectra 6 converter script](https://github.com/Toon-nooT/PhotoPainter-E-Ink-Spectra-6-image-converter/blob/main/ConvertTo6ColorsForEInkSpectra6.py), which demonstrates Floyd–Steinberg and Atkinson dithering.
+
+[official-guide]: https://github.com/pimoroni/inky
 
 
 ### Raspberry Pi pin configuration
+
+Follow the [official guide][official-guide]:
 
 ```bash
 sudo raspi-config nonint do_i2c 0
 sudo raspi-config nonint do_spi 0
 ```
 
+```text
+# In /boot/firmware/config.txt
+dtoverlay=spi0-0cs  # For Inky Impression display
+```
 
-## Convert an image
 
-Install the project and its dependencies with `uv sync`, then convert one image:
+### Install this project
 
 ```bash
-uv run inky-photoframe convert photo.jpg
+uv sync
 ```
 
-This writes `photo_optimized.png` next to the input using landscape orientation (800x480), cut mode, and Floyd–Steinberg dithering by default. Cut mode fills the target and center-crops; scale mode preserves the full image and pads to the target dimensions in black. Resizing happens before dithering.
 
-Choose portrait orientation, cut mode, Atkinson dithering, or a different target size with:
+## Commands
+
+The project implements three main commands via `inky-photoframe [command]`:
+
+- `convert`: Convert a single image for the Inky display.
+- `display`: Display a converted image on the Inky display.
+- `slideshow`: Randomly display a converted image from a given folder.
+
+
+### Convert one image by `inky-photoframe convert`
 
 ```bash
-uv run inky-photoframe convert photo.jpg --orientation portrait --size 800x480 --dither atkinson --output photo-atkinson.png
+uv run inky-photoframe convert photo.jpg -o photo_optimized.png
 ```
 
-Portrait orientation swaps the target dimensions, so the example produces a 480x800 image. The CLI warns when an original dimension is below the target or when scale mode needs more than 40% black padding.
+This command prepares the given image at the target dimension (800x480). By default, it keeps the image in full color without custom dithering; Inky then quantizes it using its built-in implementation of Floyd–Steinberg dithering when displayed.
 
-The Python function accepts one image path or a Pillow image and returns a Pillow RGB image using the six Spectra 6 colors:
+Common parameters:
 
-```python
-from inky_photoframe import convert_image
+- `--dither`: Select the dithering method (`none`, `floyd-steinberg`, or `atkinson`).
+  - `none` (default) skips custom dithering during conversion and uses Inky's built-in Floyd–Steinberg dithering at display time.
+  - `floyd-steinberg` applies the [Floyd–Steinberg dithering algorithm][floyd-steinberg] during conversion.
+  - `atkinson` applies the [Atkinson dithering algorithm][atkinson].
+- `--orientation`: Set the image orientation (`landscape` or `portrait`).
+- `--size`: Specify the target size in WIDTHxHEIGHT format, e.g., `800x480`.
+- `--mode`: Choose the resizing mode (`cut` or `scale`).
+  Cut mode fills the target and center-crops;
+  scale mode preserves the full image and pads to the target dimensions in black.
+- `--output` or `-o`: Define the output file path.
 
-converted = convert_image(
-    "photo.jpg",
-    dither="atkinson",
-    orientation="portrait",
-    target_size=(800, 480),
-)
-converted.save("photo-atkinson.png")
-```
+The command will produce a warning when an original dimension is below the target or when scale mode needs more than 40% black padding.
+The corresponding Python function is `convert_image()`.
 
-### Batch convert photos
-
-Use the batch script to convert JPG/JPEG files in the default photo folders. It skips outputs that already exist and runs two conversions at a time by default:
-
-```bash
-./scripts/convert-photos.sh
-```
-
-Set the maximum number of concurrent jobs with `--jobs` (or `-j`), and optionally override either folder:
-
-```bash
-./scripts/convert-photos.sh --jobs 4 \
-  --input-dir ~/Pictures/photoframe/original \
-  --output-dir ~/Pictures/photoframe/converted
-```
-
-### Schedule the batch conversion
-
-The user timer runs the batch script every day at 2:00 a.m. local time. From the project root, install and enable it with:
-
-```bash
-mkdir -p ~/.config/systemd/user
-install -m 0644 scripts/systemd/batch-process-photoframe-photos.service ~/.config/systemd/user/
-install -m 0644 scripts/systemd/batch-process-photoframe-photos.timer ~/.config/systemd/user/
-systemctl --user daemon-reload
-systemctl --user enable --now batch-process-photoframe-photos.timer
-```
-
-These units expect the project at `~/Documents/Projects/inky_photoframe`; update `WorkingDirectory` and `ExecStart` in the service unit if your checkout is elsewhere. Check the timer and its next run with:
-
-```bash
-systemctl --user status batch-process-photoframe-photos.timer
-systemctl --user list-timers batch-process-photoframe-photos.timer
-```
-
-Run the service immediately with `systemctl --user start batch-process-photoframe-photos.service`, view its logs with `journalctl --user -u batch-process-photoframe-photos.service`, or stop the schedule with `systemctl --user disable --now batch-process-photoframe-photos.timer`. The unit files are in `scripts/systemd/`.
+[floyd-steinberg]: https://en.wikipedia.org/wiki/Floyd%E2%80%93Steinberg_dithering
+[atkinson]: https://en.wikipedia.org/wiki/Atkinson_dithering
 
 
-## Display a converted image
+### Display a converted image by `inky-photoframe display`
 
 Show a specific PNG on the connected Inky display. The image must be provided:
 
@@ -119,31 +102,70 @@ uv run inky-photoframe display ~/Pictures/photoframe/converted/photo_optimized.p
 The CLI reports when it loads the image, starts the refresh, and finishes the refresh.
 
 
-## Slideshow
+### Randomly display photos from a folder by `inky-photoframe slideshow`
 
-Randomly display a PNG from `~/Pictures/photoframe/converted`, or provide another folder:
+Randomly display one image from the given folder:
 
 ```bash
-uv run inky-photoframe slideshow
 uv run inky-photoframe slideshow ~/Pictures/photoframe/converted
 ```
 
-The slideshow only considers PNGs whose width and height are each within 20% of 800×480. It prints the number of valid PNGs, the number that match the size range, and its selection. Pass `--random-seed` to make the selection repeatable for the same folder contents:
+The slideshow only considers PNGs whose width and height are each within 20% of 800×480.
+Pass `--random-seed` to make the selection repeatable for the same folder contents.
+For example
 
 ```bash
 uv run inky-photoframe slideshow ~/Pictures/photoframe/converted --random-seed 42
 ```
 
-### Schedule the slideshow
 
-Install and enable the user timer to display a random image at each half-hour mark:
+## Batch operations
+
+
+To convert multiple photos at once, use the batch script provided at `./scripts/convert-photos.sh`:
 
 ```bash
-mkdir -p ~/.config/systemd/user
+./scripts/convert-photos.sh --jobs 4 \
+  --input-dir ~/Pictures/photoframe/original \
+  --output-dir ~/Pictures/photoframe/converted
+```
+
+Images that have already been converted will be skipped.
+
+
+### Schedule the batch conversion using systemd
+
+To automatically schedule the batch conversion, create a systemd service and timer `batch-process-photoframe-photos` as described below.
+
+An example systemd service and timer script for the batch conversion is provided under `scripts/systemd`.
+These units expect the project at `~/Documents/Projects/inky_photoframe`.
+Update `WorkingDirectory` and `ExecStart` in the service unit if your checkout is elsewhere.
+Install them by:
+
+```bash
+mkdir -p ~/.config/systemd/user  # or $XDG_CONFIG_HOME/systemd/user
+
+install -m 0644 scripts/systemd/batch-process-photoframe-photos.service ~/.config/systemd/user/
+install -m 0644 scripts/systemd/batch-process-photoframe-photos.timer ~/.config/systemd/user/
+systemctl --user daemon-reload
+
+# Enable the timer and start the conversion immediately
+systemctl --user enable --now batch-process-photoframe-photos.timer
+```
+
+The user timer runs the batch script every day at 2:00 a.m. local time.
+
+
+### Schedule the slideshow using systemd
+
+The slideshow can also be scheduled using a user systemd timer & service `refresh-photoframe-slideshow`.
+The example below displays a new image randomly every 30 minutes.
+
+```bash
 install -m 0644 scripts/systemd/refresh-photoframe-slideshow.service ~/.config/systemd/user/
 install -m 0644 scripts/systemd/refresh-photoframe-slideshow.timer ~/.config/systemd/user/
 systemctl --user daemon-reload
 systemctl --user enable --now refresh-photoframe-slideshow.timer
 ```
 
-Check its next run with `systemctl --user list-timers refresh-photoframe-slideshow.timer`, view refresh logs with `journalctl --user -u refresh-photoframe-slideshow.service`, or stop the schedule with `systemctl --user disable --now refresh-photoframe-slideshow.timer`. The unit expects the project at `~/Documents/Projects/inky_photoframe`.
+The systemd unit expects the project at `~/Documents/Projects/inky_photoframe` and converted images under `~/Pictures/photoframe/converted`.
