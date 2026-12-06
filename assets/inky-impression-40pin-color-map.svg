@@ -1,0 +1,2439 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="820" viewBox="0 0 20000 8200" role="img" aria-labelledby="title desc">
+<title id="title">Raspberry Pi 5 GPIO pinout with rainbow cable colors</title>
+<desc id="desc">A clean Raspberry Pi 5 board drawing with only USB and Ethernet port labels, paired with a 40-pin function chart. Each row lists function, wire color, pin number and adjacent pin number, wire color, function. The cable colors repeat every ten pins: white, black, purple, gray, green, blue, orange, yellow, brown, red.</desc>
+<metadata>Board artwork adapted from Efa, “RaspberryPi 5B 28-08-2024.svg,” Wikimedia Commons, CC BY-SA 4.0 (https://commons.wikimedia.org/wiki/File:RaspberryPi_5B_28-08-2024.svg). GPIO function labels follow pinout.xyz and the supplied “Raspberry Pi GPIO pinout (40-pin header).svg” by Philipp Schweizer / Raspberry-tips-projekte, Wikimedia Commons, CC BY 4.0 (https://commons.wikimedia.org/wiki/File:Raspberry_Pi_GPIO_pinout_(40-pin_header).svg). Board labels were removed except USB and Ethernet; GPIO pads were recolored to the specified cable order. This adaptation is shared under CC BY-SA 4.0.</metadata>
+<defs><style>
+ text { font-family: Arial, Helvetica, sans-serif; }
+ .panel-title { font-family: Arial, Helvetica, sans-serif; font-size: 235px; font-weight: 750; fill: #111111; }
+ .panel-subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 115px; fill: #111111; }
+ .column-label { font-family: Arial, Helvetica, sans-serif; font-size: 100px; font-weight: 750; letter-spacing: 3px; fill: #111111; }
+ .function { font-family: Arial, Helvetica, sans-serif; font-size: 112px; font-weight: 620; fill: #111111; }
+ .chart-color { font-family: Arial, Helvetica, sans-serif; font-size: 112px; font-weight: 750; }
+ .chart-number { font-family: Arial, Helvetica, sans-serif; font-size: 82px; font-weight: 800; fill: #111111; stroke: #ffffff; stroke-width: 18px; paint-order: stroke; stroke-linejoin: round; }
+ .source-note { font-family: Arial, Helvetica, sans-serif; font-size: 70px; fill: #111111; }
+</style></defs>
+<svg x="0" y="200" width="10600" height="7600" viewBox="0 0 10600 7600" preserveAspectRatio="xMidYMid meet" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xml:space="preserve">
+<defs id="defs93">
+  </defs>
+ <defs id="defs134">
+  </defs>
+ <defs id="defs241">
+  </defs>
+ <defs id="defs346">
+  </defs>
+ <defs id="defs385">
+  </defs>
+ 
+ <g id="DrawingGroup_1" style="visibility:visible" transform="translate(-6203,-3998)">
+   <g id="g477">
+    <rect fill="none" stroke="none" x="7209" y="5002" width="8492" height="5599" id="rect475" />
+   </g>
+   <g id="g482">
+    <path fill="#007826" stroke="none" d="m 7209,10336 c 0,-173 0,-4757 0,-4975 0,-358 255,-358 519,-358 370,0 7415,0 7720,0 242,0 259,128 250,308 0,145 0,4699 0,4896 0,273 -16,393 -255,393 0,0 -6399,0 -7950,0 -190,0 -284,-129 -284,-264 z" id="path479" />
+    <path fill="none" stroke="#000000" id="Drawing_8_0" stroke-width="15" stroke-linejoin="round" d="m 7209,10336 c 0,-173 0,-4757 0,-4975 0,-358 255,-358 519,-358 370,0 7415,0 7720,0 242,0 259,128 250,308 0,145 0,4699 0,4896 0,273 -16,393 -255,393 0,0 -6399,0 -7950,0 -190,0 -284,-129 -284,-264 z" />
+   </g>
+   <g id="DrawingGroup_2">
+    <g id="g488">
+     <path fill="#0066cc" stroke="none" d="m 15196,8400 h -886 V 7060 h 1770 v 1340 z" id="path484" />
+     <rect fill="none" stroke="none" x="14310" y="7060" width="1771" height="1341" id="rect486" />
+    </g>
+    <g id="g491">
+     <path fill="none" stroke="#000000" id="Drawing_10_0" stroke-width="23" stroke-linejoin="round" d="m 15196,8400 h -886 V 7060 h 1770 v 1340 z" />
+    </g>
+    <g id="Drawing_11">
+     <rect fill="none" stroke="none" x="14618" y="7583" width="1324" height="234" id="rect493" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="173px" font-style="normal" font-weight="700" id="g499">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_3">
+    <g id="g507">
+     <path fill="#dddddd" stroke="none" d="M 9640,9180 V 7590 l 122,-110 h 1598 v 1700 z" id="path503" />
+     <rect fill="none" stroke="none" x="9640" y="7479" width="1721" height="1702" id="rect505" />
+    </g>
+    <g id="Drawing_13">
+     <rect fill="none" stroke="none" x="10176" y="7895" width="1124" height="332" id="rect509" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="141px" font-style="normal" font-weight="700" id="g515">
+      </g>
+    </g>
+    <g id="Drawing_14">
+     <rect fill="none" stroke="none" x="10140" y="8065" width="1214" height="333" id="rect518" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="141px" font-style="normal" font-weight="700" id="g524">
+      </g>
+    </g>
+    <g id="Drawing_15">
+     <rect fill="none" stroke="none" x="9861" y="8328" width="1273" height="333" id="rect527" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="141px" font-style="normal" font-weight="700" id="g537">
+      </g>
+    </g>
+    <g id="g541">
+     <path fill="none" stroke="#999999" id="Drawing_16_0" stroke-width="50" stroke-linejoin="round" d="m 9650,7770 h 1700" />
+    </g>
+    <g id="g544">
+     <path fill="none" stroke="#999999" id="Drawing_17_0" stroke-width="50" stroke-linejoin="round" d="m 9650,8900 h 1700" />
+    </g>
+    <g id="g547">
+     <path fill="none" stroke="#000000" id="Drawing_18_0" stroke-width="21" stroke-linejoin="round" d="M 9643,9180 V 7590 l 122,-110 h 1593 v 1700 z" />
+    </g>
+   </g>
+   <g id="DrawingGroup_4">
+    <g id="g554">
+     <path fill="#565656" stroke="none" d="m 12689,10595 h 136 V 8950 h -275 v 1645 z" id="path550" />
+     <rect fill="none" stroke="none" x="12550" y="8950" width="276" height="1647" id="rect552" />
+    </g>
+    <g id="g557">
+     <path fill="none" stroke="#000000" id="Drawing_20_0" stroke-width="21" stroke-linejoin="round" d="m 12689,10595 h 136 V 8950 h -275 v 1645 z" />
+    </g>
+    <g id="g560">
+     <path fill="none" stroke="#000000" id="Drawing_21_0" stroke-width="21" stroke-linejoin="round" d="m 12775,10405 h 50 V 9134 h -105 v 1271 z" />
+    </g>
+   </g>
+   <g id="DrawingGroup_5">
+    <g id="g567">
+     <path fill="#8c8c8c" stroke="none" d="M 12450,7720 V 6544 l 47,-54 h 1183 v 1230 z" id="path563" />
+     <rect fill="none" stroke="none" x="12450" y="6490" width="1231" height="1231" id="rect565" />
+    </g>
+    <g id="g570">
+     <path fill="none" stroke="#000000" id="Drawing_23_0" stroke-width="21" stroke-linejoin="round" d="M 12450,7720 V 6544 l 47,-54 h 1183 v 1230 z" />
+    </g>
+    <g id="Drawing_24">
+     <rect fill="none" stroke="none" x="12513" y="6578" width="1087" height="891" id="rect572" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="113px" font-style="normal" font-weight="700" id="g598">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_6">
+    <g id="g606">
+     <path fill="#cfcfcf" stroke="none" d="m 15183,6540 h -883 V 5210 h 1760 v 1330 z" id="path602" />
+     <rect fill="none" stroke="none" x="14300" y="5210" width="1761" height="1331" id="rect604" />
+    </g>
+    <g id="g609">
+     <path fill="none" stroke="#000000" id="Drawing_26_0" stroke-width="23" stroke-linejoin="round" d="m 15183,6540 h -883 V 5210 h 1760 v 1330 z" />
+    </g>
+    <g id="Drawing_27">
+     <rect fill="none" stroke="none" x="14606" y="5730" width="1321" height="235" id="rect611" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="173px" font-style="normal" font-weight="700" id="g617">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_7">
+    <g id="g625">
+     <path fill="#cfcfcf" stroke="none" d="M 14992,10420 H 13910 V 8850 h 2160 v 1570 z" id="path621" />
+     <rect fill="none" stroke="none" x="13910" y="8850" width="2161" height="1571" id="rect623" />
+    </g>
+    <g id="g628">
+     <path fill="none" stroke="#000000" id="Drawing_29_0" stroke-width="23" stroke-linejoin="round" d="M 14992,10420 H 13910 V 8850 h 2160 v 1570 z" />
+    </g>
+   </g>
+   <g id="Drawing_30">
+    <rect fill="none" stroke="none" x="14253" y="9276" width="1477" height="252" id="rect631" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="183px" font-style="normal" font-weight="400" id="g637">
+     </g>
+   </g>
+   <g id="Drawing_31">
+    <rect fill="none" stroke="none" x="14489" y="9542" width="485" height="253" id="rect640" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="183px" font-style="normal" font-weight="400" id="g646">
+     </g>
+   </g>
+   <g id="Drawing_32">
+    <rect fill="none" stroke="none" x="14729" y="10413" width="865" height="232" id="rect649" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="400" id="g655">
+     </g>
+   </g>
+   <g id="DrawingGroup_8">
+    <g id="g659">
+     <path fill="none" stroke="#000000" id="Drawing_33_0" stroke-width="8" stroke-linejoin="round" d="m 7839,5352 c 0,153 -125,278 -278,278 -154,0 -277,-125 -277,-278 0,-158 123,-283 277,-283 153,0 278,125 278,283 z" />
+    </g>
+    <g id="g665">
+     <path fill="#f2d592" stroke="none" d="m 7839,5352 c 0,153 -125,278 -278,278 -154,0 -277,-125 -277,-278 0,-158 123,-283 277,-283 153,0 278,125 278,283 z" id="path661" />
+     <rect fill="none" stroke="none" x="7284" y="5069" width="557" height="562" id="rect663" />
+    </g>
+    <g id="g671">
+     <path fill="#ffffff" stroke="none" d="m 7695,5353 c 0,70 -59,125 -130,125 -70,0 -123,-55 -123,-125 0,-71 53,-130 123,-130 71,0 130,59 130,130 z" id="path667" />
+     <rect fill="none" stroke="none" x="7441" y="5223" width="255" height="256" id="rect669" />
+    </g>
+    <g id="g674">
+     <path fill="none" stroke="#000000" id="Drawing_36_0" stroke-width="8" stroke-linejoin="round" d="m 7695,5353 c 0,70 -59,125 -130,125 -70,0 -123,-55 -123,-125 0,-71 53,-130 123,-130 71,0 130,59 130,130 z" />
+    </g>
+   </g>
+   <g id="g678">
+    <path fill="none" stroke="#ffffff" id="Drawing_37_0" stroke-width="20" stroke-linejoin="round" d="m 11890,5590 40,40" />
+   </g>
+   <g id="DrawingGroup_9">
+    <g id="g684">
+     <path fill="#3b3b3b" stroke="none" d="m 12138,5605 h -922 v -503 h 1847 v 503 z" id="path680" />
+     <rect fill="none" stroke="none" x="11216" y="5102" width="1848" height="504" id="rect682" />
+    </g>
+    <g id="g687">
+     <path fill="none" stroke="#000000" id="Drawing_39_0" stroke-width="17" stroke-linejoin="round" d="m 12138,5605 h -922 v -503 h 1847 v 503 z" />
+    </g>
+    <g id="g693" class="pi5-gpio-pad" data-pin="31">
+     <path fill="#ffffff" stroke="none" d="m 11946,5494 v 50 h -95 v -96 h 95 z" id="path689" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11851" y="5448" width="96" height="97" id="rect691" />
+    </g>
+    <g id="g696">
+     <path fill="none" stroke="#373435" id="Drawing_41_0" stroke-width="3" stroke-linejoin="round" d="m 11946,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g702">
+     <path fill="#ffff99" stroke="none" d="m 11925,5494 v 28 h -49 v -53 h 49 z" id="path698" />
+     <rect fill="none" stroke="none" x="11875" y="5469" width="51" height="54" id="rect700" />
+    </g>
+    <g id="g705">
+     <path fill="none" stroke="#373435" id="Drawing_43_0" stroke-width="3" stroke-linejoin="round" d="m 11925,5494 v 28 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g708">
+     <path fill="none" stroke="#373435" id="Drawing_44_0" stroke-width="2" stroke-linejoin="round" d="m 11876,5469 -25,-21" />
+    </g>
+    <g id="g711">
+     <path fill="none" stroke="#373435" id="Drawing_45_0" stroke-width="2" stroke-linejoin="round" d="m 11872,5519 -21,25" />
+    </g>
+    <g id="g714">
+     <path fill="none" stroke="#373435" id="Drawing_46_0" stroke-width="2" stroke-linejoin="round" d="m 11925,5522 21,21" />
+    </g>
+    <g id="g717">
+     <path fill="none" stroke="#373435" id="Drawing_47_0" stroke-width="2" stroke-linejoin="round" d="m 11925,5469 21,-21" />
+    </g>
+    <g id="g723" class="pi5-gpio-pad" data-pin="32">
+     <path fill="#252525" stroke="none" d="m 11946,5241 v 45 h -95 v -96 h 95 z" id="path719" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11851" y="5190" width="96" height="97" id="rect721" />
+    </g>
+    <g id="g726">
+     <path fill="none" stroke="#373435" id="Drawing_49_0" stroke-width="3" stroke-linejoin="round" d="m 11946,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g732">
+     <path fill="#ffff99" stroke="none" d="m 11925,5240 v 25 h -49 v -54 h 49 z" id="path728" />
+     <rect fill="none" stroke="none" x="11875" y="5211" width="51" height="55" id="rect730" />
+    </g>
+    <g id="g735">
+     <path fill="none" stroke="#373435" id="Drawing_51_0" stroke-width="3" stroke-linejoin="round" d="m 11925,5240 v 25 h -49 v -54 h 49 z" />
+    </g>
+    <g id="g738">
+     <path fill="none" stroke="#373435" id="Drawing_52_0" stroke-width="2" stroke-linejoin="round" d="m 11876,5211 -25,-21" />
+    </g>
+    <g id="g741">
+     <path fill="none" stroke="#373435" id="Drawing_53_0" stroke-width="2" stroke-linejoin="round" d="m 11872,5265 -21,20" />
+    </g>
+    <g id="g744">
+     <path fill="none" stroke="#373435" id="Drawing_54_0" stroke-width="2" stroke-linejoin="round" d="m 11925,5265 21,20" />
+    </g>
+    <g id="g747">
+     <path fill="none" stroke="#373435" id="Drawing_55_0" stroke-width="2" stroke-linejoin="round" d="m 11925,5215 21,-25" />
+    </g>
+    <g id="g753" class="pi5-gpio-pad" data-pin="29">
+     <path fill="#80563d" stroke="none" d="m 11688,5494 v 50 h -95 v -96 h 95 z" id="path749" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11593" y="5448" width="96" height="97" id="rect751" />
+    </g>
+    <g id="g756">
+     <path fill="none" stroke="#373435" id="Drawing_57_0" stroke-width="3" stroke-linejoin="round" d="m 11688,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g762">
+     <path fill="#ffff99" stroke="none" d="m 11669,5494 v 28 h -54 v -53 h 54 z" id="path758" />
+     <rect fill="none" stroke="none" x="11615" y="5469" width="55" height="54" id="rect760" />
+    </g>
+    <g id="g765">
+     <path fill="none" stroke="#373435" id="Drawing_59_0" stroke-width="3" stroke-linejoin="round" d="m 11669,5494 v 28 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g768">
+     <path fill="none" stroke="#373435" id="Drawing_60_0" stroke-width="2" stroke-linejoin="round" d="m 11614,5469 -21,-21" />
+    </g>
+    <g id="g771">
+     <path fill="none" stroke="#373435" id="Drawing_61_0" stroke-width="2" stroke-linejoin="round" d="m 11614,5519 -21,25" />
+    </g>
+    <g id="g774">
+     <path fill="none" stroke="#373435" id="Drawing_62_0" stroke-width="2" stroke-linejoin="round" d="m 11669,5522 20,21" />
+    </g>
+    <g id="g777">
+     <path fill="none" stroke="#373435" id="Drawing_63_0" stroke-width="2" stroke-linejoin="round" d="m 11664,5469 25,-21" />
+    </g>
+    <g id="g783" class="pi5-gpio-pad" data-pin="30">
+     <path fill="#ce4c4c" stroke="none" d="m 11688,5241 v 45 h -95 v -96 h 95 z" id="path779" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11593" y="5190" width="96" height="97" id="rect781" />
+    </g>
+    <g id="g786">
+     <path fill="none" stroke="#373435" id="Drawing_65_0" stroke-width="3" stroke-linejoin="round" d="m 11688,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g792">
+     <path fill="#ffff99" stroke="none" d="m 11669,5240 v 25 h -54 v -54 h 54 z" id="path788" />
+     <rect fill="none" stroke="none" x="11615" y="5211" width="55" height="55" id="rect790" />
+    </g>
+    <g id="g795">
+     <path fill="none" stroke="#373435" id="Drawing_67_0" stroke-width="3" stroke-linejoin="round" d="m 11669,5240 v 25 h -54 v -54 h 54 z" />
+    </g>
+    <g id="g798">
+     <path fill="none" stroke="#373435" id="Drawing_68_0" stroke-width="2" stroke-linejoin="round" d="m 11614,5211 -21,-21" />
+    </g>
+    <g id="g801">
+     <path fill="none" stroke="#373435" id="Drawing_69_0" stroke-width="2" stroke-linejoin="round" d="m 11614,5265 -21,20" />
+    </g>
+    <g id="g804">
+     <path fill="none" stroke="#373435" id="Drawing_70_0" stroke-width="2" stroke-linejoin="round" d="m 11669,5265 20,20" />
+    </g>
+    <g id="g807">
+     <path fill="none" stroke="#373435" id="Drawing_71_0" stroke-width="2" stroke-linejoin="round" d="m 11664,5215 25,-25" />
+    </g>
+    <g id="g813" class="pi5-gpio-pad" data-pin="27">
+     <path fill="#ef8a32" stroke="none" d="m 11431,5494 v 50 h -95 v -96 h 95 z" id="path809" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11336" y="5448" width="96" height="97" id="rect811" />
+    </g>
+    <g id="g816">
+     <path fill="none" stroke="#373435" id="Drawing_73_0" stroke-width="3" stroke-linejoin="round" d="m 11431,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g822">
+     <path fill="#ffff99" stroke="none" d="m 11410,5494 v 28 h -49 v -53 h 49 z" id="path818" />
+     <rect fill="none" stroke="none" x="11360" y="5469" width="51" height="54" id="rect820" />
+    </g>
+    <g id="g825">
+     <path fill="none" stroke="#373435" id="Drawing_75_0" stroke-width="3" stroke-linejoin="round" d="m 11410,5494 v 28 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g828">
+     <path fill="none" stroke="#373435" id="Drawing_76_0" stroke-width="2" stroke-linejoin="round" d="m 11361,5469 -25,-21" />
+    </g>
+    <g id="g831">
+     <path fill="none" stroke="#373435" id="Drawing_77_0" stroke-width="2" stroke-linejoin="round" d="m 11361,5519 -25,25" />
+    </g>
+    <g id="g834">
+     <path fill="none" stroke="#373435" id="Drawing_78_0" stroke-width="2" stroke-linejoin="round" d="m 11410,5522 21,21" />
+    </g>
+    <g id="g837">
+     <path fill="none" stroke="#373435" id="Drawing_79_0" stroke-width="2" stroke-linejoin="round" d="m 11410,5469 21,-21" />
+    </g>
+    <g id="g843" class="pi5-gpio-pad" data-pin="28">
+     <path fill="#e4cb3f" stroke="none" d="m 11431,5241 v 45 h -95 v -96 h 95 z" id="path839" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11336" y="5190" width="96" height="97" id="rect841" />
+    </g>
+    <g id="g846">
+     <path fill="none" stroke="#373435" id="Drawing_81_0" stroke-width="3" stroke-linejoin="round" d="m 11431,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g852">
+     <path fill="#ffff99" stroke="none" d="m 11410,5240 v 25 h -49 v -54 h 49 z" id="path848" />
+     <rect fill="none" stroke="none" x="11360" y="5211" width="51" height="55" id="rect850" />
+    </g>
+    <g id="g855">
+     <path fill="none" stroke="#373435" id="Drawing_83_0" stroke-width="3" stroke-linejoin="round" d="m 11410,5240 v 25 h -49 v -54 h 49 z" />
+    </g>
+    <g id="g858">
+     <path fill="none" stroke="#373435" id="Drawing_84_0" stroke-width="2" stroke-linejoin="round" d="m 11361,5211 -25,-21" />
+    </g>
+    <g id="g861">
+     <path fill="none" stroke="#373435" id="Drawing_85_0" stroke-width="2" stroke-linejoin="round" d="m 11361,5265 -25,20" />
+    </g>
+    <g id="g864">
+     <path fill="none" stroke="#373435" id="Drawing_86_0" stroke-width="2" stroke-linejoin="round" d="m 11410,5265 21,20" />
+    </g>
+    <g id="g867">
+     <path fill="none" stroke="#373435" id="Drawing_87_0" stroke-width="2" stroke-linejoin="round" d="m 11410,5215 21,-25" />
+    </g>
+    <g id="g873" class="pi5-gpio-pad" data-pin="37">
+     <path fill="#ef8a32" stroke="none" d="m 12725,5494 v 50 h -95 v -96 h 95 z" id="path869" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12630" y="5448" width="96" height="97" id="rect871" />
+    </g>
+    <g id="g876">
+     <path fill="none" stroke="#373435" id="Drawing_89_0" stroke-width="3" stroke-linejoin="round" d="m 12725,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g882">
+     <path fill="#ffff99" stroke="none" d="m 12706,5494 v 28 h -54 v -53 h 54 z" id="path878" />
+     <rect fill="none" stroke="none" x="12651" y="5469" width="56" height="54" id="rect880" />
+    </g>
+    <g id="g885">
+     <path fill="none" stroke="#373435" id="Drawing_91_0" stroke-width="3" stroke-linejoin="round" d="m 12706,5494 v 28 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g888">
+     <path fill="none" stroke="#373435" id="Drawing_92_0" stroke-width="2" stroke-linejoin="round" d="m 12651,5469 -21,-21" />
+    </g>
+    <g id="g891">
+     <path fill="none" stroke="#373435" id="Drawing_93_0" stroke-width="2" stroke-linejoin="round" d="m 12651,5519 -21,25" />
+    </g>
+    <g id="g894">
+     <path fill="none" stroke="#373435" id="Drawing_94_0" stroke-width="2" stroke-linejoin="round" d="m 12701,5522 25,21" />
+    </g>
+    <g id="g897">
+     <path fill="none" stroke="#373435" id="Drawing_95_0" stroke-width="2" stroke-linejoin="round" d="m 12701,5469 25,-21" />
+    </g>
+    <g id="g903" class="pi5-gpio-pad" data-pin="38">
+     <path fill="#e4cb3f" stroke="none" d="m 12725,5241 v 45 h -95 v -96 h 95 z" id="path899" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12630" y="5190" width="96" height="97" id="rect901" />
+    </g>
+    <g id="g906">
+     <path fill="none" stroke="#373435" id="Drawing_97_0" stroke-width="3" stroke-linejoin="round" d="m 12725,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g912">
+     <path fill="#ffff99" stroke="none" d="m 12706,5240 v 25 h -54 v -54 h 54 z" id="path908" />
+     <rect fill="none" stroke="none" x="12651" y="5211" width="56" height="55" id="rect910" />
+    </g>
+    <g id="g915">
+     <path fill="none" stroke="#373435" id="Drawing_99_0" stroke-width="3" stroke-linejoin="round" d="m 12706,5240 v 25 h -54 v -54 h 54 z" />
+    </g>
+    <g id="g918">
+     <path fill="none" stroke="#373435" id="Drawing_100_0" stroke-width="2" stroke-linejoin="round" d="m 12651,5211 -21,-21" />
+    </g>
+    <g id="g921">
+     <path fill="none" stroke="#373435" id="Drawing_101_0" stroke-width="2" stroke-linejoin="round" d="m 12651,5265 -21,20" />
+    </g>
+    <g id="g924">
+     <path fill="none" stroke="#373435" id="Drawing_102_0" stroke-width="2" stroke-linejoin="round" d="m 12701,5265 25,20" />
+    </g>
+    <g id="g927">
+     <path fill="none" stroke="#373435" id="Drawing_103_0" stroke-width="2" stroke-linejoin="round" d="m 12701,5215 25,-25" />
+    </g>
+    <g id="g933" class="pi5-gpio-pad" data-pin="35">
+     <path fill="#329365" stroke="none" d="m 12464,5494 v 50 h -95 v -96 h 95 z" id="path929" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12369" y="5448" width="96" height="97" id="rect931" />
+    </g>
+    <g id="g936">
+     <path fill="none" stroke="#373435" id="Drawing_105_0" stroke-width="3" stroke-linejoin="round" d="m 12464,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g942">
+     <path fill="#ffff99" stroke="none" d="m 12443,5494 v 28 h -49 v -53 h 49 z" id="path938" />
+     <rect fill="none" stroke="none" x="12393" y="5469" width="51" height="54" id="rect940" />
+    </g>
+    <g id="g945">
+     <path fill="none" stroke="#373435" id="Drawing_107_0" stroke-width="3" stroke-linejoin="round" d="m 12443,5494 v 28 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g948">
+     <path fill="none" stroke="#373435" id="Drawing_108_0" stroke-width="2" stroke-linejoin="round" d="m 12394,5469 -25,-21" />
+    </g>
+    <g id="g951">
+     <path fill="none" stroke="#373435" id="Drawing_109_0" stroke-width="2" stroke-linejoin="round" d="m 12389,5519 -20,25" />
+    </g>
+    <g id="g954">
+     <path fill="none" stroke="#373435" id="Drawing_110_0" stroke-width="2" stroke-linejoin="round" d="m 12444,5522 21,21" />
+    </g>
+    <g id="g957">
+     <path fill="none" stroke="#373435" id="Drawing_111_0" stroke-width="2" stroke-linejoin="round" d="m 12444,5469 21,-21" />
+    </g>
+    <g id="g963" class="pi5-gpio-pad" data-pin="36">
+     <path fill="#2676bd" stroke="none" d="m 12464,5241 v 45 h -95 v -96 h 95 z" id="path959" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12369" y="5190" width="96" height="97" id="rect961" />
+    </g>
+    <g id="g966">
+     <path fill="none" stroke="#373435" id="Drawing_113_0" stroke-width="3" stroke-linejoin="round" d="m 12464,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g972">
+     <path fill="#ffff99" stroke="none" d="m 12443,5240 v 25 h -49 v -54 h 49 z" id="path968" />
+     <rect fill="none" stroke="none" x="12393" y="5211" width="51" height="55" id="rect970" />
+    </g>
+    <g id="g975">
+     <path fill="none" stroke="#373435" id="Drawing_115_0" stroke-width="3" stroke-linejoin="round" d="m 12443,5240 v 25 h -49 v -54 h 49 z" />
+    </g>
+    <g id="g978">
+     <path fill="none" stroke="#373435" id="Drawing_116_0" stroke-width="2" stroke-linejoin="round" d="m 12394,5211 -25,-21" />
+    </g>
+    <g id="g981">
+     <path fill="none" stroke="#373435" id="Drawing_117_0" stroke-width="2" stroke-linejoin="round" d="m 12389,5265 -20,20" />
+    </g>
+    <g id="g984">
+     <path fill="none" stroke="#373435" id="Drawing_118_0" stroke-width="2" stroke-linejoin="round" d="m 12444,5265 21,20" />
+    </g>
+    <g id="g987">
+     <path fill="none" stroke="#373435" id="Drawing_119_0" stroke-width="2" stroke-linejoin="round" d="m 12444,5215 21,-25" />
+    </g>
+    <g id="g993" class="pi5-gpio-pad" data-pin="33">
+     <path fill="#8350a3" stroke="none" d="m 12207,5494 v 50 h -95 v -96 h 95 z" id="path989" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12111" y="5448" width="97" height="97" id="rect991" />
+    </g>
+    <g id="g996">
+     <path fill="none" stroke="#373435" id="Drawing_121_0" stroke-width="3" stroke-linejoin="round" d="m 12207,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1002">
+     <path fill="#ffff99" stroke="none" d="m 12187,5494 v 28 h -54 v -53 h 54 z" id="path998" />
+     <rect fill="none" stroke="none" x="12132" y="5469" width="56" height="54" id="rect1000" />
+    </g>
+    <g id="g1005">
+     <path fill="none" stroke="#373435" id="Drawing_123_0" stroke-width="3" stroke-linejoin="round" d="m 12187,5494 v 28 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1008">
+     <path fill="none" stroke="#373435" id="Drawing_124_0" stroke-width="2" stroke-linejoin="round" d="m 12133,5469 -21,-21" />
+    </g>
+    <g id="g1011">
+     <path fill="none" stroke="#373435" id="Drawing_125_0" stroke-width="2" stroke-linejoin="round" d="m 12133,5519 -21,25" />
+    </g>
+    <g id="g1014">
+     <path fill="none" stroke="#373435" id="Drawing_126_0" stroke-width="2" stroke-linejoin="round" d="m 12183,5522 25,21" />
+    </g>
+    <g id="g1017">
+     <path fill="none" stroke="#373435" id="Drawing_127_0" stroke-width="2" stroke-linejoin="round" d="m 12183,5469 25,-21" />
+    </g>
+    <g id="g1023" class="pi5-gpio-pad" data-pin="34">
+     <path fill="#a8aaad" stroke="none" d="m 12207,5241 v 45 h -95 v -96 h 95 z" id="path1019" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12111" y="5190" width="97" height="97" id="rect1021" />
+    </g>
+    <g id="g1026">
+     <path fill="none" stroke="#373435" id="Drawing_129_0" stroke-width="3" stroke-linejoin="round" d="m 12207,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1032">
+     <path fill="#ffff99" stroke="none" d="m 12187,5240 v 25 h -54 v -54 h 54 z" id="path1028" />
+     <rect fill="none" stroke="none" x="12132" y="5211" width="56" height="55" id="rect1030" />
+    </g>
+    <g id="g1035">
+     <path fill="none" stroke="#373435" id="Drawing_131_0" stroke-width="3" stroke-linejoin="round" d="m 12187,5240 v 25 h -54 v -54 h 54 z" />
+    </g>
+    <g id="g1038">
+     <path fill="none" stroke="#373435" id="Drawing_132_0" stroke-width="2" stroke-linejoin="round" d="m 12133,5211 -21,-21" />
+    </g>
+    <g id="g1041">
+     <path fill="none" stroke="#373435" id="Drawing_133_0" stroke-width="2" stroke-linejoin="round" d="m 12133,5265 -21,20" />
+    </g>
+    <g id="g1044">
+     <path fill="none" stroke="#373435" id="Drawing_134_0" stroke-width="2" stroke-linejoin="round" d="m 12183,5265 25,20" />
+    </g>
+    <g id="g1047">
+     <path fill="none" stroke="#373435" id="Drawing_135_0" stroke-width="2" stroke-linejoin="round" d="m 12183,5215 25,-25" />
+    </g>
+    <g id="g1053" class="pi5-gpio-pad" data-pin="39">
+     <path fill="#80563d" stroke="none" d="m 12983,5494 v 50 h -95 v -96 h 95 z" id="path1049" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12887" y="5448" width="97" height="97" id="rect1051" />
+    </g>
+    <g id="g1056">
+     <path fill="none" stroke="#373435" id="Drawing_137_0" stroke-width="3" stroke-linejoin="round" d="m 12983,5494 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1062">
+     <path fill="#ffff99" stroke="none" d="m 12962,5494 v 28 h -54 v -53 h 54 z" id="path1058" />
+     <rect fill="none" stroke="none" x="12907" y="5469" width="56" height="54" id="rect1060" />
+    </g>
+    <g id="g1065">
+     <path fill="none" stroke="#373435" id="Drawing_139_0" stroke-width="3" stroke-linejoin="round" d="m 12962,5494 v 28 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1068">
+     <path fill="none" stroke="#373435" id="Drawing_140_0" stroke-width="2" stroke-linejoin="round" d="m 12908,5469 -20,-21" />
+    </g>
+    <g id="g1071">
+     <path fill="none" stroke="#373435" id="Drawing_141_0" stroke-width="2" stroke-linejoin="round" d="m 12908,5519 -20,25" />
+    </g>
+    <g id="g1074">
+     <path fill="none" stroke="#373435" id="Drawing_142_0" stroke-width="2" stroke-linejoin="round" d="m 12962,5522 21,21" />
+    </g>
+    <g id="g1077">
+     <path fill="none" stroke="#373435" id="Drawing_143_0" stroke-width="2" stroke-linejoin="round" d="m 12962,5469 21,-21" />
+    </g>
+    <g id="g1083" class="pi5-gpio-pad" data-pin="40">
+     <path fill="#ce4c4c" stroke="none" d="m 12983,5241 v 45 h -95 v -96 h 95 z" id="path1079" class="pad-fill" />
+     <rect fill="none" stroke="none" x="12887" y="5190" width="97" height="97" id="rect1081" />
+    </g>
+    <g id="g1086">
+     <path fill="none" stroke="#373435" id="Drawing_145_0" stroke-width="3" stroke-linejoin="round" d="m 12983,5241 v 45 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1092">
+     <path fill="#ffff99" stroke="none" d="m 12962,5240 v 25 h -54 v -54 h 54 z" id="path1088" />
+     <rect fill="none" stroke="none" x="12907" y="5211" width="56" height="55" id="rect1090" />
+    </g>
+    <g id="g1095">
+     <path fill="none" stroke="#373435" id="Drawing_147_0" stroke-width="3" stroke-linejoin="round" d="m 12962,5240 v 25 h -54 v -54 h 54 z" />
+    </g>
+    <g id="g1098">
+     <path fill="none" stroke="#373435" id="Drawing_148_0" stroke-width="2" stroke-linejoin="round" d="m 12908,5211 -20,-21" />
+    </g>
+    <g id="g1101">
+     <path fill="none" stroke="#373435" id="Drawing_149_0" stroke-width="2" stroke-linejoin="round" d="m 12908,5265 -20,20" />
+    </g>
+    <g id="g1104">
+     <path fill="none" stroke="#373435" id="Drawing_150_0" stroke-width="2" stroke-linejoin="round" d="m 12962,5265 21,20" />
+    </g>
+    <g id="g1107">
+     <path fill="none" stroke="#373435" id="Drawing_151_0" stroke-width="2" stroke-linejoin="round" d="m 12962,5215 21,-25" />
+    </g>
+    <g id="g1113">
+     <path fill="#3b3b3b" stroke="none" d="M 9598,5601 H 7923 v -494 h 3346 v 494 z" id="path1109" />
+     <rect fill="none" stroke="none" x="7923" y="5107" width="3347" height="495" id="rect1111" />
+    </g>
+    <g id="g1116">
+     <path fill="none" stroke="#000000" id="Drawing_153_0" stroke-width="22" stroke-linejoin="round" d="M 9598,5601 H 7923 v -494 h 3346 v 494 z" />
+    </g>
+    <g id="g1122" class="pi5-gpio-pad" data-pin="5">
+     <path fill="#329365" stroke="none" d="m 8602,5498 v 46 h -95 v -96 h 95 z" id="path1118" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8506" y="5448" width="97" height="97" id="rect1120" />
+    </g>
+    <g id="g1125">
+     <path fill="none" stroke="#373435" id="Drawing_155_0" stroke-width="3" stroke-linejoin="round" d="m 8602,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1131">
+     <path fill="#ffff99" stroke="none" d="m 8582,5497 v 25 h -54 v -53 h 54 z" id="path1127" />
+     <rect fill="none" stroke="none" x="8528" y="5469" width="55" height="54" id="rect1129" />
+    </g>
+    <g id="g1134">
+     <path fill="none" stroke="#373435" id="Drawing_157_0" stroke-width="3" stroke-linejoin="round" d="m 8582,5497 v 25 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1137">
+     <path fill="none" stroke="#373435" id="Drawing_158_0" stroke-width="2" stroke-linejoin="round" d="m 8528,5473 -21,-25" />
+    </g>
+    <g id="g1140">
+     <path fill="none" stroke="#373435" id="Drawing_159_0" stroke-width="2" stroke-linejoin="round" d="m 8528,5522 -21,21" />
+    </g>
+    <g id="g1143">
+     <path fill="none" stroke="#373435" id="Drawing_160_0" stroke-width="2" stroke-linejoin="round" d="m 8582,5522 20,21" />
+    </g>
+    <g id="g1146">
+     <path fill="none" stroke="#373435" id="Drawing_161_0" stroke-width="2" stroke-linejoin="round" d="m 8582,5473 20,-25" />
+    </g>
+    <g id="g1152" class="pi5-gpio-pad" data-pin="6">
+     <path fill="#2676bd" stroke="none" d="m 8602,5240 v 50 h -95 v -96 h 95 z" id="path1148" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8506" y="5194" width="97" height="97" id="rect1150" />
+    </g>
+    <g id="g1155">
+     <path fill="none" stroke="#373435" id="Drawing_163_0" stroke-width="3" stroke-linejoin="round" d="m 8602,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1161">
+     <path fill="#ffff99" stroke="none" d="m 8582,5240 v 25 h -54 v -51 h 54 z" id="path1157" />
+     <rect fill="none" stroke="none" x="8528" y="5214" width="55" height="52" id="rect1159" />
+    </g>
+    <g id="g1164">
+     <path fill="none" stroke="#373435" id="Drawing_165_0" stroke-width="3" stroke-linejoin="round" d="m 8582,5240 v 25 h -54 v -51 h 54 z" />
+    </g>
+    <g id="g1167">
+     <path fill="none" stroke="#373435" id="Drawing_166_0" stroke-width="2" stroke-linejoin="round" d="m 8528,5214 -21,-20" />
+    </g>
+    <g id="g1170">
+     <path fill="none" stroke="#373435" id="Drawing_167_0" stroke-width="2" stroke-linejoin="round" d="m 8528,5265 -21,25" />
+    </g>
+    <g id="g1173">
+     <path fill="none" stroke="#373435" id="Drawing_168_0" stroke-width="2" stroke-linejoin="round" d="m 8582,5265 20,25" />
+    </g>
+    <g id="g1176">
+     <path fill="none" stroke="#373435" id="Drawing_169_0" stroke-width="2" stroke-linejoin="round" d="m 8582,5214 20,-20" />
+    </g>
+    <g id="g1182" class="pi5-gpio-pad" data-pin="3">
+     <path fill="#8350a3" stroke="none" d="m 8346,5498 v 46 h -96 v -96 h 96 z" id="path1178" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8250" y="5448" width="97" height="97" id="rect1180" />
+    </g>
+    <g id="g1185">
+     <path fill="none" stroke="#373435" id="Drawing_171_0" stroke-width="3" stroke-linejoin="round" d="m 8346,5498 v 46 h -96 v -96 h 96 z" />
+    </g>
+    <g id="g1191">
+     <path fill="#ffff99" stroke="none" d="m 8325,5497 v 25 h -54 v -53 h 54 z" id="path1187" />
+     <rect fill="none" stroke="none" x="8271" y="5469" width="55" height="54" id="rect1189" />
+    </g>
+    <g id="g1194">
+     <path fill="none" stroke="#373435" id="Drawing_173_0" stroke-width="3" stroke-linejoin="round" d="m 8325,5497 v 25 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1197">
+     <path fill="none" stroke="#373435" id="Drawing_174_0" stroke-width="2" stroke-linejoin="round" d="m 8271,5473 -21,-25" />
+    </g>
+    <g id="g1200">
+     <path fill="none" stroke="#373435" id="Drawing_175_0" stroke-width="2" stroke-linejoin="round" d="m 8271,5522 -25,21" />
+    </g>
+    <g id="g1203">
+     <path fill="none" stroke="#373435" id="Drawing_176_0" stroke-width="2" stroke-linejoin="round" d="m 8320,5522 26,21" />
+    </g>
+    <g id="g1206">
+     <path fill="none" stroke="#373435" id="Drawing_177_0" stroke-width="2" stroke-linejoin="round" d="m 8320,5473 26,-25" />
+    </g>
+    <g id="g1212" class="pi5-gpio-pad" data-pin="4">
+     <path fill="#a8aaad" stroke="none" d="m 8346,5240 v 50 h -96 v -96 h 96 z" id="path1208" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8250" y="5194" width="97" height="97" id="rect1210" />
+    </g>
+    <g id="g1215">
+     <path fill="none" stroke="#373435" id="Drawing_179_0" stroke-width="3" stroke-linejoin="round" d="m 8346,5240 v 50 h -96 v -96 h 96 z" />
+    </g>
+    <g id="g1221">
+     <path fill="#ffff99" stroke="none" d="m 8325,5240 v 25 h -54 v -51 h 54 z" id="path1217" />
+     <rect fill="none" stroke="none" x="8271" y="5214" width="55" height="52" id="rect1219" />
+    </g>
+    <g id="g1224">
+     <path fill="none" stroke="#373435" id="Drawing_181_0" stroke-width="3" stroke-linejoin="round" d="m 8325,5240 v 25 h -54 v -51 h 54 z" />
+    </g>
+    <g id="g1227">
+     <path fill="none" stroke="#373435" id="Drawing_182_0" stroke-width="2" stroke-linejoin="round" d="m 8271,5214 -21,-20" />
+    </g>
+    <g id="g1230">
+     <path fill="none" stroke="#373435" id="Drawing_183_0" stroke-width="2" stroke-linejoin="round" d="m 8271,5265 -25,25" />
+    </g>
+    <g id="g1233">
+     <path fill="none" stroke="#373435" id="Drawing_184_0" stroke-width="2" stroke-linejoin="round" d="m 8320,5265 26,25" />
+    </g>
+    <g id="g1236">
+     <path fill="none" stroke="#373435" id="Drawing_185_0" stroke-width="2" stroke-linejoin="round" d="m 8320,5214 26,-20" />
+    </g>
+    <g id="g1242" class="pi5-gpio-pad" data-pin="1">
+     <path fill="#ffffff" stroke="none" d="m 8083,5498 v 46 h -95 v -96 h 95 z" id="path1238" class="pad-fill" />
+     <rect fill="none" stroke="none" x="7988" y="5448" width="96" height="97" id="rect1240" />
+    </g>
+    <g id="g1245">
+     <path fill="none" stroke="#373435" id="Drawing_187_0" stroke-width="3" stroke-linejoin="round" d="m 8083,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1251">
+     <path fill="#ffff99" stroke="none" d="m 8064,5497 v 25 h -51 v -53 h 51 z" id="path1247" />
+     <rect fill="none" stroke="none" x="8013" y="5469" width="52" height="54" id="rect1249" />
+    </g>
+    <g id="g1254">
+     <path fill="none" stroke="#373435" id="Drawing_189_0" stroke-width="3" stroke-linejoin="round" d="m 8064,5497 v 25 h -51 v -53 h 51 z" />
+    </g>
+    <g id="g1257">
+     <path fill="none" stroke="#373435" id="Drawing_190_0" stroke-width="2" stroke-linejoin="round" d="m 8013,5473 -25,-25" />
+    </g>
+    <g id="g1260">
+     <path fill="none" stroke="#373435" id="Drawing_191_0" stroke-width="2" stroke-linejoin="round" d="m 8009,5522 -21,21" />
+    </g>
+    <g id="g1263">
+     <path fill="none" stroke="#373435" id="Drawing_192_0" stroke-width="2" stroke-linejoin="round" d="m 8064,5522 20,21" />
+    </g>
+    <g id="g1266">
+     <path fill="none" stroke="#373435" id="Drawing_193_0" stroke-width="2" stroke-linejoin="round" d="m 8064,5473 20,-25" />
+    </g>
+    <g id="g1272" class="pi5-gpio-pad" data-pin="2">
+     <path fill="#252525" stroke="none" d="m 8083,5240 v 50 h -95 v -96 h 95 z" id="path1268" class="pad-fill" />
+     <rect fill="none" stroke="none" x="7988" y="5194" width="96" height="97" id="rect1270" />
+    </g>
+    <g id="g1275">
+     <path fill="none" stroke="#373435" id="Drawing_195_0" stroke-width="3" stroke-linejoin="round" d="m 8083,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1281">
+     <path fill="#ffff99" stroke="none" d="m 8064,5240 v 25 h -51 v -51 h 51 z" id="path1277" />
+     <rect fill="none" stroke="none" x="8013" y="5214" width="52" height="52" id="rect1279" />
+    </g>
+    <g id="g1284">
+     <path fill="none" stroke="#373435" id="Drawing_197_0" stroke-width="3" stroke-linejoin="round" d="m 8064,5240 v 25 h -51 v -51 h 51 z" />
+    </g>
+    <g id="g1287">
+     <path fill="none" stroke="#373435" id="Drawing_198_0" stroke-width="2" stroke-linejoin="round" d="m 8013,5214 -25,-20" />
+    </g>
+    <g id="g1290">
+     <path fill="none" stroke="#373435" id="Drawing_199_0" stroke-width="2" stroke-linejoin="round" d="m 8009,5265 -21,25" />
+    </g>
+    <g id="g1293">
+     <path fill="none" stroke="#373435" id="Drawing_200_0" stroke-width="2" stroke-linejoin="round" d="m 8064,5265 20,25" />
+    </g>
+    <g id="g1296">
+     <path fill="none" stroke="#373435" id="Drawing_201_0" stroke-width="2" stroke-linejoin="round" d="m 8064,5214 20,-20" />
+    </g>
+    <g id="g1302" class="pi5-gpio-pad" data-pin="11">
+     <path fill="#ffffff" stroke="none" d="m 9379,5498 v 46 h -92 v -96 h 92 z" id="path1298" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9287" y="5448" width="93" height="97" id="rect1300" />
+    </g>
+    <g id="g1305">
+     <path fill="none" stroke="#373435" id="Drawing_203_0" stroke-width="3" stroke-linejoin="round" d="m 9379,5498 v 46 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1311">
+     <path fill="#ffff99" stroke="none" d="m 9357,5497 v 25 h -49 v -53 h 49 z" id="path1307" />
+     <rect fill="none" stroke="none" x="9307" y="5469" width="51" height="54" id="rect1309" />
+    </g>
+    <g id="g1314">
+     <path fill="none" stroke="#373435" id="Drawing_205_0" stroke-width="3" stroke-linejoin="round" d="m 9357,5497 v 25 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g1317">
+     <path fill="none" stroke="#373435" id="Drawing_206_0" stroke-width="2" stroke-linejoin="round" d="m 9308,5473 -21,-25" />
+    </g>
+    <g id="g1320">
+     <path fill="none" stroke="#373435" id="Drawing_207_0" stroke-width="2" stroke-linejoin="round" d="m 9308,5522 -25,21" />
+    </g>
+    <g id="g1323">
+     <path fill="none" stroke="#373435" id="Drawing_208_0" stroke-width="2" stroke-linejoin="round" d="m 9357,5522 21,21" />
+    </g>
+    <g id="g1326">
+     <path fill="none" stroke="#373435" id="Drawing_209_0" stroke-width="2" stroke-linejoin="round" d="m 9357,5473 21,-25" />
+    </g>
+    <g id="g1332" class="pi5-gpio-pad" data-pin="12">
+     <path fill="#252525" stroke="none" d="m 9379,5240 v 50 h -92 v -96 h 92 z" id="path1328" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9287" y="5194" width="93" height="97" id="rect1330" />
+    </g>
+    <g id="g1335">
+     <path fill="none" stroke="#373435" id="Drawing_211_0" stroke-width="3" stroke-linejoin="round" d="m 9379,5240 v 50 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1341">
+     <path fill="#ffff99" stroke="none" d="m 9357,5240 v 25 h -49 v -51 h 49 z" id="path1337" />
+     <rect fill="none" stroke="none" x="9307" y="5214" width="51" height="52" id="rect1339" />
+    </g>
+    <g id="g1344">
+     <path fill="none" stroke="#373435" id="Drawing_213_0" stroke-width="3" stroke-linejoin="round" d="m 9357,5240 v 25 h -49 v -51 h 49 z" />
+    </g>
+    <g id="g1347">
+     <path fill="none" stroke="#373435" id="Drawing_214_0" stroke-width="2" stroke-linejoin="round" d="m 9308,5214 -21,-20" />
+    </g>
+    <g id="g1350">
+     <path fill="none" stroke="#373435" id="Drawing_215_0" stroke-width="2" stroke-linejoin="round" d="m 9308,5265 -25,25" />
+    </g>
+    <g id="g1353">
+     <path fill="none" stroke="#373435" id="Drawing_216_0" stroke-width="2" stroke-linejoin="round" d="m 9357,5265 21,25" />
+    </g>
+    <g id="g1356">
+     <path fill="none" stroke="#373435" id="Drawing_217_0" stroke-width="2" stroke-linejoin="round" d="m 9357,5214 21,-20" />
+    </g>
+    <g id="g1362" class="pi5-gpio-pad" data-pin="9">
+     <path fill="#80563d" stroke="none" d="m 9121,5498 v 46 h -95 v -96 h 95 z" id="path1358" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9026" y="5448" width="96" height="97" id="rect1360" />
+    </g>
+    <g id="g1365">
+     <path fill="none" stroke="#373435" id="Drawing_219_0" stroke-width="3" stroke-linejoin="round" d="m 9121,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1371">
+     <path fill="#ffff99" stroke="none" d="m 9101,5497 v 25 h -54 v -53 h 54 z" id="path1367" />
+     <rect fill="none" stroke="none" x="9047" y="5469" width="55" height="54" id="rect1369" />
+    </g>
+    <g id="g1374">
+     <path fill="none" stroke="#373435" id="Drawing_221_0" stroke-width="3" stroke-linejoin="round" d="m 9101,5497 v 25 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1377">
+     <path fill="none" stroke="#373435" id="Drawing_222_0" stroke-width="2" stroke-linejoin="round" d="m 9047,5473 -21,-25" />
+    </g>
+    <g id="g1380">
+     <path fill="none" stroke="#373435" id="Drawing_223_0" stroke-width="2" stroke-linejoin="round" d="m 9047,5522 -21,21" />
+    </g>
+    <g id="g1383">
+     <path fill="none" stroke="#373435" id="Drawing_224_0" stroke-width="2" stroke-linejoin="round" d="m 9101,5522 20,21" />
+    </g>
+    <g id="g1386">
+     <path fill="none" stroke="#373435" id="Drawing_225_0" stroke-width="2" stroke-linejoin="round" d="m 9096,5473 25,-25" />
+    </g>
+    <g id="g1392" class="pi5-gpio-pad" data-pin="10">
+     <path fill="#ce4c4c" stroke="none" d="m 9121,5240 v 50 h -95 v -96 h 95 z" id="path1388" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9026" y="5194" width="96" height="97" id="rect1390" />
+    </g>
+    <g id="g1395">
+     <path fill="none" stroke="#373435" id="Drawing_227_0" stroke-width="3" stroke-linejoin="round" d="m 9121,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1401">
+     <path fill="#ffff99" stroke="none" d="m 9101,5240 v 25 h -54 v -51 h 54 z" id="path1397" />
+     <rect fill="none" stroke="none" x="9047" y="5214" width="55" height="52" id="rect1399" />
+    </g>
+    <g id="g1404">
+     <path fill="none" stroke="#373435" id="Drawing_229_0" stroke-width="3" stroke-linejoin="round" d="m 9101,5240 v 25 h -54 v -51 h 54 z" />
+    </g>
+    <g id="g1407">
+     <path fill="none" stroke="#373435" id="Drawing_230_0" stroke-width="2" stroke-linejoin="round" d="m 9047,5214 -21,-20" />
+    </g>
+    <g id="g1410">
+     <path fill="none" stroke="#373435" id="Drawing_231_0" stroke-width="2" stroke-linejoin="round" d="m 9047,5265 -21,25" />
+    </g>
+    <g id="g1413">
+     <path fill="none" stroke="#373435" id="Drawing_232_0" stroke-width="2" stroke-linejoin="round" d="m 9101,5265 20,25" />
+    </g>
+    <g id="g1416">
+     <path fill="none" stroke="#373435" id="Drawing_233_0" stroke-width="2" stroke-linejoin="round" d="m 9096,5214 25,-20" />
+    </g>
+    <g id="g1422" class="pi5-gpio-pad" data-pin="7">
+     <path fill="#ef8a32" stroke="none" d="m 8860,5498 v 46 h -92 v -96 h 92 z" id="path1418" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8768" y="5448" width="93" height="97" id="rect1420" />
+    </g>
+    <g id="g1425">
+     <path fill="none" stroke="#373435" id="Drawing_235_0" stroke-width="3" stroke-linejoin="round" d="m 8860,5498 v 46 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1431">
+     <path fill="#ffff99" stroke="none" d="m 8838,5497 v 25 h -49 v -53 h 49 z" id="path1427" />
+     <rect fill="none" stroke="none" x="8788" y="5469" width="51" height="54" id="rect1429" />
+    </g>
+    <g id="g1434">
+     <path fill="none" stroke="#373435" id="Drawing_237_0" stroke-width="3" stroke-linejoin="round" d="m 8838,5497 v 25 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g1437">
+     <path fill="none" stroke="#373435" id="Drawing_238_0" stroke-width="2" stroke-linejoin="round" d="m 8789,5473 -21,-25" />
+    </g>
+    <g id="g1440">
+     <path fill="none" stroke="#373435" id="Drawing_239_0" stroke-width="2" stroke-linejoin="round" d="m 8789,5522 -21,21" />
+    </g>
+    <g id="g1443">
+     <path fill="none" stroke="#373435" id="Drawing_240_0" stroke-width="2" stroke-linejoin="round" d="m 8839,5522 26,21" />
+    </g>
+    <g id="g1446">
+     <path fill="none" stroke="#373435" id="Drawing_241_0" stroke-width="2" stroke-linejoin="round" d="m 8839,5473 26,-25" />
+    </g>
+    <g id="g1452" class="pi5-gpio-pad" data-pin="8">
+     <path fill="#e4cb3f" stroke="none" d="m 8860,5240 v 50 h -92 v -96 h 92 z" id="path1448" class="pad-fill" />
+     <rect fill="none" stroke="none" x="8768" y="5194" width="93" height="97" id="rect1450" />
+    </g>
+    <g id="g1455">
+     <path fill="none" stroke="#373435" id="Drawing_243_0" stroke-width="3" stroke-linejoin="round" d="m 8860,5240 v 50 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1461">
+     <path fill="#ffff99" stroke="none" d="m 8838,5240 v 25 h -49 v -51 h 49 z" id="path1457" />
+     <rect fill="none" stroke="none" x="8788" y="5214" width="51" height="52" id="rect1459" />
+    </g>
+    <g id="g1464">
+     <path fill="none" stroke="#373435" id="Drawing_245_0" stroke-width="3" stroke-linejoin="round" d="m 8838,5240 v 25 h -49 v -51 h 49 z" />
+    </g>
+    <g id="g1467">
+     <path fill="none" stroke="#373435" id="Drawing_246_0" stroke-width="2" stroke-linejoin="round" d="m 8789,5214 -21,-20" />
+    </g>
+    <g id="g1470">
+     <path fill="none" stroke="#373435" id="Drawing_247_0" stroke-width="2" stroke-linejoin="round" d="m 8789,5265 -21,25" />
+    </g>
+    <g id="g1473">
+     <path fill="none" stroke="#373435" id="Drawing_248_0" stroke-width="2" stroke-linejoin="round" d="m 8839,5265 26,25" />
+    </g>
+    <g id="g1476">
+     <path fill="none" stroke="#373435" id="Drawing_249_0" stroke-width="2" stroke-linejoin="round" d="m 8839,5214 26,-20" />
+    </g>
+    <g id="g1482" class="pi5-gpio-pad" data-pin="17">
+     <path fill="#ef8a32" stroke="none" d="m 10158,5498 v 46 h -95 v -96 h 95 z" id="path1478" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10062" y="5448" width="97" height="97" id="rect1480" />
+    </g>
+    <g id="g1485">
+     <path fill="none" stroke="#373435" id="Drawing_251_0" stroke-width="3" stroke-linejoin="round" d="m 10158,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1491">
+     <path fill="#ffff99" stroke="none" d="m 10137,5497 v 25 h -53 v -53 h 53 z" id="path1487" />
+     <rect fill="none" stroke="none" x="10084" y="5469" width="54" height="54" id="rect1489" />
+    </g>
+    <g id="g1494">
+     <path fill="none" stroke="#373435" id="Drawing_253_0" stroke-width="3" stroke-linejoin="round" d="m 10137,5497 v 25 h -53 v -53 h 53 z" />
+    </g>
+    <g id="g1497">
+     <path fill="none" stroke="#373435" id="Drawing_254_0" stroke-width="2" stroke-linejoin="round" d="m 10084,5473 -21,-25" />
+    </g>
+    <g id="g1500">
+     <path fill="none" stroke="#373435" id="Drawing_255_0" stroke-width="2" stroke-linejoin="round" d="m 10084,5522 -21,21" />
+    </g>
+    <g id="g1503">
+     <path fill="none" stroke="#373435" id="Drawing_256_0" stroke-width="2" stroke-linejoin="round" d="m 10133,5522 25,21" />
+    </g>
+    <g id="g1506">
+     <path fill="none" stroke="#373435" id="Drawing_257_0" stroke-width="2" stroke-linejoin="round" d="m 10133,5473 25,-25" />
+    </g>
+    <g id="g1512" class="pi5-gpio-pad" data-pin="18">
+     <path fill="#e4cb3f" stroke="none" d="m 10158,5240 v 50 h -95 v -96 h 95 z" id="path1508" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10062" y="5194" width="97" height="97" id="rect1510" />
+    </g>
+    <g id="g1515">
+     <path fill="none" stroke="#373435" id="Drawing_259_0" stroke-width="3" stroke-linejoin="round" d="m 10158,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1521">
+     <path fill="#ffff99" stroke="none" d="m 10137,5240 v 25 h -53 v -51 h 53 z" id="path1517" />
+     <rect fill="none" stroke="none" x="10084" y="5214" width="54" height="52" id="rect1519" />
+    </g>
+    <g id="g1524">
+     <path fill="none" stroke="#373435" id="Drawing_261_0" stroke-width="3" stroke-linejoin="round" d="m 10137,5240 v 25 h -53 v -51 h 53 z" />
+    </g>
+    <g id="g1527">
+     <path fill="none" stroke="#373435" id="Drawing_262_0" stroke-width="2" stroke-linejoin="round" d="m 10084,5214 -21,-20" />
+    </g>
+    <g id="g1530">
+     <path fill="none" stroke="#373435" id="Drawing_263_0" stroke-width="2" stroke-linejoin="round" d="m 10084,5265 -21,25" />
+    </g>
+    <g id="g1533">
+     <path fill="none" stroke="#373435" id="Drawing_264_0" stroke-width="2" stroke-linejoin="round" d="m 10133,5265 25,25" />
+    </g>
+    <g id="g1536">
+     <path fill="none" stroke="#373435" id="Drawing_265_0" stroke-width="2" stroke-linejoin="round" d="m 10133,5214 25,-20" />
+    </g>
+    <g id="g1542" class="pi5-gpio-pad" data-pin="15">
+     <path fill="#329365" stroke="none" d="m 9897,5498 v 46 h -92 v -96 h 92 z" id="path1538" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9805" y="5448" width="93" height="97" id="rect1540" />
+    </g>
+    <g id="g1545">
+     <path fill="none" stroke="#373435" id="Drawing_267_0" stroke-width="3" stroke-linejoin="round" d="m 9897,5498 v 46 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1551">
+     <path fill="#ffff99" stroke="none" d="m 9875,5497 v 25 h -49 v -53 h 49 z" id="path1547" />
+     <rect fill="none" stroke="none" x="9826" y="5469" width="50" height="54" id="rect1549" />
+    </g>
+    <g id="g1554">
+     <path fill="none" stroke="#373435" id="Drawing_269_0" stroke-width="3" stroke-linejoin="round" d="m 9875,5497 v 25 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g1557">
+     <path fill="none" stroke="#373435" id="Drawing_270_0" stroke-width="2" stroke-linejoin="round" d="m 9826,5473 -21,-25" />
+    </g>
+    <g id="g1560">
+     <path fill="none" stroke="#373435" id="Drawing_271_0" stroke-width="2" stroke-linejoin="round" d="m 9822,5522 -20,21" />
+    </g>
+    <g id="g1563">
+     <path fill="none" stroke="#373435" id="Drawing_272_0" stroke-width="2" stroke-linejoin="round" d="m 9876,5522 21,21" />
+    </g>
+    <g id="g1566">
+     <path fill="none" stroke="#373435" id="Drawing_273_0" stroke-width="2" stroke-linejoin="round" d="m 9876,5473 21,-25" />
+    </g>
+    <g id="g1572" class="pi5-gpio-pad" data-pin="16">
+     <path fill="#2676bd" stroke="none" d="m 9897,5240 v 50 h -92 v -96 h 92 z" id="path1568" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9805" y="5194" width="93" height="97" id="rect1570" />
+    </g>
+    <g id="g1575">
+     <path fill="none" stroke="#373435" id="Drawing_275_0" stroke-width="3" stroke-linejoin="round" d="m 9897,5240 v 50 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1581">
+     <path fill="#ffff99" stroke="none" d="m 9875,5240 v 25 h -49 v -51 h 49 z" id="path1577" />
+     <rect fill="none" stroke="none" x="9826" y="5214" width="50" height="52" id="rect1579" />
+    </g>
+    <g id="g1584">
+     <path fill="none" stroke="#373435" id="Drawing_277_0" stroke-width="3" stroke-linejoin="round" d="m 9875,5240 v 25 h -49 v -51 h 49 z" />
+    </g>
+    <g id="g1587">
+     <path fill="none" stroke="#373435" id="Drawing_278_0" stroke-width="2" stroke-linejoin="round" d="m 9826,5214 -21,-20" />
+    </g>
+    <g id="g1590">
+     <path fill="none" stroke="#373435" id="Drawing_279_0" stroke-width="2" stroke-linejoin="round" d="m 9822,5265 -20,25" />
+    </g>
+    <g id="g1593">
+     <path fill="none" stroke="#373435" id="Drawing_280_0" stroke-width="2" stroke-linejoin="round" d="m 9876,5265 21,25" />
+    </g>
+    <g id="g1596">
+     <path fill="none" stroke="#373435" id="Drawing_281_0" stroke-width="2" stroke-linejoin="round" d="m 9876,5214 21,-20" />
+    </g>
+    <g id="g1602" class="pi5-gpio-pad" data-pin="13">
+     <path fill="#8350a3" stroke="none" d="m 9639,5498 v 46 h -95 v -96 h 95 z" id="path1598" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9544" y="5448" width="96" height="97" id="rect1600" />
+    </g>
+    <g id="g1605">
+     <path fill="none" stroke="#373435" id="Drawing_283_0" stroke-width="3" stroke-linejoin="round" d="m 9639,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1611">
+     <path fill="#ffff99" stroke="none" d="m 9619,5497 v 25 h -54 v -53 h 54 z" id="path1607" />
+     <rect fill="none" stroke="none" x="9565" y="5469" width="55" height="54" id="rect1609" />
+    </g>
+    <g id="g1614">
+     <path fill="none" stroke="#373435" id="Drawing_285_0" stroke-width="3" stroke-linejoin="round" d="m 9619,5497 v 25 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1617">
+     <path fill="none" stroke="#373435" id="Drawing_286_0" stroke-width="2" stroke-linejoin="round" d="m 9565,5473 -21,-25" />
+    </g>
+    <g id="g1620">
+     <path fill="none" stroke="#373435" id="Drawing_287_0" stroke-width="2" stroke-linejoin="round" d="m 9565,5522 -21,21" />
+    </g>
+    <g id="g1623">
+     <path fill="none" stroke="#373435" id="Drawing_288_0" stroke-width="2" stroke-linejoin="round" d="m 9619,5522 20,21" />
+    </g>
+    <g id="g1626">
+     <path fill="none" stroke="#373435" id="Drawing_289_0" stroke-width="2" stroke-linejoin="round" d="m 9615,5473 25,-25" />
+    </g>
+    <g id="g1632" class="pi5-gpio-pad" data-pin="14">
+     <path fill="#a8aaad" stroke="none" d="m 9639,5240 v 50 h -95 v -96 h 95 z" id="path1628" class="pad-fill" />
+     <rect fill="none" stroke="none" x="9544" y="5194" width="96" height="97" id="rect1630" />
+    </g>
+    <g id="g1635">
+     <path fill="none" stroke="#373435" id="Drawing_291_0" stroke-width="3" stroke-linejoin="round" d="m 9639,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1641">
+     <path fill="#ffff99" stroke="none" d="m 9619,5240 v 25 h -54 v -51 h 54 z" id="path1637" />
+     <rect fill="none" stroke="none" x="9565" y="5214" width="55" height="52" id="rect1639" />
+    </g>
+    <g id="g1644">
+     <path fill="none" stroke="#373435" id="Drawing_293_0" stroke-width="3" stroke-linejoin="round" d="m 9619,5240 v 25 h -54 v -51 h 54 z" />
+    </g>
+    <g id="g1647">
+     <path fill="none" stroke="#373435" id="Drawing_294_0" stroke-width="2" stroke-linejoin="round" d="m 9565,5214 -21,-20" />
+    </g>
+    <g id="g1650">
+     <path fill="none" stroke="#373435" id="Drawing_295_0" stroke-width="2" stroke-linejoin="round" d="m 9565,5265 -21,25" />
+    </g>
+    <g id="g1653">
+     <path fill="none" stroke="#373435" id="Drawing_296_0" stroke-width="2" stroke-linejoin="round" d="m 9619,5265 20,25" />
+    </g>
+    <g id="g1656">
+     <path fill="none" stroke="#373435" id="Drawing_297_0" stroke-width="2" stroke-linejoin="round" d="m 9615,5214 25,-20" />
+    </g>
+    <g id="g1662" class="pi5-gpio-pad" data-pin="23">
+     <path fill="#8350a3" stroke="none" d="m 10934,5498 v 46 h -95 v -96 h 95 z" id="path1658" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10839" y="5448" width="96" height="97" id="rect1660" />
+    </g>
+    <g id="g1665">
+     <path fill="none" stroke="#373435" id="Drawing_299_0" stroke-width="3" stroke-linejoin="round" d="m 10934,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1671">
+     <path fill="#ffff99" stroke="none" d="m 10913,5497 v 25 h -54 v -53 h 54 z" id="path1667" />
+     <rect fill="none" stroke="none" x="10859" y="5469" width="55" height="54" id="rect1669" />
+    </g>
+    <g id="g1674">
+     <path fill="none" stroke="#373435" id="Drawing_301_0" stroke-width="3" stroke-linejoin="round" d="m 10913,5497 v 25 h -54 v -53 h 54 z" />
+    </g>
+    <g id="g1677">
+     <path fill="none" stroke="#373435" id="Drawing_302_0" stroke-width="2" stroke-linejoin="round" d="m 10859,5473 -20,-25" />
+    </g>
+    <g id="g1680">
+     <path fill="none" stroke="#373435" id="Drawing_303_0" stroke-width="2" stroke-linejoin="round" d="m 10859,5522 -20,21" />
+    </g>
+    <g id="g1683">
+     <path fill="none" stroke="#373435" id="Drawing_304_0" stroke-width="2" stroke-linejoin="round" d="m 10913,5522 21,21" />
+    </g>
+    <g id="g1686">
+     <path fill="none" stroke="#373435" id="Drawing_305_0" stroke-width="2" stroke-linejoin="round" d="m 10913,5473 21,-25" />
+    </g>
+    <g id="g1692" class="pi5-gpio-pad" data-pin="24">
+     <path fill="#a8aaad" stroke="none" d="m 10934,5240 v 50 h -95 v -96 h 95 z" id="path1688" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10839" y="5194" width="96" height="97" id="rect1690" />
+    </g>
+    <g id="g1695">
+     <path fill="none" stroke="#373435" id="Drawing_307_0" stroke-width="3" stroke-linejoin="round" d="m 10934,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1701">
+     <path fill="#ffff99" stroke="none" d="m 10913,5240 v 25 h -54 v -51 h 54 z" id="path1697" />
+     <rect fill="none" stroke="none" x="10859" y="5214" width="55" height="52" id="rect1699" />
+    </g>
+    <g id="g1704">
+     <path fill="none" stroke="#373435" id="Drawing_309_0" stroke-width="3" stroke-linejoin="round" d="m 10913,5240 v 25 h -54 v -51 h 54 z" />
+    </g>
+    <g id="g1707">
+     <path fill="none" stroke="#373435" id="Drawing_310_0" stroke-width="2" stroke-linejoin="round" d="m 10859,5214 -20,-20" />
+    </g>
+    <g id="g1710">
+     <path fill="none" stroke="#373435" id="Drawing_311_0" stroke-width="2" stroke-linejoin="round" d="m 10859,5265 -20,25" />
+    </g>
+    <g id="g1713">
+     <path fill="none" stroke="#373435" id="Drawing_312_0" stroke-width="2" stroke-linejoin="round" d="m 10913,5265 21,25" />
+    </g>
+    <g id="g1716">
+     <path fill="none" stroke="#373435" id="Drawing_313_0" stroke-width="2" stroke-linejoin="round" d="m 10913,5214 21,-20" />
+    </g>
+    <g id="g1722" class="pi5-gpio-pad" data-pin="21">
+     <path fill="#ffffff" stroke="none" d="m 10676,5498 v 46 h -95 v -96 h 95 z" id="path1718" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10581" y="5448" width="96" height="97" id="rect1720" />
+    </g>
+    <g id="g1725">
+     <path fill="none" stroke="#373435" id="Drawing_315_0" stroke-width="3" stroke-linejoin="round" d="m 10676,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1731">
+     <path fill="#ffff99" stroke="none" d="m 10655,5497 v 25 h -53 v -53 h 53 z" id="path1727" />
+     <rect fill="none" stroke="none" x="10601" y="5469" width="55" height="54" id="rect1729" />
+    </g>
+    <g id="g1734">
+     <path fill="none" stroke="#373435" id="Drawing_317_0" stroke-width="3" stroke-linejoin="round" d="m 10655,5497 v 25 h -53 v -53 h 53 z" />
+    </g>
+    <g id="g1737">
+     <path fill="none" stroke="#373435" id="Drawing_318_0" stroke-width="2" stroke-linejoin="round" d="m 10602,5473 -21,-25" />
+    </g>
+    <g id="g1740">
+     <path fill="none" stroke="#373435" id="Drawing_319_0" stroke-width="2" stroke-linejoin="round" d="m 10602,5522 -21,21" />
+    </g>
+    <g id="g1743">
+     <path fill="none" stroke="#373435" id="Drawing_320_0" stroke-width="2" stroke-linejoin="round" d="m 10652,5522 25,21" />
+    </g>
+    <g id="g1746">
+     <path fill="none" stroke="#373435" id="Drawing_321_0" stroke-width="2" stroke-linejoin="round" d="m 10652,5473 25,-25" />
+    </g>
+    <g id="g1752" class="pi5-gpio-pad" data-pin="22">
+     <path fill="#252525" stroke="none" d="m 10676,5240 v 50 h -95 v -96 h 95 z" id="path1748" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10581" y="5194" width="96" height="97" id="rect1750" />
+    </g>
+    <g id="g1755">
+     <path fill="none" stroke="#373435" id="Drawing_323_0" stroke-width="3" stroke-linejoin="round" d="m 10676,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1761">
+     <path fill="#ffff99" stroke="none" d="m 10655,5240 v 25 h -53 v -51 h 53 z" id="path1757" />
+     <rect fill="none" stroke="none" x="10601" y="5214" width="55" height="52" id="rect1759" />
+    </g>
+    <g id="g1764">
+     <path fill="none" stroke="#373435" id="Drawing_325_0" stroke-width="3" stroke-linejoin="round" d="m 10655,5240 v 25 h -53 v -51 h 53 z" />
+    </g>
+    <g id="g1767">
+     <path fill="none" stroke="#373435" id="Drawing_326_0" stroke-width="2" stroke-linejoin="round" d="m 10602,5214 -21,-20" />
+    </g>
+    <g id="g1770">
+     <path fill="none" stroke="#373435" id="Drawing_327_0" stroke-width="2" stroke-linejoin="round" d="m 10602,5265 -21,25" />
+    </g>
+    <g id="g1773">
+     <path fill="none" stroke="#373435" id="Drawing_328_0" stroke-width="2" stroke-linejoin="round" d="m 10652,5265 25,25" />
+    </g>
+    <g id="g1776">
+     <path fill="none" stroke="#373435" id="Drawing_329_0" stroke-width="2" stroke-linejoin="round" d="m 10652,5214 25,-20" />
+    </g>
+    <g id="g1782" class="pi5-gpio-pad" data-pin="19">
+     <path fill="#80563d" stroke="none" d="m 10416,5498 v 46 h -92 v -96 h 92 z" id="path1778" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10324" y="5448" width="93" height="97" id="rect1780" />
+    </g>
+    <g id="g1785">
+     <path fill="none" stroke="#373435" id="Drawing_331_0" stroke-width="3" stroke-linejoin="round" d="m 10416,5498 v 46 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1791">
+     <path fill="#ffff99" stroke="none" d="m 10394,5497 v 25 h -49 v -53 h 49 z" id="path1787" />
+     <rect fill="none" stroke="none" x="10344" y="5469" width="51" height="54" id="rect1789" />
+    </g>
+    <g id="g1794">
+     <path fill="none" stroke="#373435" id="Drawing_333_0" stroke-width="3" stroke-linejoin="round" d="m 10394,5497 v 25 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g1797">
+     <path fill="none" stroke="#373435" id="Drawing_334_0" stroke-width="2" stroke-linejoin="round" d="m 10345,5473 -21,-25" />
+    </g>
+    <g id="g1800">
+     <path fill="none" stroke="#373435" id="Drawing_335_0" stroke-width="2" stroke-linejoin="round" d="m 10340,5522 -20,21" />
+    </g>
+    <g id="g1803">
+     <path fill="none" stroke="#373435" id="Drawing_336_0" stroke-width="2" stroke-linejoin="round" d="m 10394,5522 21,21" />
+    </g>
+    <g id="g1806">
+     <path fill="none" stroke="#373435" id="Drawing_337_0" stroke-width="2" stroke-linejoin="round" d="m 10394,5473 21,-25" />
+    </g>
+    <g id="g1812" class="pi5-gpio-pad" data-pin="20">
+     <path fill="#ce4c4c" stroke="none" d="m 10416,5240 v 50 h -92 v -96 h 92 z" id="path1808" class="pad-fill" />
+     <rect fill="none" stroke="none" x="10324" y="5194" width="93" height="97" id="rect1810" />
+    </g>
+    <g id="g1815">
+     <path fill="none" stroke="#373435" id="Drawing_339_0" stroke-width="3" stroke-linejoin="round" d="m 10416,5240 v 50 h -92 v -96 h 92 z" />
+    </g>
+    <g id="g1821">
+     <path fill="#ffff99" stroke="none" d="m 10394,5240 v 25 h -49 v -51 h 49 z" id="path1817" />
+     <rect fill="none" stroke="none" x="10344" y="5214" width="51" height="52" id="rect1819" />
+    </g>
+    <g id="g1824">
+     <path fill="none" stroke="#373435" id="Drawing_341_0" stroke-width="3" stroke-linejoin="round" d="m 10394,5240 v 25 h -49 v -51 h 49 z" />
+    </g>
+    <g id="g1827">
+     <path fill="none" stroke="#373435" id="Drawing_342_0" stroke-width="2" stroke-linejoin="round" d="m 10345,5214 -21,-20" />
+    </g>
+    <g id="g1830">
+     <path fill="none" stroke="#373435" id="Drawing_343_0" stroke-width="2" stroke-linejoin="round" d="m 10340,5265 -20,25" />
+    </g>
+    <g id="g1833">
+     <path fill="none" stroke="#373435" id="Drawing_344_0" stroke-width="2" stroke-linejoin="round" d="m 10394,5265 21,25" />
+    </g>
+    <g id="g1836">
+     <path fill="none" stroke="#373435" id="Drawing_345_0" stroke-width="2" stroke-linejoin="round" d="m 10394,5214 21,-20" />
+    </g>
+    <g id="g1842" class="pi5-gpio-pad" data-pin="25">
+     <path fill="#329365" stroke="none" d="m 11195,5498 v 46 h -95 v -96 h 95 z" id="path1838" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11100" y="5448" width="96" height="97" id="rect1840" />
+    </g>
+    <g id="g1845">
+     <path fill="none" stroke="#373435" id="Drawing_347_0" stroke-width="3" stroke-linejoin="round" d="m 11195,5498 v 46 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1851">
+     <path fill="#ffff99" stroke="none" d="m 11170,5497 v 25 h -49 v -53 h 49 z" id="path1847" />
+     <rect fill="none" stroke="none" x="11120" y="5469" width="51" height="54" id="rect1849" />
+    </g>
+    <g id="g1854">
+     <path fill="none" stroke="#373435" id="Drawing_349_0" stroke-width="3" stroke-linejoin="round" d="m 11170,5497 v 25 h -49 v -53 h 49 z" />
+    </g>
+    <g id="g1857">
+     <path fill="none" stroke="#373435" id="Drawing_350_0" stroke-width="2" stroke-linejoin="round" d="m 11121,5473 -21,-25" />
+    </g>
+    <g id="g1860">
+     <path fill="none" stroke="#373435" id="Drawing_351_0" stroke-width="2" stroke-linejoin="round" d="m 11121,5522 -21,21" />
+    </g>
+    <g id="g1863">
+     <path fill="none" stroke="#373435" id="Drawing_352_0" stroke-width="2" stroke-linejoin="round" d="m 11170,5522 25,21" />
+    </g>
+    <g id="g1866">
+     <path fill="none" stroke="#373435" id="Drawing_353_0" stroke-width="2" stroke-linejoin="round" d="m 11170,5473 25,-25" />
+    </g>
+    <g id="g1872" class="pi5-gpio-pad" data-pin="26">
+     <path fill="#2676bd" stroke="none" d="m 11195,5240 v 50 h -95 v -96 h 95 z" id="path1868" class="pad-fill" />
+     <rect fill="none" stroke="none" x="11100" y="5194" width="96" height="97" id="rect1870" />
+    </g>
+    <g id="g1875">
+     <path fill="none" stroke="#373435" id="Drawing_355_0" stroke-width="3" stroke-linejoin="round" d="m 11195,5240 v 50 h -95 v -96 h 95 z" />
+    </g>
+    <g id="g1881">
+     <path fill="#ffff99" stroke="none" d="m 11170,5240 v 25 h -49 v -51 h 49 z" id="path1877" />
+     <rect fill="none" stroke="none" x="11120" y="5214" width="51" height="52" id="rect1879" />
+    </g>
+    <g id="g1884">
+     <path fill="none" stroke="#373435" id="Drawing_357_0" stroke-width="3" stroke-linejoin="round" d="m 11170,5240 v 25 h -49 v -51 h 49 z" />
+    </g>
+    <g id="g1887">
+     <path fill="none" stroke="#373435" id="Drawing_358_0" stroke-width="2" stroke-linejoin="round" d="m 11121,5214 -21,-20" />
+    </g>
+    <g id="g1890">
+     <path fill="none" stroke="#373435" id="Drawing_359_0" stroke-width="2" stroke-linejoin="round" d="m 11121,5265 -21,25" />
+    </g>
+    <g id="g1893">
+     <path fill="none" stroke="#373435" id="Drawing_360_0" stroke-width="2" stroke-linejoin="round" d="m 11170,5265 25,25" />
+    </g>
+    <g id="g1896">
+     <path fill="none" stroke="#373435" id="Drawing_361_0" stroke-width="2" stroke-linejoin="round" d="m 11170,5214 25,-20" />
+    </g>
+   </g>
+   <g id="Drawing_362">
+    <rect fill="none" stroke="none" x="8013" y="4751" width="3268" height="232" id="rect1899" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="400" id="g1905">
+     </g>
+   </g>
+   <g id="Drawing_363">
+    <rect fill="none" stroke="none" x="7811" y="5490" width="128" height="232" id="rect1908" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="400" id="g1912">
+     </g>
+   </g>
+   <g id="DrawingGroup_10">
+    <g id="g1919">
+     <path fill="#ffffff" stroke="none" d="m 9790,9370 h 56 v 95 h 203 v -95 h 58 v 232 h -58 v -110 h -203 v 110 h -56 z" id="path1915" />
+     <rect fill="none" stroke="none" x="9789" y="9370" width="319" height="233" id="rect1917" />
+    </g>
+    <g id="g1925">
+     <path fill="#ffffff" stroke="none" d="m 10271,9396 v 180 h 68 21 l 19,-1 18,-3 16,-2 7,-1 10,-1 4,-2 8,-1 6,-5 6,-1 7,-1 4,-3 5,-5 4,-1 4,-3 4,-4 3,-4 5,-5 3,-3 2,-5 3,-7 4,-11 2,-11 1,-11 -1,-10 -2,-10 -4,-11 -3,-8 -2,-4 -3,-5 -5,-4 -3,-4 -4,-3 -4,-3 -4,-3 -5,-3 -4,-3 -7,-2 -6,-2 -6,-3 -8,-1 -4,-2 -10,-2 -7,-2 -16,-1 -18,-2 -19,-1 h -21 z m -56,-26 h 116 29 l 28,1 23,2 23,4 22,3 9,3 9,3 10,3 9,2 8,5 6,3 8,3 6,4 6,3 6,5 3,5 6,5 3,5 4,5 4,5 3,7 3,11 5,15 v 13 15 l -5,13 -3,12 -3,7 -4,6 -4,4 -3,6 -6,4 -3,6 -6,2 -6,6 -6,3 -8,3 -6,4 -8,3 -9,4 -10,3 -9,2 -9,3 -22,4 -23,3 -25,1 -26,3 h -29 -116 z" id="path1921" />
+     <rect fill="none" stroke="none" x="10215" y="9370" width="350" height="233" id="rect1923" />
+    </g>
+    <g id="g1931">
+     <path fill="#ffffff" stroke="none" d="m 10655,9370 h 83 l 105,158 109,-158 h 83 v 232 h -56 v -203 l -106,157 h -56 l -108,-157 v 203 h -54 z" id="path1927" />
+     <rect fill="none" stroke="none" x="10655" y="9370" width="381" height="233" id="rect1929" />
+    </g>
+    <g id="g1937">
+     <path fill="#ffffff" stroke="none" d="m 11144,9370 h 56 v 232 h -56 z" id="path1933" />
+     <rect fill="none" stroke="none" x="11144" y="9370" width="57" height="233" id="rect1935" />
+    </g>
+   </g>
+   <g id="DrawingGroup_11">
+    <g id="g1944">
+     <path fill="#cfcfcf" stroke="none" d="m 9761,10728 h -301 v -838 h 600 v 838 z" id="path1940" />
+     <rect fill="none" stroke="none" x="9460" y="9890" width="602" height="839" id="rect1942" />
+    </g>
+    <g id="g1947">
+     <path fill="none" stroke="#000000" id="Drawing_369_0" stroke-width="37" stroke-linejoin="round" d="m 9761,10728 h -301 v -838 h 600 v 838 z" />
+    </g>
+    <g id="Drawing_370">
+     <rect fill="none" stroke="none" x="9543" y="10318" width="460" height="493" id="rect1949" />
+     <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="400" id="g1961">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_12">
+    <g id="g1969">
+     <path fill="#3b3b3b" stroke="none" d="m 13627,9544 v 112 h -530 v -229 h 530 z" id="path1965" />
+     <rect fill="none" stroke="none" x="13097" y="9427" width="531" height="230" id="rect1967" />
+    </g>
+    <g id="g1972">
+     <path fill="none" stroke="#000000" id="Drawing_372_0" stroke-width="6" stroke-linejoin="round" d="m 13627,9544 v 112 h -530 v -229 h 530 z" />
+    </g>
+    <g id="g1978">
+     <path fill="#ffff99" stroke="none" d="m 13494,9494 h 46 v 96 h -95 v -96 z" id="path1974" />
+     <rect fill="none" stroke="none" x="13445" y="9494" width="96" height="97" id="rect1976" />
+    </g>
+    <g id="g1981">
+     <path fill="none" stroke="#373435" id="Drawing_374_0" stroke-width="3" stroke-linejoin="round" d="m 13494,9494 h 46 v 96 h -95 v -96 z" />
+    </g>
+    <g id="g1987">
+     <path fill="#ffff99" stroke="none" d="m 13494,9515 h 25 v 53 h -53 v -53 z" id="path1983" />
+     <rect fill="none" stroke="none" x="13466" y="9514" width="54" height="55" id="rect1985" />
+    </g>
+    <g id="g1990">
+     <path fill="none" stroke="#373435" id="Drawing_376_0" stroke-width="3" stroke-linejoin="round" d="m 13494,9515 h 25 v 53 h -53 v -53 z" />
+    </g>
+    <g id="g1993">
+     <path fill="none" stroke="#373435" id="Drawing_377_0" stroke-width="2" stroke-linejoin="round" d="m 13470,9568 -25,21" />
+    </g>
+    <g id="g1996">
+     <path fill="none" stroke="#373435" id="Drawing_378_0" stroke-width="2" stroke-linejoin="round" d="m 13519,9568 21,21" />
+    </g>
+    <g id="g1999">
+     <path fill="none" stroke="#373435" id="Drawing_379_0" stroke-width="2" stroke-linejoin="round" d="m 13519,9515 21,-21" />
+    </g>
+    <g id="g2002">
+     <path fill="none" stroke="#373435" id="Drawing_380_0" stroke-width="2" stroke-linejoin="round" d="m 13470,9515 -25,-21" />
+    </g>
+    <g id="g2008">
+     <path fill="#ffff99" stroke="none" d="m 13238,9494 h 44 v 96 h -95 v -96 z" id="path2004" />
+     <rect fill="none" stroke="none" x="13187" y="9494" width="96" height="97" id="rect2006" />
+    </g>
+    <g id="g2011">
+     <path fill="none" stroke="#373435" id="Drawing_382_0" stroke-width="3" stroke-linejoin="round" d="m 13238,9494 h 44 v 96 h -95 v -96 z" />
+    </g>
+    <g id="g2017">
+     <path fill="#ffff99" stroke="none" d="m 13238,9515 h 25 v 53 h -51 v -53 z" id="path2013" />
+     <rect fill="none" stroke="none" x="13212" y="9514" width="52" height="55" id="rect2015" />
+    </g>
+    <g id="g2020">
+     <path fill="none" stroke="#373435" id="Drawing_384_0" stroke-width="3" stroke-linejoin="round" d="m 13238,9515 h 25 v 53 h -51 v -53 z" />
+    </g>
+    <g id="g2023">
+     <path fill="none" stroke="#373435" id="Drawing_385_0" stroke-width="2" stroke-linejoin="round" d="m 13212,9568 -25,21" />
+    </g>
+    <g id="g2026">
+     <path fill="none" stroke="#373435" id="Drawing_386_0" stroke-width="2" stroke-linejoin="round" d="m 13263,9568 20,21" />
+    </g>
+    <g id="g2029">
+     <path fill="none" stroke="#373435" id="Drawing_387_0" stroke-width="2" stroke-linejoin="round" d="m 13263,9515 20,-21" />
+    </g>
+    <g id="g2032">
+     <path fill="none" stroke="#373435" id="Drawing_388_0" stroke-width="2" stroke-linejoin="round" d="m 13212,9515 -25,-21" />
+    </g>
+   </g>
+   <g id="DrawingGroup_13">
+    <g id="g2039">
+     <path fill="#565656" stroke="none" d="M 7467,8260 H 7330 V 6920 h 270 v 1340 z" id="path2035" />
+     <rect fill="none" stroke="none" x="7330" y="6920" width="271" height="1341" id="rect2037" />
+    </g>
+    <g id="g2042">
+     <path fill="none" stroke="#000000" id="Drawing_390_0" stroke-width="22" stroke-linejoin="round" d="M 7467,8260 H 7330 V 6920 h 270 v 1340 z" />
+    </g>
+    <g id="g2045">
+     <path fill="none" stroke="#000000" id="Drawing_391_0" stroke-width="22" stroke-linejoin="round" d="m 7540,8055 h -59 V 7044 h 119 v 1011 z" />
+    </g>
+   </g>
+   <g id="g2052">
+    <path fill="#000000" stroke="none" d="m 6956,8343 h 8 c -3,-3 -6,-6 -6,-8 -2,-1 -2,-4 -2,-7 0,-3 0,-5 2,-7 2,-3 3,-5 6,-7 -3,-3 -4,-6 -6,-9 -1,-3 -2,-5 -2,-9 0,-6 2,-12 5,-15 4,-5 11,-7 19,-7 h 41 c 0,-4 0,-5 2,-7 1,-2 5,-4 7,-4 2,0 4,2 6,4 2,2 3,3 3,8 v 15 h -57 c -4,0 -5,0 -6,1 -1,1 -2,3 -2,5 0,2 1,4 2,5 1,2 4,4 8,7 h 37 c 0,-3 0,-5 2,-7 1,-1 5,-3 7,-3 2,0 4,2 6,3 2,2 3,4 3,8 l -1,16 h -56 c -4,0 -5,0 -6,2 -1,0 -2,1 -2,3 0,3 1,6 2,7 1,3 4,4 8,6 h 37 c 0,-3 0,-5 2,-7 1,-1 5,-3 7,-3 2,0 4,2 6,3 2,2 2,4 2,8 v 15 c 0,4 0,7 -2,9 -1,1 -4,1 -6,2 -2,-1 -5,-1 -7,-2 -1,-2 -2,-5 -2,-8 h -47 c 0,3 0,6 -3,8 -2,1 -3,1 -6,2 -3,-1 -4,-1 -7,-3 -2,-1 -2,-4 -2,-8 z" id="path2048" />
+    <rect fill="none" stroke="none" x="6956" y="8262" width="84" height="109" id="rect2050" />
+   </g>
+   <g id="g2058">
+    <path fill="#000000" stroke="none" d="m 6915,8216 h 19 v 19 h -19 z m 41,-2 h 65 v -20 c 0,-5 1,-7 2,-9 3,-1 5,-2 7,-2 3,0 5,1 6,2 2,2 4,4 4,9 l -2,56 c 0,5 0,7 -2,8 -2,3 -3,4 -6,4 -2,0 -6,-1 -7,-4 -2,-1 -2,-3 -2,-8 v -20 h -47 v 14 c 0,4 0,6 -3,9 -2,2 -3,2 -5,2 -4,0 -5,0 -7,-2 -3,-2 -3,-5 -3,-9 z" id="path2054" />
+    <rect fill="none" stroke="none" x="6915" y="8182" width="126" height="81" id="rect2056" />
+   </g>
+   <g id="g2064">
+    <path fill="#000000" stroke="none" d="m 6960,8096 c -3,-1 -4,-4 -4,-6 0,-3 1,-5 4,-6 1,-1 4,-2 8,-2 h 12 c 4,0 7,1 9,2 2,1 2,3 2,6 0,2 0,5 -1,6 -1,1 -3,2 -7,2 -3,1 -6,2 -7,5 -4,4 -5,10 -5,17 0,8 3,15 9,19 4,4 10,7 17,7 7,0 13,-2 18,-7 3,-4 6,-11 6,-22 0,-7 0,-13 -3,-17 -1,-3 -2,-4 -4,-7 -4,-2 -4,-6 -4,-8 0,-1 1,-3 4,-5 1,-2 3,-2 5,-2 4,0 9,2 11,7 6,7 9,18 9,33 -1,13 -3,22 -9,30 -7,10 -18,15 -32,15 -11,0 -21,-4 -30,-12 -8,-8 -12,-19 -12,-31 0,-4 0,-8 1,-13 0,-3 1,-8 3,-11 z" id="path2060" />
+    <rect fill="none" stroke="none" x="6956" y="8078" width="84" height="86" id="rect2062" />
+   </g>
+   <g id="g2070">
+    <path fill="#000000" stroke="none" d="m 6956,8025 h 14 c -6,-7 -9,-10 -10,-15 -3,-4 -4,-8 -4,-12 0,-6 2,-10 7,-16 2,-3 5,-5 8,-5 3,0 5,1 7,2 2,3 4,5 4,6 -1,3 -2,5 -4,7 -2,3 -4,5 -4,6 0,3 2,6 6,11 3,5 7,9 14,16 h 27 v -22 c 0,-5 0,-7 2,-9 2,-2 5,-3 7,-3 2,0 4,1 6,3 1,2 3,4 3,9 l -1,49 c 0,5 0,8 -2,10 -1,1 -4,1 -6,1 -2,0 -5,0 -7,-1 -1,-2 -2,-5 -2,-10 v -9 h -47 v 6 c 0,5 0,7 -3,8 -2,1 -3,3 -6,3 -3,0 -4,-2 -7,-3 -2,-1 -2,-3 -2,-8 z" id="path2066" />
+    <rect fill="none" stroke="none" x="6956" y="7977" width="84" height="87" id="rect2068" />
+   </g>
+   <g id="g2076">
+    <path fill="#000000" stroke="none" d="m 6998,7880 c 7,0 13,1 20,5 6,3 12,8 16,15 3,7 5,14 5,22 -1,9 -2,15 -5,22 -4,7 -10,13 -16,16 -6,4 -13,5 -20,5 -7,0 -14,-1 -20,-5 -7,-3 -13,-9 -16,-16 -4,-7 -6,-14 -6,-22 0,-8 2,-15 6,-22 3,-7 9,-12 16,-15 6,-4 13,-5 20,-5 z m 0,15 c -6,0 -10,3 -15,6 -6,6 -9,13 -9,21 0,8 3,15 8,19 5,5 10,9 16,9 6,0 11,-4 16,-9 4,-4 7,-11 7,-19 0,-7 -3,-14 -7,-18 -5,-5 -10,-9 -16,-9 z" id="path2072" />
+    <rect fill="none" stroke="none" x="6956" y="7880" width="84" height="86" id="rect2074" />
+   </g>
+   <g id="g2082">
+    <path fill="#000000" stroke="none" d="m 7035,7847 c 1,1 2,3 3,3 2,1 0,3 0,4 0,2 0,4 -2,6 -1,1 -5,2 -9,2 h -13 c -4,0 -7,-1 -8,-2 -3,-2 -3,-4 -3,-6 0,-3 0,-4 1,-5 2,-2 3,-2 6,-4 3,0 5,-1 5,-2 2,-1 3,-3 6,-8 2,-4 2,-8 2,-13 0,-7 -1,-14 -6,-19 -2,-2 -6,-3 -9,-3 -4,0 -6,0 -8,2 -2,1 -4,3 -6,7 0,1 -3,7 -4,14 -2,10 -4,18 -7,21 -3,5 -8,7 -14,11 -5,2 -10,3 -16,3 -11,0 -19,-3 -26,-9 -8,-7 -12,-15 -12,-26 0,-5 0,-8 1,-12 1,-3 4,-7 5,-10 -5,-3 -6,-5 -6,-6 0,-4 1,-5 2,-6 3,-2 6,-4 11,-4 h 14 c 5,0 8,2 11,4 1,1 2,2 2,6 0,1 0,3 -1,5 -1,1 -5,3 -7,3 -4,1 -5,1 -6,1 -2,1 -5,5 -6,7 -1,4 -2,7 -2,11 0,6 1,12 4,14 3,4 9,6 12,6 2,0 5,-1 7,-2 3,-2 5,-4 5,-6 1,-3 2,-7 5,-16 1,-8 4,-15 7,-20 2,-3 5,-8 11,-10 6,-4 12,-5 19,-5 10,0 18,2 25,8 7,9 13,19 12,30 0,6 -3,8 -3,13 -1,6 -1,9 -2,13 z" id="path2078" />
+    <rect fill="none" stroke="none" x="6915" y="7783" width="127" height="80" id="rect2080" />
+   </g>
+   <g id="g2088">
+    <path fill="#000000" stroke="none" d="m 7021,7760 h -88 c 0,4 -2,7 -3,8 -2,1 -4,3 -7,3 -3,0 -4,0 -6,-3 -2,-1 -2,-4 -2,-9 v -34 c 0,-6 1,-11 4,-17 2,-5 5,-8 9,-12 3,-2 7,-4 13,-7 5,-2 10,-4 15,-6 5,-1 11,-2 18,-2 h 10 c 9,0 17,2 24,5 7,1 13,4 16,9 5,3 7,7 11,10 2,5 5,13 3,22 v 33 c 0,4 -1,7 -2,8 -2,3 -3,3 -6,3 -2,0 -4,0 -7,-3 -2,-1 -2,-4 -2,-8 z m 0,-17 v -16 c 0,-8 -1,-12 -4,-15 -3,-5 -8,-9 -13,-11 -6,-2 -11,-3 -20,-3 h -10 c -7,0 -14,1 -19,3 -8,4 -14,7 -16,11 -4,4 -6,8 -6,14 v 17 z" id="path2084" />
+    <rect fill="none" stroke="none" x="6915" y="7681" width="125" height="91" id="rect2086" />
+   </g>
+   <g id="g2094">
+    <path fill="#000000" stroke="none" d="m 6980,7509 c -2,4 -4,6 -5,9 0,3 -1,6 -1,9 0,7 1,12 4,16 0,1 2,1 3,1 1,0 2,-1 3,-2 1,-2 3,-6 3,-12 2,-12 3,-19 5,-23 3,-6 5,-10 10,-13 3,-3 8,-5 13,-5 6,0 10,2 15,8 6,7 11,17 9,30 0,4 -1,9 -2,13 -1,4 -2,8 -3,11 1,0 3,2 3,3 1,1 1,2 1,2 0,3 -1,5 -2,7 -2,1 -6,1 -11,1 h -7 c -4,0 -8,0 -9,-1 -2,-2 -4,-4 -4,-7 0,-1 0,-3 2,-5 2,-1 3,-2 5,-2 4,-3 5,-6 6,-9 1,-4 3,-9 3,-13 0,-7 -3,-13 -5,-18 -1,-2 -2,-3 -4,-3 -1,0 -3,1 -4,4 -3,4 -4,10 -5,18 -1,14 -3,22 -8,27 -5,5 -10,7 -15,7 -6,0 -11,-3 -16,-8 -6,-7 -8,-15 -8,-27 0,-4 0,-7 1,-11 0,-5 3,-7 4,-10 -1,0 -4,-2 -4,-3 -1,-2 -1,-2 -1,-2 0,-3 1,-5 4,-6 1,-1 4,-2 10,-2 h 4 c 4,0 7,1 9,1 2,2 4,4 4,7 0,2 0,3 -2,6 -1,1 -3,1 -5,2 z" id="path2090" />
+    <rect fill="none" stroke="none" x="6955" y="7489" width="86" height="76" id="rect2092" />
+   </g>
+   <g id="g2100">
+    <path fill="#000000" stroke="none" d="m 6915,7418 106,1 v -20 c 0,-5 0,-8 2,-10 3,-2 5,-2 7,-2 3,0 4,0 6,2 1,2 4,5 4,10 l -2,56 c 0,4 0,6 -2,9 -2,1 -3,2 -6,2 -2,0 -6,-1 -7,-2 -2,-3 -2,-5 -2,-9 v -20 h -88 v 13 c 0,5 0,7 -3,10 -2,1 -3,2 -7,2 -2,0 -4,-1 -6,-2 -2,-3 -2,-5 -2,-10 z" id="path2096" />
+    <rect fill="none" stroke="none" x="6915" y="7387" width="126" height="80" id="rect2098" />
+   </g>
+   <g id="g2106">
+    <path fill="#000000" stroke="none" d="m 6998,7285 c 7,0 13,1 20,5 6,3 12,8 16,15 3,7 5,15 5,22 -1,8 -2,15 -5,22 -4,7 -10,13 -16,16 -6,4 -13,5 -20,5 -7,0 -14,-1 -20,-5 -7,-3 -13,-9 -16,-16 -4,-7 -6,-14 -6,-22 0,-8 2,-15 6,-22 3,-7 9,-12 16,-15 6,-4 13,-5 20,-5 z m 0,15 c -6,-1 -10,3 -15,6 -6,6 -9,13 -9,21 0,8 3,15 8,19 5,5 10,9 16,9 6,0 11,-4 16,-9 4,-6 7,-11 7,-19 0,-7 -3,-14 -7,-18 -5,-6 -10,-9 -16,-9 z" id="path2102" />
+    <rect fill="none" stroke="none" x="6956" y="7285" width="84" height="86" id="rect2104" />
+   </g>
+   <g id="g2112">
+    <path fill="#000000" stroke="none" d="m 6974,7232 h 36 c 4,0 6,-1 7,-2 3,-3 4,-6 4,-12 0,-10 -3,-17 -6,-24 -1,-2 -2,-6 -2,-7 0,-2 1,-3 2,-5 2,-2 3,-2 7,-2 1,0 4,0 6,2 2,3 6,9 8,16 1,8 4,14 4,20 0,9 -4,17 -9,23 -4,5 -10,7 -17,7 h -40 v 6 c 0,5 0,7 -3,10 -2,1 -3,1 -5,1 -4,0 -5,0 -7,-1 -3,-3 -3,-5 -3,-10 v -6 h -23 c -7,0 -12,-1 -14,-2 -3,-1 -4,-4 -4,-6 0,-2 1,-5 4,-6 2,-2 7,-2 14,-2 h 23 v -31 c 0,-4 0,-7 3,-8 1,-2 4,-4 7,-4 2,0 3,2 5,4 3,1 3,4 3,8 z" id="path2108" />
+    <rect fill="none" stroke="none" x="6915" y="7180" width="126" height="86" id="rect2110" />
+   </g>
+   <g id="g2118">
+    <path fill="#000000" stroke="none" d="m 7135,8374 c 7,0 13,2 20,6 6,3 12,8 17,15 2,7 4,14 4,23 0,7 -2,14 -5,21 -4,7 -9,12 -15,16 -7,4 -14,5 -21,5 -7,0 -13,-2 -20,-5 -7,-4 -13,-9 -16,-16 -5,-7 -6,-14 -6,-21 0,-9 1,-16 6,-23 3,-7 9,-12 16,-15 7,-4 13,-6 20,-6 z m 0,17 c -4,0 -10,2 -14,5 -6,6 -9,13 -9,22 0,7 2,13 7,18 5,5 10,8 18,8 4,0 9,-2 14,-8 3,-4 7,-11 7,-18 0,-7 -4,-13 -7,-19 -5,-5 -10,-8 -16,-8 z" id="path2114" />
+    <rect fill="none" stroke="none" x="7093" y="8374" width="85" height="87" id="rect2116" />
+   </g>
+   <g id="g2124">
+    <path fill="#000000" stroke="none" d="m 7093,8338 h 8 c -2,-3 -3,-7 -4,-9 -3,-5 -4,-8 -4,-13 0,-9 4,-18 11,-23 5,-5 13,-6 21,-6 h 34 c 0,-4 0,-6 2,-9 1,-1 4,-2 6,-2 2,0 5,1 7,2 1,3 2,5 2,9 v 15 c 0,3 -1,7 -2,8 -2,3 -5,4 -7,4 -2,0 -5,-1 -6,-3 -2,-2 -3,-4 -2,-8 h -35 c -4,0 -6,1 -9,2 -3,4 -3,8 -3,12 0,4 0,9 2,11 3,3 5,6 11,10 h 33 c 0,-4 1,-7 2,-8 1,-2 4,-3 7,-3 2,0 5,1 7,2 1,2 2,5 2,8 v 19 c 0,5 -1,8 -2,10 -2,2 -5,2 -7,2 -3,0 -6,-1 -7,-5 -1,-1 -2,-3 -2,-8 h -46 c 0,4 -1,6 -3,8 -2,3 -4,3 -7,3 -2,0 -4,0 -5,-3 -3,-2 -4,-4 -4,-9 z" id="path2120" />
+    <rect fill="none" stroke="none" x="7093" y="8276" width="85" height="93" id="rect2122" />
+   </g>
+   <g id="g2130">
+    <path fill="#000000" stroke="none" d="m 7051,8143 h 49 c -2,-4 -4,-8 -5,-12 -2,-4 -3,-8 -3,-13 0,-12 5,-21 13,-29 8,-8 18,-12 31,-12 10,0 20,4 28,12 8,7 12,17 12,29 0,5 -2,10 -3,14 -1,4 -3,7 -6,11 h 9 v 20 c 0,4 -2,7 -3,8 -2,2 -6,3 -9,3 -2,0 -5,-1 -7,-3 -1,-1 -3,-4 -3,-8 v -3 h -85 v 2 c 0,5 0,7 -3,9 -1,2 -3,3 -6,3 -3,0 -5,0 -7,-3 -1,-1 -2,-4 -2,-9 z m 83,-49 c -7,0 -11,2 -16,7 -5,4 -7,10 -7,17 0,7 2,13 7,18 5,5 9,7 16,7 6,0 11,-2 15,-7 3,-4 5,-9 5,-18 0,-8 -2,-14 -5,-17 -4,-5 -9,-7 -15,-7 z" id="path2126" />
+    <rect fill="none" stroke="none" x="7051" y="8076" width="126" height="99" id="rect2128" />
+   </g>
+   <g id="g2136">
+    <path fill="#000000" stroke="none" d="m 7135,7979 c 7,0 13,2 20,6 6,3 12,8 17,15 2,7 4,14 4,23 0,7 -2,14 -5,21 -4,7 -9,12 -15,16 -7,3 -14,5 -21,5 -7,0 -13,-2 -20,-5 -7,-4 -13,-9 -16,-16 -5,-7 -6,-14 -6,-21 0,-9 1,-16 6,-23 3,-7 9,-13 16,-15 7,-4 13,-6 20,-6 z m 0,17 c -4,0 -10,2 -14,5 -6,5 -9,12 -9,22 0,7 2,13 7,18 5,5 10,8 18,8 4,0 9,-2 14,-8 3,-4 7,-11 7,-18 0,-7 -4,-13 -7,-19 -5,-5 -10,-8 -16,-8 z" id="path2132" />
+    <rect fill="none" stroke="none" x="7093" y="7979" width="85" height="87" id="rect2134" />
+   </g>
+   <g id="g2142">
+    <path fill="#000000" stroke="none" d="m 7111,7926 h 35 c 4,0 7,1 8,-1 2,-1 3,-7 3,-13 0,-9 -3,-17 -6,-24 -1,-2 -2,-3 -2,-6 0,-2 1,-3 3,-6 1,-1 4,-2 6,-2 2,0 4,1 6,2 3,4 6,9 8,17 2,7 4,14 4,19 0,10 -3,19 -7,23 -6,5 -12,9 -19,9 h -39 v 5 c 0,4 -1,8 -2,9 -3,1 -5,2 -7,2 -3,0 -5,-1 -6,-2 -3,-1 -4,-5 -4,-9 v -5 h -23 c -7,0 -11,-2 -14,-3 -3,-2 -4,-3 -4,-7 0,-1 0,-3 4,-6 2,-1 7,-2 15,-2 h 22 v -31 c 0,-3 1,-6 4,-8 1,-1 3,-2 6,-2 2,0 4,1 7,2 2,2 2,5 2,8 z" id="path2138" />
+    <rect fill="none" stroke="none" x="7051" y="7874" width="126" height="87" id="rect2140" />
+   </g>
+   <g id="g2148">
+    <path fill="#000000" stroke="none" d="m 7111,7827 h 35 c 4,0 7,0 8,-2 2,-2 3,-6 3,-12 0,-10 -3,-17 -6,-24 -1,-2 -2,-5 -2,-7 0,-1 1,-3 3,-5 1,-2 4,-2 6,-2 2,0 4,0 6,2 3,3 6,7 8,16 2,8 4,14 4,20 0,9 -3,17 -7,22 -6,6 -12,8 -19,8 h -39 v 6 c 0,5 -1,7 -2,10 -3,1 -5,1 -7,1 -3,0 -5,0 -6,-1 -3,-3 -4,-5 -4,-10 v -6 h -23 c -7,0 -11,-1 -14,-2 -3,-1 -4,-4 -4,-6 0,-2 0,-3 4,-6 2,-1 7,-2 15,-2 h 22 v -31 c 0,-4 1,-6 4,-8 2,-1 3,-4 6,-4 2,0 4,3 7,4 1,2 2,4 2,8 z" id="path2144" />
+    <rect fill="none" stroke="none" x="7051" y="7775" width="126" height="86" id="rect2146" />
+   </g>
+   <g id="g2154">
+    <path fill="#000000" stroke="none" d="m 7135,7680 c 7,0 13,2 20,6 6,3 12,8 17,15 2,7 4,14 4,23 0,7 -2,14 -5,21 -4,7 -9,12 -15,16 -7,3 -14,5 -21,5 -7,0 -13,-2 -20,-5 -7,-4 -13,-9 -16,-16 -5,-7 -6,-14 -6,-21 0,-9 1,-15 6,-23 3,-7 9,-13 16,-15 7,-4 13,-6 20,-6 z m 0,17 c -4,0 -10,2 -14,5 -6,5 -9,13 -9,22 0,7 2,13 7,18 5,5 10,8 18,8 4,0 9,-2 14,-8 3,-4 7,-11 7,-18 0,-7 -4,-13 -7,-19 -5,-5 -10,-8 -16,-8 z" id="path2150" />
+    <rect fill="none" stroke="none" x="7093" y="7680" width="85" height="87" id="rect2152" />
+   </g>
+   <g id="g2160">
+    <path fill="#000000" stroke="none" d="m 7093,7652 h 8 c -3,-3 -4,-6 -6,-8 -1,-1 -2,-5 -2,-7 0,-4 1,-5 2,-7 2,-3 4,-5 6,-7 -2,-4 -4,-6 -6,-9 -1,-3 -2,-5 -2,-9 0,-6 2,-12 6,-15 5,-5 10,-7 19,-7 h 41 c 0,-4 0,-6 2,-7 1,-3 4,-4 6,-4 2,0 5,1 7,4 1,1 2,3 2,8 v 15 h -57 c -2,0 -5,0 -6,1 -1,1 -1,3 -1,5 0,1 -1,2 1,5 1,1 5,4 8,7 h 37 c 0,-3 1,-6 3,-7 1,-3 4,-3 6,-3 2,0 5,0 7,3 1,1 2,4 2,8 v 16 h -57 c -2,0 -5,0 -6,2 -1,0 -1,1 -1,3 0,3 -1,5 1,7 2,1 5,4 8,6 h 37 c 0,-3 1,-6 3,-7 1,-2 4,-3 6,-3 2,0 5,1 7,3 1,1 2,4 2,8 v 13 c 0,4 -1,6 -2,9 -2,1 -5,1 -7,2 -2,-1 -5,-1 -6,-2 -2,-3 -3,-5 -3,-9 h -46 c 0,4 -1,6 -3,7 -2,3 -4,3 -7,4 -2,-1 -4,-1 -7,-4 -1,-1 -2,-3 -2,-7 z" id="path2156" />
+    <rect fill="none" stroke="none" x="7093" y="7572" width="85" height="106" id="rect2158" />
+   </g>
+   <g id="g2166">
+    <path fill="#000000" stroke="none" d="m 7118,7408 c -3,4 -5,6 -5,9 -1,3 -1,6 -1,10 0,6 1,12 3,15 2,1 3,3 3,3 1,0 2,-2 4,-4 0,-2 2,-6 3,-12 1,-10 3,-17 4,-22 3,-6 5,-11 10,-13 3,-4 8,-6 13,-6 6,0 10,2 15,8 6,9 9,18 9,30 0,4 -1,9 -1,14 -1,3 -2,7 -4,10 2,2 3,2 4,3 0,1 1,2 1,3 0,3 -1,4 -3,6 -2,1 -6,3 -11,3 h -6 c -4,0 -8,-2 -10,-3 -2,-2 -4,-3 -4,-6 0,-2 2,-3 3,-4 1,-3 3,-3 6,-4 2,-2 4,-6 5,-9 0,-4 2,-9 2,-13 0,-7 -2,-13 -4,-18 -1,-1 -3,-2 -3,-2 -3,0 -4,1 -6,3 -1,4 -3,10 -4,18 -2,14 -6,22 -9,27 -5,4 -8,7 -14,7 -6,0 -12,-2 -17,-8 -4,-6 -8,-15 -8,-26 0,-5 0,-10 1,-12 0,-3 3,-7 5,-9 -2,-1 -4,-3 -5,-4 0,0 -1,-1 -1,-2 0,-3 2,-4 4,-5 2,-2 5,-3 10,-3 l 4,1 c 4,0 8,0 9,1 4,1 5,3 5,7 0,1 -1,2 -3,5 -1,1 -3,2 -4,2 z" id="path2162" />
+    <rect fill="none" stroke="none" x="7093" y="7388" width="85" height="78" id="rect2164" />
+   </g>
+   <g id="g2172">
+    <path fill="#000000" stroke="none" d="m 7051,7321 h 19 v 20 h -19 z m 41,-2 h 65 l 1,-20 c 0,-4 0,-7 2,-9 2,-1 4,-2 6,-2 3,0 5,1 7,2 1,2 3,5 3,9 v 56 c 0,5 -2,7 -3,10 -2,1 -4,2 -7,2 -2,0 -4,-1 -6,-2 -2,-3 -3,-5 -3,-10 v -20 h -46 v 14 c 0,4 -1,6 -2,9 -3,2 -5,2 -7,2 -3,0 -5,0 -6,-2 -3,-3 -4,-5 -4,-9 z" id="path2168" />
+    <rect fill="none" stroke="none" x="7051" y="7288" width="126" height="80" id="rect2170" />
+   </g>
+   <g id="g2178">
+    <path fill="#000000" stroke="none" d="m 7051,7189 h 107 v -2 c 0,-5 0,-7 2,-8 2,-3 4,-4 6,-4 3,0 5,1 7,4 1,1 3,3 3,8 v 19 h -5 c 2,4 3,8 3,13 2,3 2,7 2,11 0,13 -4,24 -12,31 -8,7 -18,11 -28,11 -13,0 -23,-4 -31,-11 -8,-9 -13,-19 -13,-29 0,-5 1,-9 4,-13 1,-5 2,-9 6,-13 h -32 v 2 c 0,5 -1,7 -4,9 -1,2 -3,3 -6,3 -3,0 -5,-1 -7,-3 -1,-2 -2,-4 -2,-9 z m 86,17 c -7,0 -14,2 -19,7 -5,4 -7,10 -7,17 0,7 1,13 7,19 4,4 11,7 18,7 7,0 10,-2 15,-7 3,-4 6,-10 6,-19 0,-7 -1,-13 -5,-17 -5,-5 -9,-7 -15,-7 z" id="path2174" />
+    <rect fill="none" stroke="none" x="7051" y="7175" width="126" height="98" id="rect2176" />
+   </g>
+   <g id="g2184">
+    <path fill="#000000" stroke="none" d="m 7124,7085 v 68 c 9,-1 18,-3 24,-8 6,-5 10,-10 10,-19 0,-6 -3,-14 -9,-24 -3,-4 -4,-6 -4,-9 0,-2 1,-3 3,-4 1,-3 5,-3 8,-3 4,0 6,0 8,1 3,3 5,9 9,17 2,8 3,16 3,23 0,15 -3,25 -12,33 -9,9 -18,12 -29,12 -13,0 -23,-4 -30,-13 -8,-8 -12,-19 -12,-30 0,-7 1,-13 4,-19 1,-6 2,-10 3,-12 4,-4 6,-7 9,-9 4,-3 6,-4 10,-4 z m -19,19 v 49 c 2,-2 4,-6 6,-9 0,-5 1,-9 1,-15 0,-6 -1,-11 -1,-15 -2,-4 -4,-8 -6,-10 z" id="path2180" />
+    <rect fill="none" stroke="none" x="7093" y="7085" width="85" height="88" id="rect2182" />
+   </g>
+   <g id="DrawingGroup_14">
+    <g id="g2190">
+     <path fill="#7e7e7e" stroke="none" d="m 8331,9367 h -307 v -579 h 603 v 579 z" id="path2186" />
+     <rect fill="none" stroke="none" x="8024" y="8788" width="604" height="580" id="rect2188" />
+    </g>
+    <g id="g2193">
+     <path fill="none" stroke="#000000" id="Drawing_416_0" stroke-width="20" stroke-linejoin="round" d="m 8331,9367 h -307 v -579 h 603 v 579 z" />
+    </g>
+   </g>
+   <g id="g2200">
+    <path fill="#f2d592" stroke="none" d="m 7836,10277 c 0,154 -125,279 -279,279 -157,0 -282,-124 -282,-279 0,-153 125,-279 282,-279 154,0 279,125 279,279 z" id="path2196" />
+    <rect fill="none" stroke="none" x="7274" y="9998" width="563" height="559" id="rect2198" />
+   </g>
+   <g id="g2203">
+    <path fill="none" stroke="#000000" id="Drawing_418_0" stroke-width="8" stroke-linejoin="round" d="m 7836,10277 c 0,154 -125,279 -279,279 -157,0 -282,-124 -282,-279 0,-153 125,-279 282,-279 154,0 279,125 279,279 z" />
+   </g>
+   <g id="g2209">
+    <path fill="#ffffff" stroke="none" d="m 7687,10277 c 0,71 -59,128 -125,128 -70,0 -128,-57 -128,-128 0,-67 58,-125 128,-125 66,0 125,58 125,125 z" id="path2205" />
+    <rect fill="none" stroke="none" x="7434" y="10152" width="254" height="254" id="rect2207" />
+   </g>
+   <g id="g2212">
+    <path fill="none" stroke="#000000" id="Drawing_420_0" stroke-width="8" stroke-linejoin="round" d="m 7687,10277 c 0,71 -59,128 -125,128 -70,0 -128,-57 -128,-128 0,-67 58,-125 128,-125 66,0 125,58 125,125 z" />
+   </g>
+   <g id="DrawingGroup_15">
+    <g id="g2218">
+     <path fill="#f2d592" stroke="none" d="m 13676,5352 c 0,158 -128,283 -283,283 -152,0 -277,-125 -277,-283 0,-154 125,-279 277,-279 155,0 283,125 283,279 z" id="path2214" />
+     <rect fill="none" stroke="none" x="13116" y="5072" width="561" height="564" id="rect2216" />
+    </g>
+    <g id="g2221">
+     <path fill="none" stroke="#000000" id="Drawing_422_0" stroke-width="8" stroke-linejoin="round" d="m 13676,5352 c 0,158 -128,283 -283,283 -152,0 -277,-125 -277,-283 0,-154 125,-279 277,-279 155,0 283,125 283,279 z" />
+    </g>
+    <g id="g2227">
+     <path fill="#ffffff" stroke="none" d="m 13527,5356 c 0,70 -58,124 -128,124 -71,0 -125,-54 -125,-124 0,-71 54,-129 125,-129 70,0 128,58 128,129 z" id="path2223" />
+     <rect fill="none" stroke="none" x="13274" y="5227" width="254" height="254" id="rect2225" />
+    </g>
+    <g id="g2230">
+     <path fill="none" stroke="#000000" id="Drawing_424_0" stroke-width="8" stroke-linejoin="round" d="m 13527,5356 c 0,70 -58,124 -128,124 -71,0 -125,-54 -125,-124 0,-71 54,-129 125,-129 70,0 128,58 128,129 z" />
+    </g>
+   </g>
+   <g id="g2237">
+    <path fill="#f2d592" stroke="none" d="m 13668,10280 c 0,155 -125,278 -283,278 -152,0 -277,-123 -277,-278 0,-153 125,-278 277,-278 158,0 283,125 283,278 z" id="path2233" />
+    <rect fill="none" stroke="none" x="13107" y="10002" width="562" height="557" id="rect2235" />
+   </g>
+   <g id="g2240">
+    <path fill="none" stroke="#000000" id="Drawing_426_0" stroke-width="8" stroke-linejoin="round" d="m 13668,10280 c 0,155 -125,278 -283,278 -152,0 -277,-123 -277,-278 0,-153 125,-278 277,-278 158,0 283,125 283,278 z" />
+   </g>
+   <g id="g2246">
+    <path fill="#ffffff" stroke="none" d="m 13518,10281 c 0,71 -54,130 -125,130 -70,0 -128,-59 -128,-130 0,-71 58,-125 128,-125 71,0 125,54 125,125 z" id="path2242" />
+    <rect fill="none" stroke="none" x="13264" y="10156" width="255" height="256" id="rect2244" />
+   </g>
+   <g id="g2249">
+    <path fill="none" stroke="#000000" id="Drawing_428_0" stroke-width="8" stroke-linejoin="round" d="m 13518,10281 c 0,71 -54,130 -125,130 -70,0 -128,-59 -128,-130 0,-71 58,-125 128,-125 71,0 125,54 125,125 z" />
+   </g>
+   <g id="DrawingGroup_16">
+    <g id="g2255">
+     <path fill="#ffffff" stroke="none" d="m 8280,7240 c 9,0 14,6 25,8 19,-8 22,2 30,6 22,-4 31,8 40,16 h 11 c 32,19 49,57 55,75 5,-18 22,-56 52,-75 h 14 c 9,-8 15,-20 35,-16 10,-4 16,-14 34,-6 13,-4 23,-15 41,0 10,-8 26,-8 38,2 17,-2 20,4 27,8 3,0 28,-3 41,15 32,-6 38,16 28,35 9,12 14,20 -1,37 5,10 1,21 -10,35 2,14 -2,24 -15,32 2,19 -16,28 -22,34 -3,10 -6,20 -29,26 -5,16 -16,18 -31,24 42,24 80,56 80,139 l 7,10 c 48,32 93,127 25,204 -5,25 -13,44 -20,63 -10,78 -76,115 -95,118 -23,21 -51,39 -88,53 -36,36 -73,47 -111,47 h -3 c -37,0 -75,-11 -111,-47 -36,-14 -61,-32 -88,-53 -18,-3 -84,-40 -93,-118 -8,-19 -15,-38 -21,-63 -69,-77 -24,-172 25,-204 l 8,-10 c -3,-83 36,-115 77,-139 -13,-6 -23,-8 -29,-24 -22,-6 -27,-16 -30,-26 -5,-6 -26,-15 -22,-34 -11,-8 -19,-18 -14,-32 -11,-14 -17,-25 -11,-35 -13,-17 -8,-25 0,-37 -13,-19 -4,-41 26,-35 13,-18 39,-15 42,-15 4,-4 12,-10 28,-8 14,-10 25,-10 41,-2 5,-4 8,-8 14,-8 z" id="path2251" />
+     <rect fill="none" stroke="none" x="8090" y="7240" width="701" height="892" id="rect2253" />
+    </g>
+    <g id="g2258">
+     <path fill="none" stroke="#ffffff" id="Drawing_430_0" stroke-width="7" stroke-linejoin="round" d="m 8280,7240 c 9,0 14,6 25,8 19,-8 22,2 30,6 22,-4 31,8 40,16 h 11 c 32,19 49,57 55,75 5,-18 22,-56 52,-75 h 14 c 9,-8 15,-20 35,-16 10,-4 16,-14 34,-6 13,-4 23,-15 41,0 10,-8 26,-8 38,2 17,-2 20,4 27,8 3,0 28,-3 41,15 32,-6 38,16 28,35 9,12 14,20 -1,37 5,10 1,21 -10,35 2,14 -2,24 -15,32 2,19 -16,28 -22,34 -3,10 -6,20 -29,26 -5,16 -16,18 -31,24 42,24 80,56 80,139 l 7,10 c 48,32 93,127 25,204 -5,25 -13,44 -20,63 -10,78 -76,115 -95,118 -23,21 -51,39 -88,53 -36,36 -73,47 -111,47 h -3 c -37,0 -75,-11 -111,-47 -36,-14 -61,-32 -88,-53 -18,-3 -84,-40 -93,-118 -8,-19 -15,-38 -21,-63 -69,-77 -24,-172 25,-204 l 8,-10 c -3,-83 36,-115 77,-139 -13,-6 -23,-8 -29,-24 -22,-6 -27,-16 -30,-26 -5,-6 -26,-15 -22,-34 -11,-8 -19,-18 -14,-32 -11,-14 -17,-25 -11,-35 -13,-17 -8,-25 0,-37 -13,-19 -4,-41 26,-35 13,-18 39,-15 42,-15 4,-4 12,-10 28,-8 14,-10 25,-10 41,-2 5,-4 8,-8 14,-8 z" />
+    </g>
+    <g id="g2264">
+     <path fill="#00723e" stroke="none" d="m 8377,7433 c -14,54 -86,58 -111,54 5,-1 7,-4 7,-10 -2,-5 -27,0 -45,-8 8,-2 10,-2 15,-7 -18,-7 -33,-10 -45,-18 8,0 14,0 18,-6 -11,-5 -29,-10 -39,-24 8,0 14,0 18,-3 -14,-6 -24,-16 -32,-25 9,1 10,0 15,0 -7,-10 -23,-19 -27,-33 6,3 14,6 20,0 -3,-7 -18,-11 -25,-28 7,3 15,3 17,0 -2,-15 -10,-22 -17,-31 h 41 l -10,-14 c 18,-3 35,4 45,6 6,-6 0,-9 -6,-14 12,3 27,5 37,8 8,-3 -3,-10 -7,-16 22,6 27,11 39,13 6,-2 0,-7 -5,-16 17,9 27,16 33,23 3,-4 8,-7 3,-17 12,8 20,13 27,24 6,-5 5,-11 5,-16 l 29,28 c 0,0 2,-5 4,-12 27,27 68,96 10,123 -52,-42 -109,-71 -175,-92 86,45 133,79 161,111 z" id="path2260" />
+     <rect fill="none" stroke="none" x="8146" y="7260" width="276" height="230" id="rect2262" />
+    </g>
+    <g id="g2267">
+     <path fill="none" stroke="#ffffff" id="Drawing_432_0" stroke-width="7" stroke-linejoin="round" d="m 8216,7322 c 86,45 133,79 161,111 -14,54 -86,58 -111,54 5,-1 7,-4 7,-10 -2,-5 -27,0 -45,-8 8,-2 10,-2 15,-7 -18,-7 -33,-10 -45,-18 8,0 14,0 18,-6 -11,-5 -29,-10 -39,-24 8,0 14,0 18,-3 -14,-6 -24,-16 -32,-25 9,1 10,0 15,0 -7,-10 -23,-19 -27,-33 6,3 14,6 20,0 -3,-7 -18,-11 -25,-28 7,3 15,3 17,0 -2,-15 -10,-22 -17,-31 h 41 l -10,-14 c 18,-3 35,4 45,6 6,-6 0,-9 -6,-14 12,3 27,5 37,8 8,-3 -3,-10 -7,-16 22,6 27,11 39,13 6,-2 0,-7 -5,-16 17,9 27,16 33,23 3,-4 8,-7 3,-17 12,8 20,13 27,24 6,-5 5,-11 5,-16 l 29,28 c 0,0 2,-5 4,-12 27,27 68,96 10,123 -52,-42 -109,-71 -175,-92 z" />
+    </g>
+    <g id="g2273">
+     <path fill="#00723e" stroke="none" d="m 8507,7433 c 29,-32 75,-66 162,-111 -70,21 -128,50 -178,92 -56,-27 -18,-96 11,-123 0,7 2,12 5,12 9,-9 17,-19 30,-28 0,5 -1,11 2,16 7,-11 17,-16 29,-24 -7,10 -2,13 0,17 10,-7 18,-14 35,-23 -6,9 -10,14 -6,16 10,-2 21,-7 42,-13 -4,6 -17,13 -10,16 11,-3 24,-5 40,-8 -9,5 -14,8 -9,14 13,-2 30,-9 47,-6 l -13,14 c 0,0 25,0 44,0 -9,9 -14,16 -19,31 3,3 13,3 20,0 -10,17 -21,21 -27,28 6,6 12,3 20,0 -4,14 -18,23 -28,33 3,0 8,1 18,0 -10,9 -20,19 -32,25 3,3 9,3 17,3 -13,14 -27,19 -42,24 8,6 13,6 18,6 -10,8 -28,11 -43,18 4,5 5,5 13,7 -16,8 -39,3 -46,8 2,6 7,9 12,10 -26,4 -100,0 -112,-54 z" id="path2269" />
+     <rect fill="none" stroke="none" x="8461" y="7260" width="279" height="230" id="rect2271" />
+    </g>
+    <g id="g2276">
+     <path fill="none" stroke="#ffffff" id="Drawing_434_0" stroke-width="7" stroke-linejoin="round" d="m 8669,7322 c -70,21 -128,50 -178,92 -56,-27 -18,-96 11,-123 0,7 2,12 5,12 9,-9 17,-19 30,-28 0,5 -1,11 2,16 7,-11 17,-16 29,-24 -7,10 -2,13 0,17 10,-7 18,-14 35,-23 -6,9 -10,14 -6,16 10,-2 21,-7 42,-13 -4,6 -17,13 -10,16 11,-3 24,-5 40,-8 -9,5 -14,8 -9,14 13,-2 30,-9 47,-6 l -13,14 c 0,0 25,0 44,0 -9,9 -14,16 -19,31 3,3 13,3 20,0 -10,17 -21,21 -27,28 6,6 12,3 20,0 -4,14 -18,23 -28,33 3,0 8,1 18,0 -10,9 -20,19 -32,25 3,3 9,3 17,3 -13,14 -27,19 -42,24 8,6 13,6 18,6 -10,8 -28,11 -43,18 4,5 5,5 13,7 -16,8 -39,3 -46,8 2,6 7,9 12,10 -26,4 -100,0 -112,-54 29,-32 75,-66 162,-111 z" />
+    </g>
+    <g id="g2282">
+     <path fill="#00723e" stroke="none" d="m 8542,7885 c 0,54 -42,96 -100,96 -55,0 -102,-42 -102,-93 v -3 c 0,-50 47,-92 102,-92 55,0 100,42 100,92 z" id="path2278" />
+     <rect fill="none" stroke="none" x="8340" y="7793" width="203" height="189" id="rect2280" />
+    </g>
+    <g id="g2285">
+     <path fill="none" stroke="#ffffff" id="Drawing_436_0" stroke-width="7" stroke-linejoin="round" d="m 8542,7885 c 0,54 -42,96 -100,96 -55,0 -102,-42 -102,-93 v -3 c 0,-50 47,-92 102,-92 55,0 100,42 100,92 z" />
+    </g>
+    <g id="g2291">
+     <path fill="#00723e" stroke="none" d="m 8398,7759 c -31,50 -92,68 -133,38 -43,-25 -50,-89 -19,-138 34,-48 92,-69 136,-39 44,28 49,91 16,139 z" id="path2287" />
+     <rect fill="none" stroke="none" x="8227" y="7606" width="194" height="207" id="rect2289" />
+    </g>
+    <g id="g2294">
+     <path fill="none" stroke="#ffffff" id="Drawing_438_0" stroke-width="7" stroke-linejoin="round" d="m 8382,7620 c 44,28 49,91 16,139 -31,50 -92,68 -133,38 -43,-25 -50,-89 -19,-138 34,-48 92,-69 136,-39 z" />
+    </g>
+    <g id="g2300">
+     <path fill="#00723e" stroke="none" d="m 8496,7615 c 42,-28 102,-9 137,40 31,48 24,113 -17,138 -41,26 -103,10 -136,-39 -34,-50 -25,-111 16,-139 z" id="path2296" />
+     <rect fill="none" stroke="none" x="8459" y="7602" width="195" height="205" id="rect2298" />
+    </g>
+    <g id="g2303">
+     <path fill="none" stroke="#ffffff" id="Drawing_440_0" stroke-width="7" stroke-linejoin="round" d="m 8496,7615 c 42,-28 102,-9 137,40 31,48 24,113 -17,138 -41,26 -103,10 -136,-39 -34,-50 -25,-111 16,-139 z" />
+    </g>
+    <g id="g2309">
+     <path fill="#00723e" stroke="none" d="m 8170,7662 c 46,-10 15,188 -22,175 -38,-34 -54,-129 22,-175 z" id="path2305" />
+     <rect fill="none" stroke="none" x="8116" y="7662" width="78" height="177" id="rect2307" />
+    </g>
+    <g id="g2312">
+     <path fill="none" stroke="#ffffff" id="Drawing_442_0" stroke-width="7" stroke-linejoin="round" d="m 8170,7662 c 46,-10 15,188 -22,175 -38,-34 -54,-129 22,-175 z" />
+    </g>
+    <g id="g2318">
+     <path fill="#00723e" stroke="none" d="m 8698,7660 c 76,45 61,139 22,173 -38,17 -69,-184 -22,-173 z" id="path2314" />
+     <rect fill="none" stroke="none" x="8674" y="7660" width="79" height="176" id="rect2316" />
+    </g>
+    <g id="g2321">
+     <path fill="none" stroke="#ffffff" id="Drawing_444_0" stroke-width="7" stroke-linejoin="round" d="m 8698,7660 c 76,45 61,139 22,173 -38,17 -69,-184 -22,-173 z" />
+    </g>
+    <g id="g2327">
+     <path fill="#00723e" stroke="none" d="m 8542,7513 c 81,-13 145,32 142,120 -2,30 -168,-116 -142,-120 z" id="path2323" />
+     <rect fill="none" stroke="none" x="8539" y="7511" width="146" height="128" id="rect2325" />
+    </g>
+    <g id="g2330">
+     <path fill="none" stroke="#ffffff" id="Drawing_446_0" stroke-width="7" stroke-linejoin="round" d="m 8542,7513 c 81,-13 145,32 142,120 -2,30 -168,-116 -142,-120 z" />
+    </g>
+    <g id="g2336">
+     <path fill="#00723e" stroke="none" d="m 8325,7511 c 31,5 -139,151 -139,120 -5,-85 60,-130 139,-120 z" id="path2332" />
+     <rect fill="none" stroke="none" x="8185" y="7510" width="146" height="127" id="rect2334" />
+    </g>
+    <g id="g2339">
+     <path fill="none" stroke="#ffffff" id="Drawing_448_0" stroke-width="7" stroke-linejoin="round" d="m 8325,7511 c 31,5 -139,151 -139,120 -5,-85 60,-130 139,-120 z" />
+    </g>
+    <g id="g2345">
+     <path fill="#00723e" stroke="none" d="m 8440,7490 c 42,0 93,33 93,61 0,24 -37,46 -93,46 -57,0 -92,-26 -92,-51 0,-22 42,-58 92,-56 z" id="path2341" />
+     <rect fill="none" stroke="none" x="8348" y="7490" width="186" height="109" id="rect2343" />
+    </g>
+    <g id="g2348">
+     <path fill="none" stroke="#ffffff" id="Drawing_450_0" stroke-width="7" stroke-linejoin="round" d="m 8440,7490 c 42,0 93,33 93,61 0,24 -37,46 -93,46 -57,0 -92,-26 -92,-51 0,-22 42,-58 92,-56 z" />
+    </g>
+    <g id="g2354">
+     <path fill="#00723e" stroke="none" d="m 8442,8009 c 41,-1 96,16 96,32 0,19 -48,64 -97,64 -51,3 -101,-42 -101,-56 0,-22 61,-40 102,-40 z" id="path2350" />
+     <rect fill="none" stroke="none" x="8340" y="8009" width="199" height="98" id="rect2352" />
+    </g>
+    <g id="g2357">
+     <path fill="none" stroke="#ffffff" id="Drawing_452_0" stroke-width="7" stroke-linejoin="round" d="m 8442,8009 c 41,-1 96,16 96,32 0,19 -48,64 -97,64 -51,3 -101,-42 -101,-56 0,-22 61,-40 102,-40 z" />
+    </g>
+    <g id="g2363">
+     <path fill="#00723e" stroke="none" d="m 8307,8007 c -20,14 -76,7 -117,-51 -26,-48 -24,-97 -2,-107 27,-22 68,4 102,42 31,34 45,94 17,116 z" id="path2359" />
+     <rect fill="none" stroke="none" x="8171" y="7841" width="153" height="174" id="rect2361" />
+    </g>
+    <g id="g2366">
+     <path fill="none" stroke="#ffffff" id="Drawing_454_0" stroke-width="7" stroke-linejoin="round" d="m 8290,7891 c 31,34 45,94 17,116 -20,14 -76,7 -117,-51 -26,-48 -24,-97 -2,-107 27,-22 68,4 102,42 z" />
+    </g>
+    <g id="g2372">
+     <path fill="#00723e" stroke="none" d="m 8585,7880 c 37,-39 75,-66 103,-47 18,19 28,85 -3,126 -43,61 -103,65 -125,48 -23,-24 -4,-90 25,-127 z" id="path2368" />
+     <rect fill="none" stroke="none" x="8550" y="7826" width="157" height="191" id="rect2370" />
+    </g>
+    <g id="g2375">
+     <path fill="none" stroke="#ffffff" id="Drawing_456_0" stroke-width="7" stroke-linejoin="round" d="m 8585,7880 c 37,-39 75,-66 103,-47 18,19 28,85 -3,126 -43,61 -103,65 -125,48 -23,-24 -4,-90 25,-127 z" />
+    </g>
+   </g>
+   <g id="Drawing_457">
+    <rect fill="none" stroke="none" x="9696" y="5739" width="1607" height="240" id="rect2378" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="212px" font-style="normal" font-weight="700" id="g2384">
+     </g>
+   </g>
+   <g id="Drawing_458">
+    <rect fill="none" stroke="none" x="14232" y="6738" width="1447" height="188" id="rect2387" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="141px" font-style="normal" font-weight="700" id="g2393">
+     </g>
+   </g>
+   <g id="DrawingGroup_17">
+    <g id="DrawingGroup_18">
+     <g id="g2400">
+      <path fill="#eeeeee" stroke="none" d="M 8435,6974 H 7900 V 5700 h 1070 v 1274 z" id="path2396" />
+      <rect fill="none" stroke="none" x="7900" y="5700" width="1071" height="1275" id="rect2398" />
+     </g>
+     <g id="g2403">
+      <path fill="none" stroke="#000000" id="Drawing_460_0" stroke-width="10" stroke-linejoin="round" d="M 8435,6974 H 7900 V 5700 h 1070 v 1274 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_19">
+     <g id="g2410">
+      <path fill="#313739" stroke="none" d="m 8475,6634 -126,29 v -25 l 87,-18 -86,-22 v -29 l 87,-19 -87,-18 v -24 l 125,28 v 26 l -93,23 93,23 z" id="path2406" />
+      <rect fill="none" stroke="none" x="8349" y="6508" width="127" height="156" id="rect2408" />
+     </g>
+     <g id="g2416">
+      <path fill="#313739" stroke="none" d="m 8372,6497 h -21 v -22 h 21 z m 103,2 -89,-2 v -22 h 89 z" id="path2412" />
+      <rect fill="none" stroke="none" x="8351" y="6474" width="125" height="26" id="rect2414" />
+     </g>
+     <g id="g2422">
+      <path fill="#313739" stroke="none" d="m 8385,6464 v -13 h -7 c -9,0 -14,0 -17,-2 -4,-2 -7,-5 -9,-9 -3,-4 -4,-9 -4,-15 0,-7 1,-13 4,-20 l 15,4 c 0,3 -1,7 -1,10 0,4 0,6 2,7 3,1 7,3 12,3 h 5 v -18 h 18 v 18 h 73 v 22 h -73 v 13 z" id="path2418" />
+      <rect fill="none" stroke="none" x="8348" y="6405" width="129" height="60" id="rect2420" />
+     </g>
+     <g id="g2428">
+      <path fill="#313739" stroke="none" d="m 8372,6398 h -21 v -22 h 21 z m 103,2 -89,-2 v -22 h 89 z" id="path2424" />
+      <rect fill="none" stroke="none" x="8351" y="6375" width="125" height="26" id="rect2426" />
+     </g>
+     <g id="g2434">
+      <path fill="#313739" stroke="none" d="m 8478,6322 -129,-29 v -18 l 129,31 z" id="path2430" />
+      <rect fill="none" stroke="none" x="8348" y="6275" width="131" height="48" id="rect2432" />
+     </g>
+     <g id="g2440">
+      <path fill="#313739" stroke="none" d="m 8352,6220 v -46 c 0,-10 0,-17 1,-21 1,-5 3,-9 5,-12 2,-5 6,-7 9,-10 5,-2 12,-3 17,-3 5,0 10,1 15,5 5,3 8,7 10,11 3,-7 6,-13 12,-16 7,-5 13,-6 19,-6 6,0 12,1 16,4 5,2 11,5 13,10 4,5 6,10 6,15 0,5 1,15 1,30 v 39 z m 19,-24 h 30 v -14 c 0,-9 0,-15 -1,-18 0,-4 -1,-7 -3,-9 -3,-2 -6,-4 -10,-4 -3,0 -7,0 -10,3 -4,2 -5,5 -5,9 0,3 0,10 0,19 z m 51,0 h 33 v -21 c 0,-8 -1,-14 -1,-16 0,-4 -2,-6 -5,-9 -2,-2 -6,-3 -10,-3 -4,0 -6,0 -9,2 -2,2 -5,5 -7,7 -1,4 -1,11 -1,23 z" id="path2436" />
+      <rect fill="none" stroke="none" x="8352" y="6121" width="125" height="100" id="rect2438" />
+     </g>
+     <g id="g2446">
+      <path fill="#313739" stroke="none" d="m 8476,6076 h -104 v 35 h -20 v -95 h 20 v 35 h 104 z" id="path2442" />
+      <rect fill="none" stroke="none" x="8352" y="6016" width="125" height="96" id="rect2444" />
+     </g>
+     <g id="Drawing_468">
+      <rect fill="none" stroke="none" x="8353" y="5689" width="505" height="1322" id="rect2448" />
+      <g fill="#232629" stroke="none" font-family="'Arial embedded'" font-size="141px" font-style="normal" font-weight="400" id="g2456">
+       <g transform="rotate(-90,8606,6760)" id="g2454">
+        </g>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_20">
+    <g id="Drawing_469">
+     <rect fill="none" stroke="none" x="11433" y="6183" width="1425" height="232" id="rect2461" />
+     <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="109px" font-style="normal" font-weight="400" id="g2467">
+      </g>
+    </g>
+    <g id="g2471">
+     <path fill="none" stroke="#ffffff" id="Drawing_470_0" stroke-width="20" stroke-linejoin="round" d="m 12180,6325 h -771 v -189 h 1541 v 189 z" />
+    </g>
+   </g>
+   <g id="Drawing_471">
+    <rect fill="none" stroke="none" x="15270" y="8420" width="467" height="232" id="rect2474" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="141px" font-style="normal" font-weight="400" id="g2480">
+     </g>
+   </g>
+   <g id="Drawing_472">
+    <rect fill="none" stroke="none" x="15172" y="5058" width="467" height="232" id="rect2483" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="141px" font-style="normal" font-weight="400" id="g2489">
+     </g>
+   </g>
+   <g id="Drawing_473">
+    <rect fill="none" stroke="none" x="11184" y="10115" width="232" height="470" id="rect2492" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2500">
+     <g transform="rotate(-90,11282,10584)" id="g2498">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_474">
+    <rect fill="none" stroke="none" x="12391" y="8749" width="233" height="728" id="rect2503" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2511">
+     <g transform="rotate(-90,12489,9476)" id="g2509">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_21">
+    <g id="DrawingGroup_22">
+     <g id="g2518">
+      <path fill="#cfcfcf" stroke="none" d="m 7870,10344 v -354 h 830 v 710 h -830 z" id="path2514" />
+      <rect fill="none" stroke="none" x="7870" y="9990" width="831" height="711" id="rect2516" />
+     </g>
+     <g id="g2521">
+      <path fill="none" stroke="#000000" id="Drawing_476_0" stroke-width="21" stroke-linejoin="round" d="m 7870,10344 v -354 h 830 v 710 h -830 z" />
+     </g>
+    </g>
+    <g id="Drawing_477">
+     <rect fill="none" stroke="none" x="8022" y="10150" width="625" height="232" id="rect2524" />
+     <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="700" id="g2530">
+      </g>
+    </g>
+    <g id="Drawing_479">
+     <rect fill="none" stroke="none" x="7894" y="10736" width="978" height="232" id="rect2542" />
+     <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="700" id="g2548">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_480">
+    <rect fill="none" stroke="none" x="7245" y="9298" width="232" height="470" id="rect2552" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2560">
+     <g transform="rotate(-90,7343,9767)" id="g2558">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_481">
+    <rect fill="none" stroke="none" x="7806" y="9539" width="126" height="278" id="rect2563" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2571">
+     <g transform="rotate(-90,7904,9816)" id="g2569">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_23">
+    <g id="g2578">
+     <path fill="#3b3b3b" stroke="none" d="m 13628,9791 v 112 h -530 v -229 h 530 z" id="path2574" />
+     <rect fill="none" stroke="none" x="13098" y="9673" width="531" height="231" id="rect2576" />
+    </g>
+    <g id="g2581">
+     <path fill="none" stroke="#000000" id="Drawing_483_0" stroke-width="6" stroke-linejoin="round" d="m 13628,9791 v 112 h -530 v -229 h 530 z" />
+    </g>
+    <g id="g2587">
+     <path fill="#ffff99" stroke="none" d="m 13495,9742 h 46 v 96 h -95 v -96 z" id="path2583" />
+     <rect fill="none" stroke="none" x="13446" y="9741" width="96" height="98" id="rect2585" />
+    </g>
+    <g id="g2590">
+     <path fill="none" stroke="#373435" id="Drawing_485_0" stroke-width="3" stroke-linejoin="round" d="m 13495,9742 h 46 v 96 h -95 v -96 z" />
+    </g>
+    <g id="g2596">
+     <path fill="#ffff99" stroke="none" d="m 13495,9763 h 25 v 53 h -53 v -53 z" id="path2592" />
+     <rect fill="none" stroke="none" x="13467" y="9762" width="54" height="55" id="rect2594" />
+    </g>
+    <g id="g2599">
+     <path fill="none" stroke="#373435" id="Drawing_487_0" stroke-width="3" stroke-linejoin="round" d="m 13495,9763 h 25 v 53 h -53 v -53 z" />
+    </g>
+    <g id="g2602">
+     <path fill="none" stroke="#373435" id="Drawing_488_0" stroke-width="2" stroke-linejoin="round" d="m 13471,9816 -25,21" />
+    </g>
+    <g id="g2605">
+     <path fill="none" stroke="#373435" id="Drawing_489_0" stroke-width="2" stroke-linejoin="round" d="m 13520,9816 21,21" />
+    </g>
+    <g id="g2608">
+     <path fill="none" stroke="#373435" id="Drawing_490_0" stroke-width="2" stroke-linejoin="round" d="m 13520,9763 21,-21" />
+    </g>
+    <g id="g2611">
+     <path fill="none" stroke="#373435" id="Drawing_491_0" stroke-width="2" stroke-linejoin="round" d="m 13471,9763 -25,-21" />
+    </g>
+    <g id="g2617">
+     <path fill="#ffff99" stroke="none" d="m 13240,9742 h 44 v 96 h -95 v -96 z" id="path2613" />
+     <rect fill="none" stroke="none" x="13189" y="9741" width="96" height="98" id="rect2615" />
+    </g>
+    <g id="g2620">
+     <path fill="none" stroke="#373435" id="Drawing_493_0" stroke-width="3" stroke-linejoin="round" d="m 13240,9742 h 44 v 96 h -95 v -96 z" />
+    </g>
+    <g id="g2626">
+     <path fill="#ffff99" stroke="none" d="m 13239,9763 h 25 v 53 h -51 v -53 z" id="path2622" />
+     <rect fill="none" stroke="none" x="13213" y="9762" width="52" height="55" id="rect2624" />
+    </g>
+    <g id="g2629">
+     <path fill="none" stroke="#373435" id="Drawing_495_0" stroke-width="3" stroke-linejoin="round" d="m 13239,9763 h 25 v 53 h -51 v -53 z" />
+    </g>
+    <g id="g2632">
+     <path fill="none" stroke="#373435" id="Drawing_496_0" stroke-width="2" stroke-linejoin="round" d="m 13214,9816 -25,21" />
+    </g>
+    <g id="g2635">
+     <path fill="none" stroke="#373435" id="Drawing_497_0" stroke-width="2" stroke-linejoin="round" d="m 13264,9816 20,21" />
+    </g>
+    <g id="g2638">
+     <path fill="none" stroke="#373435" id="Drawing_498_0" stroke-width="2" stroke-linejoin="round" d="m 13264,9763 20,-21" />
+    </g>
+    <g id="g2641">
+     <path fill="none" stroke="#373435" id="Drawing_499_0" stroke-width="2" stroke-linejoin="round" d="m 13214,9763 -25,-21" />
+    </g>
+   </g>
+   <g id="DrawingGroup_24">
+    <g id="DrawingGroup_25">
+     <g id="g2645">
+      <path fill="none" stroke="#000000" id="Drawing_500_0" stroke-width="6" stroke-linejoin="round" d="m 9380,10445 v 112 h -530 v -229 h 530 z" />
+     </g>
+     <g id="g2650">
+      <path fill="#ffcc99" stroke="none" d="m 9243,10530 c -16,0 -29,-3 -42,-11 -13,-8 -22,-17 -30,-30 -8,-14 -11,-27 -11,-42 0,-15 3,-28 11,-41 8,-14 17,-23 30,-31 13,-8 26,-11 42,-11 15,0 28,3 41,11 13,8 22,17 30,31 8,13 11,26 11,41 0,15 -3,28 -11,42 -8,13 -17,22 -30,30 -13,8 -26,11 -41,11 z" id="path2647" />
+      <path fill="none" stroke="#ffcc99" id="Drawing_501_0" stroke-linejoin="round" d="m 9243,10530 c -16,0 -29,-3 -42,-11 -13,-8 -22,-17 -30,-30 -8,-14 -11,-27 -11,-42 0,-15 3,-28 11,-41 8,-14 17,-23 30,-31 13,-8 26,-11 42,-11 15,0 28,3 41,11 13,8 22,17 30,31 8,13 11,26 11,41 0,15 -3,28 -11,42 -8,13 -17,22 -30,30 -13,8 -26,11 -41,11 z" />
+     </g>
+     <g id="g2655">
+      <path fill="#ffffff" stroke="none" d="m 9244,10507 c -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-21 -6,-10 -8,-19 -8,-30 0,-11 2,-20 8,-29 5,-10 12,-17 21,-22 10,-6 19,-8 30,-8 10,0 19,2 29,8 9,5 16,12 21,22 6,9 8,18 8,29 0,11 -2,20 -8,30 -5,9 -12,16 -21,21 -10,6 -19,8 -29,8 z" id="path2652" />
+      <path fill="none" stroke="#ffffff" id="Drawing_502_0" stroke-linejoin="round" d="m 9244,10507 c -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-21 -6,-10 -8,-19 -8,-30 0,-11 2,-20 8,-29 5,-10 12,-17 21,-22 10,-6 19,-8 30,-8 10,0 19,2 29,8 9,5 16,12 21,22 6,9 8,18 8,29 0,11 -2,20 -8,30 -5,9 -12,16 -21,21 -10,6 -19,8 -29,8 z" />
+     </g>
+     <g id="g2660">
+      <path fill="#ffcc99" stroke="none" d="m 8990,10530 h -83 v -166 h 166 v 166 z" id="path2657" />
+      <path fill="none" stroke="#ffcc99" id="Drawing_503_0" stroke-linejoin="round" d="m 8990,10530 h -83 v -166 h 166 v 166 z" />
+     </g>
+     <g id="g2665">
+      <path fill="#ffffff" stroke="none" d="m 8989,10507 c -11,0 -20,-2 -29,-8 -10,-5 -17,-12 -22,-21 -6,-10 -8,-19 -8,-30 0,-11 2,-20 8,-29 5,-10 12,-17 22,-22 9,-6 18,-8 29,-8 11,0 20,2 30,8 9,5 16,12 21,22 6,9 8,18 8,29 0,11 -2,20 -8,30 -5,9 -12,16 -21,21 -10,6 -19,8 -30,8 z" id="path2662" />
+      <path fill="none" stroke="#ffffff" id="Drawing_504_0" stroke-linejoin="round" d="m 8989,10507 c -11,0 -20,-2 -29,-8 -10,-5 -17,-12 -22,-21 -6,-10 -8,-19 -8,-30 0,-11 2,-20 8,-29 5,-10 12,-17 22,-22 9,-6 18,-8 29,-8 11,0 20,2 30,8 9,5 16,12 21,22 6,9 8,18 8,29 0,11 -2,20 -8,30 -5,9 -12,16 -21,21 -10,6 -19,8 -30,8 z" />
+     </g>
+    </g>
+    <g id="g2669">
+     <path fill="none" stroke="#ffffff" id="Drawing_505_0" stroke-width="30" stroke-linejoin="round" d="m 9114,10565 h -266 v -236 h 531 v 236 z" />
+    </g>
+   </g>
+   <g id="DrawingGroup_26">
+    <g id="DrawingGroup_27">
+     <g id="g2676">
+      <path fill="#868686" stroke="none" d="m 12721,5787 v 33 h -125 v -62 h 125 z" id="path2672" />
+      <rect fill="none" stroke="none" x="12596" y="5758" width="126" height="63" id="rect2674" />
+     </g>
+     <g id="g2679">
+      <path fill="none" stroke="#000000" id="Drawing_507_0" stroke-width="15" stroke-linejoin="round" d="m 12721,5787 v 33 h -125 v -62 h 125 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_28">
+     <g id="g2686">
+      <path fill="#868686" stroke="none" d="m 12716,5883 v 29 h -121 v -62 h 121 z" id="path2682" />
+      <rect fill="none" stroke="none" x="12595" y="5850" width="122" height="63" id="rect2684" />
+     </g>
+     <g id="g2689">
+      <path fill="none" stroke="#000000" id="Drawing_509_0" stroke-width="14" stroke-linejoin="round" d="m 12716,5883 v 29 h -121 v -62 h 121 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_29">
+     <g id="g2696">
+      <path fill="#868686" stroke="none" d="m 12716,5695 v 30 h -121 v -59 h 121 z" id="path2692" />
+      <rect fill="none" stroke="none" x="12595" y="5666" width="122" height="60" id="rect2694" />
+     </g>
+     <g id="g2699">
+      <path fill="none" stroke="#000000" id="Drawing_511_0" stroke-width="15" stroke-linejoin="round" d="m 12716,5695 v 30 h -121 v -59 h 121 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_30">
+     <g id="g2706">
+      <path fill="#868686" stroke="none" d="m 12969,5787 v 33 h -125 v -62 h 125 z" id="path2702" />
+      <rect fill="none" stroke="none" x="12844" y="5758" width="126" height="63" id="rect2704" />
+     </g>
+     <g id="g2709">
+      <path fill="none" stroke="#000000" id="Drawing_513_0" stroke-width="15" stroke-linejoin="round" d="m 12969,5787 v 33 h -125 v -62 h 125 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_31">
+     <g id="g2716">
+      <path fill="#868686" stroke="none" d="m 12969,5883 v 29 h -121 v -62 h 121 z" id="path2712" />
+      <rect fill="none" stroke="none" x="12848" y="5850" width="122" height="63" id="rect2714" />
+     </g>
+     <g id="g2719">
+      <path fill="none" stroke="#000000" id="Drawing_515_0" stroke-width="14" stroke-linejoin="round" d="m 12969,5883 v 29 h -121 v -62 h 121 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_32">
+     <g id="g2726">
+      <path fill="#868686" stroke="none" d="m 12969,5695 v 30 h -121 v -59 h 121 z" id="path2722" />
+      <rect fill="none" stroke="none" x="12848" y="5666" width="122" height="60" id="rect2724" />
+     </g>
+     <g id="g2729">
+      <path fill="none" stroke="#000000" id="Drawing_517_0" stroke-width="15" stroke-linejoin="round" d="m 12969,5695 v 30 h -121 v -59 h 121 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_33">
+     <g id="g2736">
+      <path fill="#7e7e7e" stroke="none" d="m 12853,5791 v 150 h -143 v -304 h 143 z" id="path2732" />
+      <rect fill="none" stroke="none" x="12710" y="5637" width="144" height="305" id="rect2734" />
+     </g>
+     <g id="g2739">
+      <path fill="none" stroke="#000000" id="Drawing_519_0" stroke-width="11" stroke-linejoin="round" d="m 12853,5791 v 150 h -143 v -304 h 143 z" />
+     </g>
+    </g>
+   </g>
+   <g id="Drawing_520">
+    <rect fill="none" stroke="none" x="12998" y="9119" width="852" height="436" id="rect2743" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2749">
+     </g>
+   </g>
+   <g id="Drawing_521">
+    <rect fill="none" stroke="none" x="8092" y="8879" width="571" height="442" id="rect2752" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="99px" font-style="normal" font-weight="400" id="g2766">
+     </g>
+   </g>
+   <g id="Drawing_522">
+    <rect fill="none" stroke="none" x="6964" y="8470" width="233" height="601" id="rect2769" />
+    <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="700" id="g2777">
+     <g transform="rotate(-90,7122,9070)" id="g2775">
+      </g>
+    </g>
+   </g>
+   <g id="g2781">
+    <path fill="none" stroke="#ffffff" id="Drawing_523_0" stroke-width="30" stroke-linejoin="round" d="m 11895,7100 h -235 v -640 h 470 v 640 z" />
+   </g>
+   <g id="Drawing_524">
+    <rect fill="none" stroke="none" x="13575" y="5537" width="126" height="278" id="rect2783" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g2791">
+     <g transform="rotate(-90,13673,5814)" id="g2789">
+      </g>
+    </g>
+   </g>
+   <g id="g2795">
+    <path fill="none" stroke="#ffffff" id="Drawing_525_0" stroke-width="30" stroke-linejoin="round" d="m 13870,5710 h -140 v -640 h 280 v 640 z" />
+   </g>
+   <g id="g2798">
+    <path fill="none" stroke="#ffffff" id="Drawing_526_0" stroke-width="30" stroke-linejoin="round" d="m 9070,10280 h -210 v -270 h 420 v 270 z" />
+   </g>
+   <g id="DrawingGroup_34">
+    <g id="g2803">
+     <path fill="#000000" stroke="none" d="m 13970,6540 h -220 v -680 h 440 v 680 z" id="path2800" />
+     <path fill="none" stroke="#000000" id="Drawing_527_0" stroke-width="30" stroke-linejoin="round" d="m 13970,6540 h -220 v -680 h 440 v 680 z" />
+    </g>
+    <g id="g2808">
+     <path fill="#808080" stroke="none" d="m 13970,6000 h -220 v -140 h 440 v 140 z" id="path2805" />
+     <path fill="none" stroke="#808080" id="Drawing_528_0" stroke-width="30" stroke-linejoin="round" d="m 13970,6000 h -220 v -140 h 440 v 140 z" />
+    </g>
+   </g>
+   <g id="DrawingGroup_35">
+    <g id="g2815">
+     <path fill="#8c8c8c" stroke="none" d="m 11259,7180 v -975 l -56,-45 H 9788 v 1020 z" id="path2811" />
+     <rect fill="none" stroke="none" x="9788" y="6160" width="1472" height="1021" id="rect2813" />
+    </g>
+    <g id="g2818">
+     <path fill="none" stroke="#000000" id="Drawing_530_0" stroke-width="21" stroke-linejoin="round" d="m 11259,7180 v -975 l -56,-45 H 9788 v 1020 z" />
+    </g>
+    <g id="Drawing_531">
+     <rect fill="none" stroke="none" x="9836" y="6433" width="1379" height="408" id="rect2820" />
+     <g fill="#000000" stroke="none" font-family="'Courier New embedded'" font-size="176px" font-style="normal" font-weight="700" id="g2830">
+      </g>
+    </g>
+    <g id="g2836">
+     <path fill="#ffffff" stroke="none" d="m 11125,6320 c -8,0 -15,-2 -22,-6 -8,-4 -13,-9 -17,-16 -4,-8 -6,-15 -6,-23 0,-8 2,-15 6,-22 4,-8 9,-13 17,-17 7,-4 14,-6 22,-6 8,0 15,2 23,6 7,4 12,9 16,17 4,7 6,14 6,22 0,8 -2,15 -6,23 -4,7 -9,12 -16,16 -8,4 -15,6 -23,6 z" id="path2833" />
+     <path fill="none" stroke="#808080" id="Drawing_532_0" stroke-linejoin="round" d="m 11125,6320 c -8,0 -15,-2 -22,-6 -8,-4 -13,-9 -17,-16 -4,-8 -6,-15 -6,-23 0,-8 2,-15 6,-22 4,-8 9,-13 17,-17 7,-4 14,-6 22,-6 8,0 15,2 23,6 7,4 12,9 16,17 4,7 6,14 6,22 0,8 -2,15 -6,23 -4,7 -9,12 -16,16 -8,4 -15,6 -23,6 z" />
+    </g>
+   </g>
+   <g id="g2840">
+    <path fill="none" stroke="#ffffff" id="Drawing_533_0" stroke-width="30" stroke-linejoin="round" d="m 10425,10380 h -245 v -270 h 490 v 270 z" />
+   </g>
+   <g id="DrawingGroup_36">
+    <g id="DrawingGroup_37">
+     <g id="g2846">
+      <path fill="#868686" stroke="none" d="m 13542,8453 15,16 -132,135 -28,-29 132,-135 z" id="path2842" />
+      <rect fill="none" stroke="none" x="13396" y="8440" width="162" height="165" id="rect2844" />
+     </g>
+     <g id="g2849">
+      <path fill="none" stroke="#000000" id="Drawing_535_0" stroke-width="4" stroke-linejoin="round" d="m 13542,8453 15,16 -132,135 -28,-29 132,-135 z" />
+     </g>
+     <g id="g2855">
+      <path fill="#868686" stroke="none" d="m 13460,8370 16,17 -132,134 -28,-29 132,-134 z" id="path2851" />
+      <rect fill="none" stroke="none" x="13316" y="8358" width="162" height="165" id="rect2853" />
+     </g>
+     <g id="g2858">
+      <path fill="none" stroke="#000000" id="Drawing_537_0" stroke-width="5" stroke-linejoin="round" d="m 13460,8370 16,17 -132,134 -28,-29 132,-134 z" />
+     </g>
+     <g id="g2864">
+      <path fill="#868686" stroke="none" d="m 13502,8407 16,16 -136,138 -28,-29 136,-138 z" id="path2860" />
+      <rect fill="none" stroke="none" x="13354" y="8394" width="165" height="168" id="rect2862" />
+     </g>
+     <g id="g2867">
+      <path fill="none" stroke="#000000" id="Drawing_539_0" stroke-width="4" stroke-linejoin="round" d="m 13502,8407 16,16 -136,138 -28,-29 136,-138 z" />
+     </g>
+     <g id="g2873">
+      <path fill="#868686" stroke="none" d="m 13426,8325 12,12 -137,140 -28,-28 137,-140 z" id="path2869" />
+      <rect fill="none" stroke="none" x="13272" y="8308" width="167" height="171" id="rect2871" />
+     </g>
+     <g id="g2876">
+      <path fill="none" stroke="#000000" id="Drawing_541_0" stroke-width="4" stroke-linejoin="round" d="m 13426,8325 12,12 -137,140 -28,-28 137,-140 z" />
+     </g>
+     <g id="g2882">
+      <path fill="#868686" stroke="none" d="m 13345,8242 12,13 -138,140 -27,-29 137,-139 z" id="path2878" />
+      <rect fill="none" stroke="none" x="13191" y="8226" width="167" height="171" id="rect2880" />
+     </g>
+     <g id="g2885">
+      <path fill="none" stroke="#000000" id="Drawing_543_0" stroke-width="5" stroke-linejoin="round" d="m 13345,8242 12,13 -138,140 -27,-29 137,-139 z" />
+     </g>
+     <g id="g2891">
+      <path fill="#868686" stroke="none" d="m 13380,8288 10,11 -132,135 -28,-29 132,-135 z" id="path2887" />
+      <rect fill="none" stroke="none" x="13230" y="8270" width="162" height="166" id="rect2889" />
+     </g>
+     <g id="g2894">
+      <path fill="none" stroke="#000000" id="Drawing_545_0" stroke-width="4" stroke-linejoin="round" d="m 13380,8288 10,11 -132,135 -28,-29 132,-135 z" />
+     </g>
+     <g id="g2900">
+      <path fill="#868686" stroke="none" d="m 13626,8539 16,17 -132,134 -28,-28 132,-135 z" id="path2896" />
+      <rect fill="none" stroke="none" x="13481" y="8526" width="163" height="166" id="rect2898" />
+     </g>
+     <g id="g2903">
+      <path fill="none" stroke="#000000" id="Drawing_547_0" stroke-width="4" stroke-linejoin="round" d="m 13626,8539 16,17 -132,134 -28,-28 132,-135 z" />
+     </g>
+     <g id="g2909">
+      <path fill="#868686" stroke="none" d="m 13586,8492 16,16 -136,138 -27,-28 135,-138 z" id="path2905" />
+      <rect fill="none" stroke="none" x="13438" y="8479" width="166" height="169" id="rect2907" />
+     </g>
+     <g id="g2912">
+      <path fill="none" stroke="#000000" id="Drawing_549_0" stroke-width="4" stroke-linejoin="round" d="m 13586,8492 16,16 -136,138 -27,-28 135,-138 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_38">
+     <g id="g2919">
+      <path fill="#868686" stroke="none" d="m 13670,8084 -15,-16 132,-135 28,29 -132,134 z" id="path2915" />
+      <rect fill="none" stroke="none" x="13654" y="7933" width="163" height="165" id="rect2917" />
+     </g>
+     <g id="g2922">
+      <path fill="none" stroke="#000000" id="Drawing_551_0" stroke-width="4" stroke-linejoin="round" d="m 13670,8084 -15,-16 132,-135 28,29 -132,134 z" />
+     </g>
+     <g id="g2928">
+      <path fill="#868686" stroke="none" d="m 13751,8166 -15,-16 132,-135 28,29 -132,135 z" id="path2924" />
+      <rect fill="none" stroke="none" x="13735" y="8015" width="162" height="165" id="rect2926" />
+     </g>
+     <g id="g2931">
+      <path fill="none" stroke="#000000" id="Drawing_553_0" stroke-width="5" stroke-linejoin="round" d="m 13751,8166 -15,-16 132,-135 28,29 -132,135 z" />
+     </g>
+     <g id="g2937">
+      <path fill="#868686" stroke="none" d="m 13708,8130 -16,-15 136,-139 28,29 -135,138 z" id="path2933" />
+      <rect fill="none" stroke="none" x="13692" y="7975" width="165" height="169" id="rect2935" />
+     </g>
+     <g id="g2940">
+      <path fill="none" stroke="#000000" id="Drawing_555_0" stroke-width="4" stroke-linejoin="round" d="m 13708,8130 -16,-15 136,-139 28,29 -135,138 z" />
+     </g>
+     <g id="g2946">
+      <path fill="#868686" stroke="none" d="m 13786,8211 -12,-12 137,-139 28,28 -137,140 z" id="path2942" />
+      <rect fill="none" stroke="none" x="13774" y="8059" width="167" height="171" id="rect2944" />
+     </g>
+     <g id="g2949">
+      <path fill="none" stroke="#000000" id="Drawing_557_0" stroke-width="4" stroke-linejoin="round" d="m 13786,8211 -12,-12 137,-139 28,28 -137,140 z" />
+     </g>
+     <g id="g2955">
+      <path fill="#868686" stroke="none" d="m 13868,8295 -13,-13 137,-140 28,29 -137,140 z" id="path2951" />
+      <rect fill="none" stroke="none" x="13855" y="8141" width="167" height="171" id="rect2953" />
+     </g>
+     <g id="g2958">
+      <path fill="none" stroke="#000000" id="Drawing_559_0" stroke-width="5" stroke-linejoin="round" d="m 13868,8295 -13,-13 137,-140 28,29 -137,140 z" />
+     </g>
+     <g id="g2964">
+      <path fill="#868686" stroke="none" d="m 13832,8249 -10,-11 132,-135 28,28 -132,135 z" id="path2960" />
+      <rect fill="none" stroke="none" x="13821" y="8102" width="162" height="166" id="rect2962" />
+     </g>
+     <g id="g2967">
+      <path fill="none" stroke="#000000" id="Drawing_561_0" stroke-width="4" stroke-linejoin="round" d="m 13832,8249 -10,-11 132,-135 28,28 -132,135 z" />
+     </g>
+     <g id="g2973">
+      <path fill="#868686" stroke="none" d="m 13585,7997 -15,-16 132,-135 28,29 -132,135 z" id="path2969" />
+      <rect fill="none" stroke="none" x="13569" y="7846" width="163" height="165" id="rect2971" />
+     </g>
+     <g id="g2976">
+      <path fill="none" stroke="#000000" id="Drawing_563_0" stroke-width="4" stroke-linejoin="round" d="m 13585,7997 -15,-16 132,-135 28,29 -132,135 z" />
+     </g>
+     <g id="g2982">
+      <path fill="#868686" stroke="none" d="m 13624,8045 -15,-15 135,-138 29,28 -136,138 z" id="path2978" />
+      <rect fill="none" stroke="none" x="13609" y="7891" width="165" height="169" id="rect2980" />
+     </g>
+     <g id="g2985">
+      <path fill="none" stroke="#000000" id="Drawing_565_0" stroke-width="4" stroke-linejoin="round" d="m 13624,8045 -15,-15 135,-138 29,28 -136,138 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_39">
+     <g id="g2992">
+      <path fill="#868686" stroke="none" d="m 13422,8197 -17,16 -129,-132 28,-29 130,133 z" id="path2988" />
+      <rect fill="none" stroke="none" x="13275" y="8052" width="160" height="163" id="rect2990" />
+     </g>
+     <g id="g2995">
+      <path fill="none" stroke="#000000" id="Drawing_567_0" stroke-width="4" stroke-linejoin="round" d="m 13422,8197 -17,16 -129,-132 28,-29 130,133 z" />
+     </g>
+     <g id="g3001">
+      <path fill="#868686" stroke="none" d="m 13504,8113 -16,16 -130,-131 28,-29 130,132 z" id="path2997" />
+      <rect fill="none" stroke="none" x="13357" y="7968" width="160" height="163" id="rect2999" />
+     </g>
+     <g id="g3004">
+      <path fill="none" stroke="#000000" id="Drawing_569_0" stroke-width="5" stroke-linejoin="round" d="m 13504,8113 -16,16 -130,-131 28,-29 130,132 z" />
+     </g>
+     <g id="g3010">
+      <path fill="#868686" stroke="none" d="m 13468,8158 -15,15 -134,-136 28,-29 134,137 z" id="path3006" />
+      <rect fill="none" stroke="none" x="13318" y="8008" width="165" height="167" id="rect3008" />
+     </g>
+     <g id="g3013">
+      <path fill="none" stroke="#000000" id="Drawing_571_0" stroke-width="4" stroke-linejoin="round" d="m 13468,8158 -15,15 -134,-136 28,-29 134,137 z" />
+     </g>
+     <g id="g3019">
+      <path fill="#868686" stroke="none" d="m 13550,8077 -13,13 -135,-137 28,-29 135,138 z" id="path3015" />
+      <rect fill="none" stroke="none" x="13402" y="7923" width="165" height="168" id="rect3017" />
+     </g>
+     <g id="g3022">
+      <path fill="none" stroke="#000000" id="Drawing_573_0" stroke-width="4" stroke-linejoin="round" d="m 13550,8077 -13,13 -135,-137 28,-29 135,138 z" />
+     </g>
+     <g id="g3028">
+      <path fill="#868686" stroke="none" d="m 13632,7994 -13,12 -135,-138 29,-28 134,137 z" id="path3024" />
+      <rect fill="none" stroke="none" x="13484" y="7840" width="164" height="168" id="rect3026" />
+     </g>
+     <g id="g3031">
+      <path fill="none" stroke="#000000" id="Drawing_575_0" stroke-width="5" stroke-linejoin="round" d="m 13632,7994 -13,12 -135,-138 29,-28 134,137 z" />
+     </g>
+     <g id="g3037">
+      <path fill="#868686" stroke="none" d="m 13586,8030 -11,11 -129,-133 28,-28 129,132 z" id="path3033" />
+      <rect fill="none" stroke="none" x="13445" y="7879" width="159" height="163" id="rect3035" />
+     </g>
+     <g id="g3040">
+      <path fill="none" stroke="#000000" id="Drawing_577_0" stroke-width="4" stroke-linejoin="round" d="m 13586,8030 -11,11 -129,-133 28,-28 129,132 z" />
+     </g>
+     <g id="g3046">
+      <path fill="#868686" stroke="none" d="m 13336,8285 -16,16 -130,-133 28,-28 131,132 z" id="path3042" />
+      <rect fill="none" stroke="none" x="13190" y="8139" width="160" height="163" id="rect3044" />
+     </g>
+     <g id="g3049">
+      <path fill="none" stroke="#000000" id="Drawing_579_0" stroke-width="4" stroke-linejoin="round" d="m 13336,8285 -16,16 -130,-133 28,-28 131,132 z" />
+     </g>
+     <g id="g3055">
+      <path fill="#868686" stroke="none" d="m 13384,8243 -16,17 -134,-136 28,-29 135,137 z" id="path3051" />
+      <rect fill="none" stroke="none" x="13234" y="8094" width="164" height="167" id="rect3053" />
+     </g>
+     <g id="g3058">
+      <path fill="none" stroke="#000000" id="Drawing_581_0" stroke-width="4" stroke-linejoin="round" d="m 13384,8243 -16,17 -134,-136 28,-29 135,137 z" />
+     </g>
+    </g>
+    <g id="DrawingGroup_40">
+     <g id="g3065">
+      <path fill="#868686" stroke="none" d="m 13785,8322 16,-15 130,132 -28,28 -130,-132 z" id="path3061" />
+      <rect fill="none" stroke="none" x="13773" y="8306" width="159" height="163" id="rect3063" />
+     </g>
+     <g id="g3068">
+      <path fill="none" stroke="#000000" id="Drawing_583_0" stroke-width="4" stroke-linejoin="round" d="m 13785,8322 16,-15 130,132 -28,28 -130,-132 z" />
+     </g>
+     <g id="g3074">
+      <path fill="#868686" stroke="none" d="m 13703,8406 16,-16 130,133 -29,28 -129,-132 z" id="path3070" />
+      <rect fill="none" stroke="none" x="13690" y="8390" width="160" height="163" id="rect3072" />
+     </g>
+     <g id="g3077">
+      <path fill="none" stroke="#000000" id="Drawing_585_0" stroke-width="5" stroke-linejoin="round" d="m 13703,8406 16,-16 130,133 -29,28 -129,-132 z" />
+     </g>
+     <g id="g3083">
+      <path fill="#868686" stroke="none" d="m 13738,8362 16,-16 134,137 -28,28 -134,-136 z" id="path3079" />
+      <rect fill="none" stroke="none" x="13725" y="8346" width="165" height="167" id="rect3081" />
+     </g>
+     <g id="g3086">
+      <path fill="none" stroke="#000000" id="Drawing_587_0" stroke-width="4" stroke-linejoin="round" d="m 13738,8362 16,-16 134,137 -28,28 -134,-136 z" />
+     </g>
+     <g id="g3092">
+      <path fill="#868686" stroke="none" d="m 13658,8442 12,-12 135,137 -28,30 -135,-138 z" id="path3088" />
+      <rect fill="none" stroke="none" x="13641" y="8430" width="165" height="168" id="rect3090" />
+     </g>
+     <g id="g3095">
+      <path fill="none" stroke="#000000" id="Drawing_589_0" stroke-width="4" stroke-linejoin="round" d="m 13658,8442 12,-12 135,137 -28,30 -135,-138 z" />
+     </g>
+     <g id="g3101">
+      <path fill="#868686" stroke="none" d="m 13576,8527 11,-13 135,137 -28,29 -134,-137 z" id="path3097" />
+      <rect fill="none" stroke="none" x="13559" y="8514" width="165" height="167" id="rect3099" />
+     </g>
+     <g id="g3104">
+      <path fill="none" stroke="#000000" id="Drawing_591_0" stroke-width="5" stroke-linejoin="round" d="m 13576,8527 11,-13 135,137 -28,29 -134,-137 z" />
+     </g>
+     <g id="g3110">
+      <path fill="#868686" stroke="none" d="m 13621,8490 10,-11 130,132 -27,29 -130,-132 z" id="path3106" />
+      <rect fill="none" stroke="none" x="13603" y="8479" width="160" height="162" id="rect3108" />
+     </g>
+     <g id="g3113">
+      <path fill="none" stroke="#000000" id="Drawing_593_0" stroke-width="4" stroke-linejoin="round" d="m 13621,8490 10,-11 130,132 -27,29 -130,-132 z" />
+     </g>
+     <g id="g3119">
+      <path fill="#868686" stroke="none" d="m 13871,8235 16,-15 129,132 -28,28 -129,-132 z" id="path3115" />
+      <rect fill="none" stroke="none" x="13858" y="8219" width="160" height="163" id="rect3117" />
+     </g>
+     <g id="g3122">
+      <path fill="none" stroke="#000000" id="Drawing_595_0" stroke-width="4" stroke-linejoin="round" d="m 13871,8235 16,-15 129,132 -28,28 -129,-132 z" />
+     </g>
+     <g id="g3128">
+      <path fill="#868686" stroke="none" d="m 13823,8276 16,-16 133,137 -27,29 -134,-138 z" id="path3124" />
+      <rect fill="none" stroke="none" x="13810" y="8260" width="164" height="167" id="rect3126" />
+     </g>
+     <g id="g3131">
+      <path fill="none" stroke="#000000" id="Drawing_597_0" stroke-width="4" stroke-linejoin="round" d="m 13823,8276 16,-16 133,137 -27,29 -134,-138 z" />
+     </g>
+    </g>
+    <g id="g3138">
+     <path fill="#7e7e7e" stroke="none" d="m 13810,8460 -212,217 -400,-407 416,-423 399,407 z" id="path3134" />
+     <rect fill="none" stroke="none" x="13198" y="7846" width="817" height="833" id="rect3136" />
+    </g>
+    <g id="g3141">
+     <path fill="none" stroke="#000000" id="Drawing_599_0" stroke-width="20" stroke-linejoin="round" d="m 13810,8460 -212,217 -400,-407 416,-423 399,407 z" />
+    </g>
+   </g>
+   <g id="g3147">
+    <path fill="#000000" stroke="none" d="m 9750,7630 c -8,0 -15,-2 -22,-6 -8,-4 -13,-9 -17,-16 -4,-8 -6,-15 -6,-23 0,-8 2,-15 6,-22 4,-8 9,-13 17,-17 7,-4 14,-6 22,-6 8,0 15,2 23,6 7,4 12,9 16,17 4,7 6,14 6,22 0,8 -2,15 -6,23 -4,7 -9,12 -16,16 -8,4 -15,6 -23,6 z" id="path3144" />
+    <path fill="none" stroke="#808080" id="Drawing_600_0" stroke-linejoin="round" d="m 9750,7630 c -8,0 -15,-2 -22,-6 -8,-4 -13,-9 -17,-16 -4,-8 -6,-15 -6,-23 0,-8 2,-15 6,-22 4,-8 9,-13 17,-17 7,-4 14,-6 22,-6 8,0 15,2 23,6 7,4 12,9 16,17 4,7 6,14 6,22 0,8 -2,15 -6,23 -4,7 -9,12 -16,16 -8,4 -15,6 -23,6 z" />
+   </g>
+   <g id="g3154">
+    <path fill="#ffffff" stroke="none" d="m 13319,8240 c 17,0 30,12 30,29 0,17 -13,30 -30,30 -17,0 -29,-13 -29,-30 0,-17 12,-29 29,-29 z" id="path3149" />
+    <path fill="none" stroke="#808080" id="Drawing_601_0" stroke-linejoin="round" d="m 13319,8240 c 17,0 30,12 30,29 0,17 -13,30 -30,30 -17,0 -29,-13 -29,-30 0,-17 12,-29 29,-29 z" />
+    <rect fill="none" stroke="none" x="13290" y="8240" width="61" height="61" id="rect3152" />
+   </g>
+   <g id="DrawingGroup_41">
+    <g id="g3160">
+     <path fill="#cfcfcf" stroke="none" d="m 11129,10718 h -301 v -838 h 600 v 838 z" id="path3156" />
+     <rect fill="none" stroke="none" x="10828" y="9880" width="601" height="839" id="rect3158" />
+    </g>
+    <g id="g3163">
+     <path fill="none" stroke="#000000" id="Drawing_603_0" stroke-width="37" stroke-linejoin="round" d="m 11129,10718 h -301 v -838 h 600 v 838 z" />
+    </g>
+    <g id="Drawing_604">
+     <rect fill="none" stroke="none" x="10911" y="10308" width="460" height="493" id="rect3165" />
+     <g fill="#000000" stroke="none" font-family="'DejaVu Sans embedded'" font-size="169px" font-style="normal" font-weight="400" id="g3177">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_605">
+    <rect fill="none" stroke="none" x="9311" y="9556" width="935" height="436" id="rect3181" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="141px" font-style="normal" font-weight="400" id="g3187">
+     </g>
+   </g>
+   <g id="Drawing_606">
+    <rect fill="none" stroke="none" x="10661" y="9569" width="935" height="436" id="rect3190" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="141px" font-style="normal" font-weight="400" id="g3196">
+     </g>
+   </g>
+   <g id="Drawing_607">
+    <rect fill="none" stroke="none" x="10009" y="10284" width="884" height="436" id="rect3199" />
+    <g fill="#ffffff" stroke="none" font-family="'Arial embedded'" font-size="141px" font-style="normal" font-weight="400" id="g3205">
+     </g>
+   </g>
+   <g id="Drawing_608">
+    <rect fill="none" stroke="none" x="11772" y="8748" width="233" height="728" id="rect3208" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3216">
+     <g transform="rotate(-90,11870,9475)" id="g3214">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_42">
+    <g id="g3223">
+     <path fill="#565656" stroke="none" d="m 12071,10595 h 136 V 8950 h -275 v 1645 z" id="path3219" />
+     <rect fill="none" stroke="none" x="11932" y="8950" width="276" height="1647" id="rect3221" />
+    </g>
+    <g id="g3226">
+     <path fill="none" stroke="#000000" id="Drawing_610_0" stroke-width="21" stroke-linejoin="round" d="m 12071,10595 h 136 V 8950 h -275 v 1645 z" />
+    </g>
+    <g id="g3229">
+     <path fill="none" stroke="#000000" id="Drawing_611_0" stroke-width="21" stroke-linejoin="round" d="m 12157,10405 h 50 V 9134 h -105 v 1271 z" />
+    </g>
+   </g>
+   <g id="Drawing_612">
+    <rect fill="none" stroke="none" x="11581" y="9829" width="233" height="186" id="rect3232" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3240">
+     <g transform="rotate(-90,11679,10014)" id="g3238">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_613">
+    <rect fill="none" stroke="none" x="9020" y="9627" width="233" height="203" id="rect3243" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3251">
+     <g transform="rotate(-90,9118,9829)" id="g3249">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_614">
+    <rect fill="none" stroke="none" x="7224" y="8183" width="126" height="278" id="rect3254" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3262">
+     <g transform="rotate(-90,7322,8460)" id="g3260">
+      </g>
+    </g>
+   </g>
+   <g id="DrawingGroup_43">
+    <g id="DrawingGroup_44">
+     <g id="g3268">
+      <path fill="#ffcc99" stroke="none" d="m 11787,10433 c 0,16 -3,29 -11,42 -8,13 -17,22 -31,30 -13,8 -26,11 -41,11 -15,0 -28,-3 -42,-11 -13,-8 -22,-17 -30,-30 -8,-13 -11,-26 -11,-41 0,-16 3,-29 11,-42 8,-13 17,-22 30,-30 14,-8 27,-11 42,-11 15,0 28,3 41,11 14,8 23,17 31,30 8,13 11,26 11,41 z" id="path3265" />
+      <path fill="none" stroke="#ffcc99" id="Drawing_615_0" stroke-linejoin="round" d="m 11787,10433 c 0,16 -3,29 -11,42 -8,13 -17,22 -31,30 -13,8 -26,11 -41,11 -15,0 -28,-3 -42,-11 -13,-8 -22,-17 -30,-30 -8,-13 -11,-26 -11,-41 0,-16 3,-29 11,-42 8,-13 17,-22 30,-30 14,-8 27,-11 42,-11 15,0 28,3 41,11 14,8 23,17 31,30 8,13 11,26 11,41 z" />
+     </g>
+     <g id="g3273">
+      <path fill="#ffffff" stroke="none" d="m 11764,10434 c 0,11 -2,20 -8,30 -5,9 -12,16 -22,21 -9,6 -18,8 -29,8 -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-21 -6,-10 -8,-19 -8,-29 0,-11 2,-20 8,-30 5,-9 12,-16 21,-21 10,-6 19,-8 30,-8 11,0 20,2 29,8 10,5 17,12 22,21 6,10 8,19 8,29 z" id="path3270" />
+      <path fill="none" stroke="#ffffff" id="Drawing_616_0" stroke-linejoin="round" d="m 11764,10434 c 0,11 -2,20 -8,30 -5,9 -12,16 -22,21 -9,6 -18,8 -29,8 -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-21 -6,-10 -8,-19 -8,-29 0,-11 2,-20 8,-30 5,-9 12,-16 21,-21 10,-6 19,-8 30,-8 11,0 20,2 29,8 10,5 17,12 22,21 6,10 8,19 8,29 z" />
+     </g>
+     <g id="g3278">
+      <path fill="#ffcc99" stroke="none" d="m 11787,10181 v 83 h -166 v -166 h 166 z" id="path3275" />
+      <path fill="none" stroke="#ffcc99" id="Drawing_617_0" stroke-linejoin="round" d="m 11787,10181 v 83 h -166 v -166 h 166 z" />
+     </g>
+     <g id="g3283">
+      <path fill="#ffffff" stroke="none" d="m 11764,10180 c 0,11 -2,20 -8,29 -5,10 -12,17 -22,22 -9,6 -18,8 -29,8 -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-22 -6,-9 -8,-18 -8,-29 0,-11 2,-20 8,-30 5,-9 12,-16 21,-21 10,-6 19,-8 30,-8 11,0 20,2 29,8 10,5 17,12 22,21 6,10 8,19 8,30 z" id="path3280" />
+      <path fill="none" stroke="#ffffff" id="Drawing_618_0" stroke-linejoin="round" d="m 11764,10180 c 0,11 -2,20 -8,29 -5,10 -12,17 -22,22 -9,6 -18,8 -29,8 -11,0 -20,-2 -30,-8 -9,-5 -16,-12 -21,-22 -6,-9 -8,-18 -8,-29 0,-11 2,-20 8,-30 5,-9 12,-16 21,-21 10,-6 19,-8 30,-8 11,0 20,2 29,8 10,5 17,12 22,21 6,10 8,19 8,30 z" />
+     </g>
+    </g>
+    <g id="g3287">
+     <path fill="none" stroke="#ffffff" id="Drawing_619_0" stroke-width="30" stroke-linejoin="round" d="m 11822,10304 v 266 h -236 v -531 h 236 z" />
+    </g>
+   </g>
+   <g id="Drawing_620">
+    <rect fill="none" stroke="none" x="7724" y="7483" width="126" height="278" id="rect3290" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3298">
+     <g transform="rotate(-90,7822,7760)" id="g3296">
+      </g>
+    </g>
+   </g>
+   <g id="Drawing_621">
+    <rect fill="none" stroke="none" x="11524" y="6541" width="126" height="474" id="rect3301" />
+    <g fill="#ffffff" stroke="none" font-family="'DejaVu Sans embedded'" font-size="106px" font-style="normal" font-weight="400" id="g3309">
+     <g transform="rotate(-90,11622,7014)" id="g3307">
+      </g>
+    </g>
+   </g>
+   <g id="g3313">
+    <path fill="none" stroke="#ffffff" id="Drawing_622_0" stroke-width="20" stroke-linejoin="round" d="M 11930,6140 V 5630" />
+   </g>
+   <g id="DrawingGroup_45">
+    <g id="g3318">
+     <path fill="#cccccc" stroke="none" d="m 7426,8971 h -35 v -420 h 70 v 420 z" id="path3315" />
+     <path fill="none" stroke="#808080" id="Drawing_623_0" stroke-linejoin="round" d="m 7426,8971 h -35 v -420 h 70 v 420 z" />
+    </g>
+    <g id="g3323">
+     <path fill="#000000" stroke="none" d="m 7311,8971 h -90 v -420 h 180 v 420 z" id="path3320" />
+     <path fill="none" stroke="#808080" id="Drawing_624_0" stroke-linejoin="round" d="m 7311,8971 h -90 v -420 h 180 v 420 z" />
+    </g>
+    <g id="g3328">
+     <path fill="#000000" stroke="none" d="m 7451,8931 h -50 v -340 h 100 v 340 z" id="path3325" />
+     <path fill="none" stroke="#808080" id="Drawing_625_0" stroke-linejoin="round" d="m 7451,8931 h -50 v -340 h 100 v 340 z" />
+    </g>
+    <g id="g3333">
+     <path fill="#cccccc" stroke="none" d="m 7311,9021 h -90 v -540 h 180 v 540 z" id="path3330" />
+     <path fill="none" stroke="#808080" id="Drawing_626_0" stroke-linejoin="round" d="m 7311,9021 h -90 v -540 h 180 v 540 z" />
+    </g>
+   </g>
+   <g id="g3341">
+    <path fill="#000000" stroke="none" d="m 7549,9471 c 91,0 160,69 160,160 0,91 -69,160 -160,160 -91,0 -160,-69 -160,-160 0,-91 69,-160 160,-160 z" id="path3336" />
+    <path fill="none" stroke="#808080" id="Drawing_627_0" stroke-linejoin="round" d="m 7549,9471 c 91,0 160,69 160,160 0,91 -69,160 -160,160 -91,0 -160,-69 -160,-160 0,-91 69,-160 160,-160 z" />
+    <rect fill="none" stroke="none" x="7389" y="9471" width="321" height="321" id="rect3339" />
+   </g>
+   <g id="g3348">
+    <path fill="#000000" stroke="none" d="m 13344,5796 c 91,0 160,69 160,160 0,91 -69,160 -160,160 -91,0 -160,-69 -160,-160 0,-91 69,-160 160,-160 z" id="path3343" />
+    <path fill="none" stroke="#808080" id="Drawing_628_0" stroke-linejoin="round" d="m 13344,5796 c 91,0 160,69 160,160 0,91 -69,160 -160,160 -91,0 -160,-69 -160,-160 0,-91 69,-160 160,-160 z" />
+    <rect fill="none" stroke="none" x="13184" y="5796" width="321" height="321" id="rect3346" />
+   </g>
+   <g id="DrawingGroup_46">
+    <g id="g3353">
+     <path fill="#999999" stroke="none" d="m 7331,9391 h -30 v -270 h 60 v 270 z" id="path3350" />
+     <path fill="none" stroke="#808080" id="Drawing_629_0" stroke-linejoin="round" d="m 7331,9391 h -30 v -270 h 60 v 270 z" />
+    </g>
+    <g id="g3362">
+     <path fill="#579d1c" stroke="none" d="m 7312,9351 h -5 -4 l -5,-1 -4,-1 -4,-1 -5,-1 -4,-1 -4,-2 -4,-2 -4,-2 -4,-3 -4,-2 -4,-3 -3,-3 -4,-3 -3,-3 -3,-4 -3,-3 -3,-4 -2,-4 -3,-4 -2,-4 -2,-4 -2,-5 -1,-4 -1,-5 -2,-4 -1,-5 v -5 l -1,-4 v -5 -5 -5 l 1,-4 v -5 l 1,-5 1,-4 2,-5 1,-4 2,-5 2,-4 2,-4 2,-4 3,-4 2,-4 3,-4 3,-3 4,-3 3,-4 4,-3 3,-2 4,-3 4,-2 4,-3 4,-1 4,-2 4,-2 5,-1 4,-1 5,-1 4,-1 h 4 5 v 95 z" id="path3355" />
+     <rect fill="none" stroke="none" x="7221" y="9161" width="93" height="191" id="rect3357" />
+     <path fill="none" stroke="#808080" id="Drawing_630_0" stroke-linejoin="round" d="m 7312,9351 h -5 -4 l -5,-1 -4,-1 -4,-1 -5,-1 -4,-1 -4,-2 -4,-2 -4,-2 -4,-3 -4,-2 -4,-3 -3,-3 -4,-3 -3,-3 -3,-4 -3,-3 -3,-4 -2,-4 -3,-4 -2,-4 -2,-4 -2,-5 -1,-4 -1,-5 -2,-4 -1,-5 v -5 l -1,-4 v -5 -5 -5 l 1,-4 v -5 l 1,-5 1,-4 2,-5 1,-4 2,-5 2,-4 2,-4 2,-4 3,-4 2,-4 3,-4 3,-3 4,-3 3,-4 4,-3 3,-2 4,-3 4,-2 4,-3 4,-1 4,-2 4,-2 5,-1 4,-1 5,-1 4,-1 h 4 5 v 95 z" />
+     <rect fill="none" stroke="none" x="7221" y="9161" width="181" height="191" id="rect3360" />
+    </g>
+    <g id="DrawingGroup_47">
+     <g id="g3368">
+      <path fill="#004d05" stroke="none" d="m 7358,9167 v 184 h -54 c -2,-3 -2,-5 -3,-8 v -175 c 0,0 0,-1 1,-1 z" id="path3364" />
+      <rect fill="none" stroke="none" x="7301" y="9166" width="58" height="186" id="rect3366" />
+     </g>
+     <g id="g3374">
+      <path fill="#004d05" stroke="none" d="m 7350,9167 c 4,5 6,12 8,20 v 137 c -2,8 -4,13 -8,19 -1,3 -4,7 -5,8 h -25 c -2,-1 -3,-5 -5,-8 -5,-10 -11,-18 -14,-35 v -103 c 3,-18 9,-29 14,-38 z" id="path3370" />
+      <rect fill="none" stroke="none" x="7301" y="9166" width="58" height="186" id="rect3372" />
+     </g>
+     <g id="g3380">
+      <path fill="#0b540e" stroke="none" d="m 7345,9167 c 1,1 1,1 3,3 3,9 7,16 10,26 v 120 c -3,9 -7,17 -10,24 -5,6 -10,11 -13,11 h -7 c -5,0 -9,-4 -13,-11 -5,-9 -9,-21 -11,-36 0,-6 -2,-12 -3,-18 v -61 c 1,-6 1,-11 3,-16 2,-18 6,-27 11,-39 1,-2 2,-2 2,-3 z" id="path3376" />
+      <rect fill="none" stroke="none" x="7301" y="9166" width="58" height="186" id="rect3378" />
+     </g>
+     <g id="g3386">
+      <path fill="#165a18" stroke="none" d="m 7340,9167 c 3,1 5,4 8,9 5,9 8,18 10,33 v 91 1 c -2,18 -5,27 -10,36 -6,9 -11,11 -17,11 -5,0 -11,-2 -14,-11 -5,-9 -11,-18 -13,-36 -2,-8 -3,-19 -3,-30 v -28 c 0,-11 1,-24 3,-34 2,-15 8,-24 13,-33 2,-5 3,-8 6,-9 z" id="path3382" />
+      <rect fill="none" stroke="none" x="7301" y="9167" width="58" height="182" id="rect3384" />
+     </g>
+     <g id="g3392">
+      <path fill="#216121" stroke="none" d="m 7358,9300 v 1 c -2,12 -5,24 -10,32 -6,7 -11,13 -17,13 -5,0 -8,-6 -14,-13 -5,-8 -7,-20 -11,-32 -4,-11 -5,-22 -5,-33 v -25 c 0,-11 1,-21 5,-32 4,-15 6,-23 11,-32 6,-9 9,-12 14,-12 6,0 11,3 17,12 5,9 7,17 10,32 v 2 z" id="path3388" />
+      <rect fill="none" stroke="none" x="7301" y="9167" width="58" height="180" id="rect3390" />
+     </g>
+     <g id="g3398">
+      <path fill="#2c672b" stroke="none" d="m 7358,9290 c 0,3 0,5 0,7 -5,16 -7,24 -10,30 -6,9 -11,11 -17,11 -5,0 -8,-2 -14,-11 -5,-6 -8,-14 -10,-30 -4,-15 -3,-27 -3,-41 0,-15 0,-31 3,-42 2,-15 5,-24 10,-33 6,-6 9,-9 14,-9 6,0 11,3 17,9 3,9 5,18 10,33 0,1 0,2 0,5 z" id="path3394" />
+      <rect fill="none" stroke="none" x="7303" y="9172" width="57" height="167" id="rect3396" />
+     </g>
+     <g id="g3404">
+      <path fill="#376e34" stroke="none" d="m 7358,9256 c 0,14 0,27 -2,39 -3,12 -5,23 -11,30 -3,6 -9,8 -14,8 -3,0 -9,-2 -14,-8 -2,-7 -5,-18 -8,-30 -2,-12 -5,-25 -5,-39 0,-15 3,-27 5,-39 3,-15 6,-23 8,-29 5,-9 11,-13 14,-13 5,0 11,4 14,13 6,6 8,14 11,29 2,12 2,24 2,39 z" id="path3400" />
+      <rect fill="none" stroke="none" x="7303" y="9175" width="56" height="159" id="rect3402" />
+     </g>
+     <g id="g3410">
+      <path fill="#43753d" stroke="none" d="m 7358,9257 c 0,14 0,23 -5,38 0,12 -6,18 -8,27 -3,6 -9,9 -14,9 -3,0 -9,-3 -11,-9 -5,-9 -9,-15 -11,-27 -3,-15 -3,-24 -3,-38 0,-15 0,-28 3,-39 2,-12 6,-22 11,-27 2,-6 8,-9 11,-9 5,0 11,3 14,9 2,5 8,15 8,27 5,11 5,24 5,39 z" id="path3406" />
+      <rect fill="none" stroke="none" x="7306" y="9182" width="53" height="150" id="rect3408" />
+     </g>
+     <g id="g3416">
+      <path fill="#4e7b47" stroke="none" d="m 7355,9257 c 0,12 0,23 -2,36 -3,9 -6,17 -8,26 -5,7 -9,9 -14,9 -3,0 -9,-2 -11,-9 -5,-9 -9,-17 -9,-26 -2,-13 -5,-24 -5,-36 0,-12 3,-25 5,-36 0,-12 4,-21 9,-27 2,-5 8,-9 11,-9 5,0 9,4 14,9 2,6 5,15 8,27 2,11 2,24 2,36 z" id="path3412" />
+      <rect fill="none" stroke="none" x="7305" y="9185" width="51" height="144" id="rect3414" />
+     </g>
+     <g id="g3422">
+      <path fill="#598250" stroke="none" d="m 7356,9256 c 0,11 -3,20 -3,32 -3,12 -6,19 -12,25 -2,5 -5,8 -10,8 -4,0 -9,-3 -11,-8 -3,-6 -6,-13 -8,-25 -3,-12 -3,-21 -3,-32 0,-12 0,-24 3,-33 2,-12 5,-18 8,-24 2,-5 7,-9 11,-9 5,0 8,4 10,9 6,6 9,12 12,24 0,9 3,21 3,33 z" id="path3418" />
+      <rect fill="none" stroke="none" x="7309" y="9190" width="48" height="132" id="rect3420" />
+     </g>
+     <g id="g3428">
+      <path fill="#64885a" stroke="none" d="m 7353,9256 c 0,13 0,21 -2,30 -3,9 -3,18 -9,24 -2,6 -5,9 -11,9 -3,0 -5,-3 -10,-9 -4,-6 -6,-15 -9,-24 0,-9 0,-17 0,-30 0,-11 0,-20 0,-33 3,-9 5,-15 9,-20 5,-6 7,-9 10,-9 6,0 9,3 11,9 6,5 6,11 9,20 2,13 2,22 2,33 z" id="path3424" />
+      <rect fill="none" stroke="none" x="7312" y="9194" width="42" height="126" id="rect3426" />
+     </g>
+     <g id="g3434">
+      <path fill="#6f8f63" stroke="none" d="m 7353,9257 c 0,12 -2,18 -2,26 -3,12 -5,18 -9,25 -2,2 -5,5 -11,5 -3,0 -5,-3 -8,-5 -6,-7 -6,-13 -8,-25 -3,-8 -3,-14 -3,-26 0,-13 0,-23 3,-30 2,-10 2,-15 8,-21 3,-6 5,-6 8,-6 6,0 8,0 11,6 2,6 6,12 9,21 0,9 2,17 2,30 z" id="path3430" />
+      <rect fill="none" stroke="none" x="7312" y="9200" width="42" height="114" id="rect3432" />
+     </g>
+     <g id="g3440">
+      <path fill="#7a966c" stroke="none" d="m 7351,9256 c 0,8 0,18 -4,26 0,10 -2,15 -5,19 -5,6 -5,9 -11,9 -3,0 -5,-3 -8,-9 -3,-4 -5,-9 -5,-19 -3,-8 -3,-18 -3,-26 0,-10 0,-17 3,-27 0,-9 2,-15 5,-18 3,-5 5,-9 8,-9 6,0 6,4 11,9 3,3 5,9 5,18 4,10 4,17 4,27 z" id="path3436" />
+      <rect fill="none" stroke="none" x="7314" y="9201" width="38" height="110" id="rect3438" />
+     </g>
+     <g id="g3446">
+      <path fill="#859c76" stroke="none" d="m 7347,9256 c 0,9 0,14 0,24 -2,8 -5,15 -7,18 -3,3 -7,5 -9,5 -3,0 -5,-2 -8,-5 -3,-3 -5,-10 -5,-18 -3,-10 -3,-15 -3,-24 0,-9 0,-18 3,-24 0,-9 2,-15 5,-18 3,-6 5,-6 8,-6 2,0 6,0 9,6 2,3 5,9 7,18 0,6 0,15 0,24 z" id="path3442" />
+      <rect fill="none" stroke="none" x="7315" y="9207" width="33" height="97" id="rect3444" />
+     </g>
+     <g id="g3452">
+      <path fill="#90a37f" stroke="none" d="m 7347,9255 c 0,9 0,16 -2,21 0,10 -3,12 -6,19 -3,2 -6,6 -8,6 -3,0 -3,-4 -9,-6 0,-7 -2,-9 -5,-19 0,-5 0,-12 0,-21 0,-8 0,-15 0,-24 3,-6 5,-11 5,-14 6,-3 6,-6 9,-6 2,0 5,3 8,6 3,3 6,8 6,14 2,9 2,16 2,24 z" id="path3448" />
+      <rect fill="none" stroke="none" x="7317" y="9211" width="31" height="91" id="rect3450" />
+     </g>
+     <g id="g3458">
+      <path fill="#9baa88" stroke="none" d="m 7345,9257 c 0,5 0,12 0,21 -3,5 -3,9 -6,11 -3,6 -6,6 -8,6 -3,0 -3,0 -5,-6 -4,-2 -4,-6 -6,-11 -3,-9 -3,-16 -3,-21 0,-10 0,-15 3,-21 2,-6 2,-9 6,-15 2,-3 2,-3 5,-3 2,0 5,0 8,3 3,6 3,9 6,15 0,6 0,11 0,21 z" id="path3454" />
+      <rect fill="none" stroke="none" x="7317" y="9218" width="29" height="79" id="rect3456" />
+     </g>
+     <g id="g3464">
+      <path fill="#a6b092" stroke="none" d="m 7345,9257 c 0,5 -3,11 -3,17 0,6 -3,8 -6,12 0,3 -3,6 -5,6 -3,0 -3,-3 -6,-6 -2,-4 -2,-6 -2,-12 -3,-6 -3,-12 -3,-17 0,-7 0,-13 3,-18 0,-7 0,-10 2,-13 3,-6 3,-6 6,-6 2,0 5,0 5,6 3,3 6,6 6,13 0,5 3,11 3,18 z" id="path3460" />
+      <rect fill="none" stroke="none" x="7320" y="9220" width="26" height="73" id="rect3462" />
+     </g>
+     <g id="g3470">
+      <path fill="#b1b79b" stroke="none" d="m 7342,9256 c 0,6 0,11 0,14 -3,6 -3,10 -6,13 0,2 -3,2 -5,2 0,0 -3,0 -6,-2 0,-3 -2,-7 -2,-13 0,-3 -3,-8 -3,-14 0,-6 3,-12 3,-15 0,-6 2,-9 2,-12 3,-3 6,-6 6,-6 2,0 5,3 5,6 3,3 3,6 6,12 0,3 0,9 0,15 z" id="path3466" />
+      <rect fill="none" stroke="none" x="7320" y="9223" width="23" height="63" id="rect3468" />
+     </g>
+     <g id="g3476">
+      <path fill="#bcbda5" stroke="none" d="m 7341,9256 c 0,6 0,9 -2,12 0,5 -3,8 -3,8 -3,4 -3,6 -5,6 0,0 -4,-2 -4,-6 -2,0 -2,-3 -5,-8 0,-3 0,-6 0,-12 0,-6 0,-9 0,-15 3,-3 3,-6 5,-9 0,-3 4,-3 4,-3 2,0 2,0 5,3 0,3 3,6 3,9 2,6 2,9 2,15 z" id="path3472" />
+      <rect fill="none" stroke="none" x="7322" y="9229" width="20" height="54" id="rect3474" />
+     </g>
+     <g id="g3482">
+      <path fill="#c8c4ae" stroke="none" d="m 7339,9256 c 0,3 0,6 0,13 -3,2 -3,2 -3,5 -3,2 -3,2 -5,2 0,0 -4,0 -4,-2 0,-3 -2,-3 -2,-5 0,-7 -3,-10 -3,-13 0,-5 3,-9 3,-11 0,-4 2,-7 2,-9 l 4,-4 c 2,0 2,4 5,4 0,2 0,5 3,9 0,2 0,6 0,11 z" id="path3478" />
+      <rect fill="none" stroke="none" x="7322" y="9232" width="18" height="45" id="rect3480" />
+     </g>
+     <g id="g3488">
+      <path fill="#d3cbb7" stroke="none" d="m 7336,9256 c 0,2 0,5 0,9 0,2 0,2 -3,5 0,0 0,4 -3,4 0,0 0,-4 -2,-4 0,-3 0,-3 -3,-5 0,-3 0,-7 0,-9 0,-4 0,-6 0,-9 3,-3 3,-6 3,-6 2,-3 2,-3 2,-3 3,0 3,0 3,3 3,0 3,3 3,6 0,3 0,5 0,9 z" id="path3484" />
+      <rect fill="none" stroke="none" x="7325" y="9238" width="12" height="37" id="rect3486" />
+     </g>
+     <g id="g3494">
+      <path fill="#ded1c1" stroke="none" d="m 7337,9256 c 0,3 0,3 0,6 0,3 -4,3 -4,6 h -2 -3 c 0,-3 0,-3 0,-6 0,-3 0,-3 0,-6 0,-3 0,-6 0,-6 0,-3 0,-5 0,-5 3,0 3,-4 3,-4 2,0 2,4 2,4 0,0 4,2 4,5 0,0 0,3 0,6 z" id="path3490" />
+      <rect fill="none" stroke="none" x="7328" y="9241" width="10" height="28" id="rect3492" />
+     </g>
+     <g id="g3500">
+      <path fill="#e9d8ca" stroke="none" d="m 7333,9256 v 3 c 0,3 0,3 0,3 0,3 0,3 -2,3 v -3 c 0,0 -3,0 -3,-3 v -3 c 0,-3 0,-3 0,-5 0,0 3,0 3,-4 2,0 2,0 2,0 0,4 0,4 0,4 0,2 0,2 0,5 z" id="path3496" />
+      <rect fill="none" stroke="none" x="7328" y="9247" width="7" height="19" id="rect3498" />
+     </g>
+     <g id="g3506">
+      <path fill="#f4ded4" stroke="none" d="m 7334,9257 v 3 h -3 c 0,-3 0,-3 0,-3 v -3 c 0,-3 0,-3 0,-3 3,0 3,0 3,3 z" id="path3502" />
+      <rect fill="none" stroke="none" x="7331" y="9251" width="4" height="10" id="rect3504" />
+     </g>
+     <g id="g3509">
+      <path fill="none" stroke="#000000" id="Drawing_655_0" stroke-width="17" stroke-linejoin="round" d="m 7331,9349 h -27 v -188 h 57 v 188 z" />
+     </g>
+    </g>
+   </g>
+  </g>
+
+
+<rect x="1740" y="1740" width="1000" height="1180" fill="#eeeeee" /><rect x="650" y="3000" width="345" height="1500" fill="#eeeeee" /><rect x="3500" y="5260" width="1800" height="600" fill="#007826" /><g font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#111111" stroke="#f7f5f0" stroke-width="18" paint-order="stroke"><text x="8969" y="1191" font-size="185">USB</text><text x="9067" y="4553" font-size="185">USB</text><text x="8526" y="6572" font-size="185">Ethernet</text></g></svg>
+<text x="11200" y="570" class="panel-title">Raspberry Pi GPIO pinout</text>
+<text x="11200" y="785" class="panel-subtitle">Function and cable color for every pin · top of chart is the SD-card end</text>
+<text x="13000" y="1040" text-anchor="end" class="column-label">FUNCTION</text>
+<text x="13560" y="1040" text-anchor="middle" class="column-label">COLOR</text>
+<text x="14700" y="1040" text-anchor="middle" class="column-label">40-PIN HEADER</text>
+<text x="15920" y="1040" text-anchor="middle" class="column-label">COLOR</text>
+<text x="16370" y="1040" class="column-label">FUNCTION</text>
+<line x1="13070" y1="1080" x2="13070" y2="7380" stroke="#999999" stroke-opacity=".75" stroke-width="5" />
+<line x1="14050" y1="1080" x2="14050" y2="7380" stroke="#999999" stroke-opacity=".75" stroke-width="5" />
+<line x1="15330" y1="1080" x2="15330" y2="7380" stroke="#999999" stroke-opacity=".75" stroke-width="5" />
+<line x1="16290" y1="1080" x2="16290" y2="7380" stroke="#999999" stroke-opacity=".75" stroke-width="5" />
+<line x1="10940" y1="1460" x2="19660" y2="1460" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="1348" text-anchor="end" class="function">3v3 Power</text><rect class="chart-swatch" data-pin="1" x="13180" y="1270" width="74" height="74" rx="12" fill="#ffffff" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="1" x="13320" y="1347" fill="#111111">white</text><rect class="chart-pin" data-pin="1" x="14341" y="1226.0" width="158" height="158" rx="8" fill="#ffffff" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="1" x="14420" y="1339.0" text-anchor="middle" fill="#202020">1</text><circle class="chart-pin" data-pin="2" cx="14980" cy="1305.0" r="79" fill="#252525" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="2" x="14980" y="1339.0" text-anchor="middle" fill="#ffffff">2</text><rect class="chart-swatch" data-pin="2" x="15570" y="1270" width="74" height="74" rx="12" fill="#252525" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="2" x="15710" y="1347" fill="#111111">black</text><text x="16370" y="1348" class="function">5v Power</text><line x1="10940" y1="1770" x2="19660" y2="1770" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="1658" text-anchor="end" class="function">GPIO 2 (I2C1 SDA)</text><rect class="chart-swatch" data-pin="3" x="13180" y="1580" width="74" height="74" rx="12" fill="#8350a3" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="3" x="13320" y="1657" fill="#111111">purple</text><circle class="chart-pin" data-pin="3" cx="14420" cy="1615.0" r="79" fill="#8350a3" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="3" x="14420" y="1649.0" text-anchor="middle" fill="#ffffff">3</text><circle class="chart-pin" data-pin="4" cx="14980" cy="1615.0" r="79" fill="#a8aaad" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="4" x="14980" y="1649.0" text-anchor="middle" fill="#202020">4</text><rect class="chart-swatch" data-pin="4" x="15570" y="1580" width="74" height="74" rx="12" fill="#a8aaad" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="4" x="15710" y="1657" fill="#111111">gray</text><text x="16370" y="1658" class="function">5v Power</text><line x1="10940" y1="2080" x2="19660" y2="2080" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="1968" text-anchor="end" class="function">GPIO 3 (I2C1 SCL)</text><rect class="chart-swatch" data-pin="5" x="13180" y="1890" width="74" height="74" rx="12" fill="#329365" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="5" x="13320" y="1967" fill="#111111">green</text><circle class="chart-pin" data-pin="5" cx="14420" cy="1925.0" r="79" fill="#329365" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="5" x="14420" y="1959.0" text-anchor="middle" fill="#ffffff">5</text><circle class="chart-pin" data-pin="6" cx="14980" cy="1925.0" r="79" fill="#2676bd" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="6" x="14980" y="1959.0" text-anchor="middle" fill="#ffffff">6</text><rect class="chart-swatch" data-pin="6" x="15570" y="1890" width="74" height="74" rx="12" fill="#2676bd" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="6" x="15710" y="1967" fill="#111111">blue</text><text x="16370" y="1968" class="function">Ground</text><line x1="10940" y1="2390" x2="19660" y2="2390" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="2278" text-anchor="end" class="function">GPIO 4 (GPCLK0)</text><rect class="chart-swatch" data-pin="7" x="13180" y="2200" width="74" height="74" rx="12" fill="#ef8a32" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="7" x="13320" y="2277" fill="#111111">orange</text><circle class="chart-pin" data-pin="7" cx="14420" cy="2235.0" r="79" fill="#ef8a32" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="7" x="14420" y="2269.0" text-anchor="middle" fill="#202020">7</text><circle class="chart-pin" data-pin="8" cx="14980" cy="2235.0" r="79" fill="#e4cb3f" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="8" x="14980" y="2269.0" text-anchor="middle" fill="#202020">8</text><rect class="chart-swatch" data-pin="8" x="15570" y="2200" width="74" height="74" rx="12" fill="#e4cb3f" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="8" x="15710" y="2277" fill="#111111">yellow</text><text x="16370" y="2278" class="function">GPIO 14 (UART0 TX)</text><line x1="10940" y1="2700" x2="19660" y2="2700" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="2588" text-anchor="end" class="function">Ground</text><rect class="chart-swatch" data-pin="9" x="13180" y="2510" width="74" height="74" rx="12" fill="#80563d" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="9" x="13320" y="2587" fill="#111111">brown</text><circle class="chart-pin" data-pin="9" cx="14420" cy="2545.0" r="79" fill="#80563d" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="9" x="14420" y="2579.0" text-anchor="middle" fill="#ffffff">9</text><circle class="chart-pin" data-pin="10" cx="14980" cy="2545.0" r="79" fill="#ce4c4c" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="10" x="14980" y="2579.0" text-anchor="middle" fill="#ffffff">10</text><rect class="chart-swatch" data-pin="10" x="15570" y="2510" width="74" height="74" rx="12" fill="#ce4c4c" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="10" x="15710" y="2587" fill="#111111">red</text><text x="16370" y="2588" class="function">GPIO 15 (UART0 RX)</text><line x1="10940" y1="3010" x2="19660" y2="3010" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="2898" text-anchor="end" class="function">GPIO 17</text><rect class="chart-swatch" data-pin="11" x="13180" y="2820" width="74" height="74" rx="12" fill="#ffffff" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="11" x="13320" y="2897" fill="#111111">white</text><circle class="chart-pin" data-pin="11" cx="14420" cy="2855.0" r="79" fill="#ffffff" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="11" x="14420" y="2889.0" text-anchor="middle" fill="#202020">11</text><circle class="chart-pin" data-pin="12" cx="14980" cy="2855.0" r="79" fill="#252525" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="12" x="14980" y="2889.0" text-anchor="middle" fill="#ffffff">12</text><rect class="chart-swatch" data-pin="12" x="15570" y="2820" width="74" height="74" rx="12" fill="#252525" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="12" x="15710" y="2897" fill="#111111">black</text><text x="16370" y="2898" class="function">GPIO 18 (PCM CLK)</text><line x1="10940" y1="3320" x2="19660" y2="3320" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="3208" text-anchor="end" class="function">GPIO 27</text><rect class="chart-swatch" data-pin="13" x="13180" y="3130" width="74" height="74" rx="12" fill="#8350a3" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="13" x="13320" y="3207" fill="#111111">purple</text><circle class="chart-pin" data-pin="13" cx="14420" cy="3165.0" r="79" fill="#8350a3" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="13" x="14420" y="3199.0" text-anchor="middle" fill="#ffffff">13</text><circle class="chart-pin" data-pin="14" cx="14980" cy="3165.0" r="79" fill="#a8aaad" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="14" x="14980" y="3199.0" text-anchor="middle" fill="#202020">14</text><rect class="chart-swatch" data-pin="14" x="15570" y="3130" width="74" height="74" rx="12" fill="#a8aaad" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="14" x="15710" y="3207" fill="#111111">gray</text><text x="16370" y="3208" class="function">Ground</text><line x1="10940" y1="3630" x2="19660" y2="3630" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="3518" text-anchor="end" class="function">GPIO 22</text><rect class="chart-swatch" data-pin="15" x="13180" y="3440" width="74" height="74" rx="12" fill="#329365" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="15" x="13320" y="3517" fill="#111111">green</text><circle class="chart-pin" data-pin="15" cx="14420" cy="3475.0" r="79" fill="#329365" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="15" x="14420" y="3509.0" text-anchor="middle" fill="#ffffff">15</text><circle class="chart-pin" data-pin="16" cx="14980" cy="3475.0" r="79" fill="#2676bd" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="16" x="14980" y="3509.0" text-anchor="middle" fill="#ffffff">16</text><rect class="chart-swatch" data-pin="16" x="15570" y="3440" width="74" height="74" rx="12" fill="#2676bd" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="16" x="15710" y="3517" fill="#111111">blue</text><text x="16370" y="3518" class="function">GPIO 23</text><line x1="10940" y1="3940" x2="19660" y2="3940" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="3828" text-anchor="end" class="function">3v3 Power</text><rect class="chart-swatch" data-pin="17" x="13180" y="3750" width="74" height="74" rx="12" fill="#ef8a32" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="17" x="13320" y="3827" fill="#111111">orange</text><circle class="chart-pin" data-pin="17" cx="14420" cy="3785.0" r="79" fill="#ef8a32" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="17" x="14420" y="3819.0" text-anchor="middle" fill="#202020">17</text><circle class="chart-pin" data-pin="18" cx="14980" cy="3785.0" r="79" fill="#e4cb3f" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="18" x="14980" y="3819.0" text-anchor="middle" fill="#202020">18</text><rect class="chart-swatch" data-pin="18" x="15570" y="3750" width="74" height="74" rx="12" fill="#e4cb3f" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="18" x="15710" y="3827" fill="#111111">yellow</text><text x="16370" y="3828" class="function">GPIO 24</text><line x1="10940" y1="4250" x2="19660" y2="4250" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="4138" text-anchor="end" class="function">GPIO 10 (SPI0 MOSI)</text><rect class="chart-swatch" data-pin="19" x="13180" y="4060" width="74" height="74" rx="12" fill="#80563d" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="19" x="13320" y="4137" fill="#111111">brown</text><circle class="chart-pin" data-pin="19" cx="14420" cy="4095.0" r="79" fill="#80563d" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="19" x="14420" y="4129.0" text-anchor="middle" fill="#ffffff">19</text><circle class="chart-pin" data-pin="20" cx="14980" cy="4095.0" r="79" fill="#ce4c4c" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="20" x="14980" y="4129.0" text-anchor="middle" fill="#ffffff">20</text><rect class="chart-swatch" data-pin="20" x="15570" y="4060" width="74" height="74" rx="12" fill="#ce4c4c" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="20" x="15710" y="4137" fill="#111111">red</text><text x="16370" y="4138" class="function">Ground</text><line x1="10940" y1="4560" x2="19660" y2="4560" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="4448" text-anchor="end" class="function">GPIO 9 (SPI0 MISO)</text><rect class="chart-swatch" data-pin="21" x="13180" y="4370" width="74" height="74" rx="12" fill="#ffffff" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="21" x="13320" y="4447" fill="#111111">white</text><circle class="chart-pin" data-pin="21" cx="14420" cy="4405.0" r="79" fill="#ffffff" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="21" x="14420" y="4439.0" text-anchor="middle" fill="#202020">21</text><circle class="chart-pin" data-pin="22" cx="14980" cy="4405.0" r="79" fill="#252525" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="22" x="14980" y="4439.0" text-anchor="middle" fill="#ffffff">22</text><rect class="chart-swatch" data-pin="22" x="15570" y="4370" width="74" height="74" rx="12" fill="#252525" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="22" x="15710" y="4447" fill="#111111">black</text><text x="16370" y="4448" class="function">GPIO 25</text><line x1="10940" y1="4870" x2="19660" y2="4870" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="4758" text-anchor="end" class="function">GPIO 11 (SPI0 SCLK)</text><rect class="chart-swatch" data-pin="23" x="13180" y="4680" width="74" height="74" rx="12" fill="#8350a3" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="23" x="13320" y="4757" fill="#111111">purple</text><circle class="chart-pin" data-pin="23" cx="14420" cy="4715.0" r="79" fill="#8350a3" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="23" x="14420" y="4749.0" text-anchor="middle" fill="#ffffff">23</text><circle class="chart-pin" data-pin="24" cx="14980" cy="4715.0" r="79" fill="#a8aaad" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="24" x="14980" y="4749.0" text-anchor="middle" fill="#202020">24</text><rect class="chart-swatch" data-pin="24" x="15570" y="4680" width="74" height="74" rx="12" fill="#a8aaad" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="24" x="15710" y="4757" fill="#111111">gray</text><text x="16370" y="4758" class="function">GPIO 8 (SPI0 CE0)</text><line x1="10940" y1="5180" x2="19660" y2="5180" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="5068" text-anchor="end" class="function">Ground</text><rect class="chart-swatch" data-pin="25" x="13180" y="4990" width="74" height="74" rx="12" fill="#329365" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="25" x="13320" y="5067" fill="#111111">green</text><circle class="chart-pin" data-pin="25" cx="14420" cy="5025.0" r="79" fill="#329365" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="25" x="14420" y="5059.0" text-anchor="middle" fill="#ffffff">25</text><circle class="chart-pin" data-pin="26" cx="14980" cy="5025.0" r="79" fill="#2676bd" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="26" x="14980" y="5059.0" text-anchor="middle" fill="#ffffff">26</text><rect class="chart-swatch" data-pin="26" x="15570" y="4990" width="74" height="74" rx="12" fill="#2676bd" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="26" x="15710" y="5067" fill="#111111">blue</text><text x="16370" y="5068" class="function">GPIO 7 (SPI0 CE1)</text><line x1="10940" y1="5490" x2="19660" y2="5490" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="5378" text-anchor="end" class="function">GPIO 0 (EEPROM SDA)</text><rect class="chart-swatch" data-pin="27" x="13180" y="5300" width="74" height="74" rx="12" fill="#ef8a32" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="27" x="13320" y="5377" fill="#111111">orange</text><circle class="chart-pin" data-pin="27" cx="14420" cy="5335.0" r="79" fill="#ef8a32" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="27" x="14420" y="5369.0" text-anchor="middle" fill="#202020">27</text><circle class="chart-pin" data-pin="28" cx="14980" cy="5335.0" r="79" fill="#e4cb3f" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="28" x="14980" y="5369.0" text-anchor="middle" fill="#202020">28</text><rect class="chart-swatch" data-pin="28" x="15570" y="5300" width="74" height="74" rx="12" fill="#e4cb3f" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="28" x="15710" y="5377" fill="#111111">yellow</text><text x="16370" y="5378" class="function">GPIO 1 (EEPROM SCL)</text><line x1="10940" y1="5800" x2="19660" y2="5800" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="5688" text-anchor="end" class="function">GPIO 5</text><rect class="chart-swatch" data-pin="29" x="13180" y="5610" width="74" height="74" rx="12" fill="#80563d" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="29" x="13320" y="5687" fill="#111111">brown</text><circle class="chart-pin" data-pin="29" cx="14420" cy="5645.0" r="79" fill="#80563d" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="29" x="14420" y="5679.0" text-anchor="middle" fill="#ffffff">29</text><circle class="chart-pin" data-pin="30" cx="14980" cy="5645.0" r="79" fill="#ce4c4c" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="30" x="14980" y="5679.0" text-anchor="middle" fill="#ffffff">30</text><rect class="chart-swatch" data-pin="30" x="15570" y="5610" width="74" height="74" rx="12" fill="#ce4c4c" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="30" x="15710" y="5687" fill="#111111">red</text><text x="16370" y="5688" class="function">Ground</text><line x1="10940" y1="6110" x2="19660" y2="6110" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="5998" text-anchor="end" class="function">GPIO 6</text><rect class="chart-swatch" data-pin="31" x="13180" y="5920" width="74" height="74" rx="12" fill="#ffffff" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="31" x="13320" y="5997" fill="#111111">white</text><circle class="chart-pin" data-pin="31" cx="14420" cy="5955.0" r="79" fill="#ffffff" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="31" x="14420" y="5989.0" text-anchor="middle" fill="#202020">31</text><circle class="chart-pin" data-pin="32" cx="14980" cy="5955.0" r="79" fill="#252525" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="32" x="14980" y="5989.0" text-anchor="middle" fill="#ffffff">32</text><rect class="chart-swatch" data-pin="32" x="15570" y="5920" width="74" height="74" rx="12" fill="#252525" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="32" x="15710" y="5997" fill="#111111">black</text><text x="16370" y="5998" class="function">GPIO 12 (PWM0)</text><line x1="10940" y1="6420" x2="19660" y2="6420" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="6308" text-anchor="end" class="function">GPIO 13 (PWM1)</text><rect class="chart-swatch" data-pin="33" x="13180" y="6230" width="74" height="74" rx="12" fill="#8350a3" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="33" x="13320" y="6307" fill="#111111">purple</text><circle class="chart-pin" data-pin="33" cx="14420" cy="6265.0" r="79" fill="#8350a3" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="33" x="14420" y="6299.0" text-anchor="middle" fill="#ffffff">33</text><circle class="chart-pin" data-pin="34" cx="14980" cy="6265.0" r="79" fill="#a8aaad" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="34" x="14980" y="6299.0" text-anchor="middle" fill="#202020">34</text><rect class="chart-swatch" data-pin="34" x="15570" y="6230" width="74" height="74" rx="12" fill="#a8aaad" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="34" x="15710" y="6307" fill="#111111">gray</text><text x="16370" y="6308" class="function">Ground</text><line x1="10940" y1="6730" x2="19660" y2="6730" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="6618" text-anchor="end" class="function">GPIO 19 (PCM FS)</text><rect class="chart-swatch" data-pin="35" x="13180" y="6540" width="74" height="74" rx="12" fill="#329365" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="35" x="13320" y="6617" fill="#111111">green</text><circle class="chart-pin" data-pin="35" cx="14420" cy="6575.0" r="79" fill="#329365" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="35" x="14420" y="6609.0" text-anchor="middle" fill="#ffffff">35</text><circle class="chart-pin" data-pin="36" cx="14980" cy="6575.0" r="79" fill="#2676bd" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="36" x="14980" y="6609.0" text-anchor="middle" fill="#ffffff">36</text><rect class="chart-swatch" data-pin="36" x="15570" y="6540" width="74" height="74" rx="12" fill="#2676bd" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="36" x="15710" y="6617" fill="#111111">blue</text><text x="16370" y="6618" class="function">GPIO 16</text><line x1="10940" y1="7040" x2="19660" y2="7040" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="6928" text-anchor="end" class="function">GPIO 26</text><rect class="chart-swatch" data-pin="37" x="13180" y="6850" width="74" height="74" rx="12" fill="#ef8a32" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="37" x="13320" y="6927" fill="#111111">orange</text><circle class="chart-pin" data-pin="37" cx="14420" cy="6885.0" r="79" fill="#ef8a32" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="37" x="14420" y="6919.0" text-anchor="middle" fill="#202020">37</text><circle class="chart-pin" data-pin="38" cx="14980" cy="6885.0" r="79" fill="#e4cb3f" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="38" x="14980" y="6919.0" text-anchor="middle" fill="#202020">38</text><rect class="chart-swatch" data-pin="38" x="15570" y="6850" width="74" height="74" rx="12" fill="#e4cb3f" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="38" x="15710" y="6927" fill="#111111">yellow</text><text x="16370" y="6928" class="function">GPIO 20 (PCM DIN)</text><line x1="10940" y1="7350" x2="19660" y2="7350" stroke="#999999" stroke-opacity=".75" stroke-width="5" /><text x="13000" y="7238" text-anchor="end" class="function">Ground</text><rect class="chart-swatch" data-pin="39" x="13180" y="7160" width="74" height="74" rx="12" fill="#80563d" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="39" x="13320" y="7237" fill="#111111">brown</text><circle class="chart-pin" data-pin="39" cx="14420" cy="7195.0" r="79" fill="#80563d" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="39" x="14420" y="7229.0" text-anchor="middle" fill="#ffffff">39</text><circle class="chart-pin" data-pin="40" cx="14980" cy="7195.0" r="79" fill="#ce4c4c" stroke="#f5f2e4" stroke-width="9" /><text class="chart-number" data-pin="40" x="14980" y="7229.0" text-anchor="middle" fill="#ffffff">40</text><rect class="chart-swatch" data-pin="40" x="15570" y="7160" width="74" height="74" rx="12" fill="#ce4c4c" stroke="#e6eadc" stroke-width="5" /><text class="chart-color" data-pin="40" x="15710" y="7237" fill="#111111">red</text><text x="16370" y="7238" class="function">GPIO 21 (PCM DOUT)</text>
+<text x="11200" y="7745" class="source-note">Board drawing: Efa · Wikimedia Commons · CC BY-SA 4.0 · adapted; GPIO functions: pinout.xyz</text>
+</svg>
