@@ -1,0 +1,7 @@
+[Unit]
+Description=Display a random Inky photoframe image
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documents/Projects/inky_photoframe
+ExecStart=%h/Documents/Projects/inky_photoframe/.venv/bin/inky-photoframe slideshow %h/Pictures/photoframe/converted

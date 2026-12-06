@@ -1,0 +1,8 @@
+[Unit]
+Description=Batch process photos for the Inky photoframe
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Documents/Projects/inky_photoframe
+Environment=PATH=/home/linuxbrew/.linuxbrew/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=%h/Documents/Projects/inky_photoframe/scripts/convert-photos.sh --jobs 2

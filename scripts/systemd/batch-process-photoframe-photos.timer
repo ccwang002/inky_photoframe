@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the Inky photoframe photo batch every day at 2 AM
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+Unit=batch-process-photoframe-photos.service
+
+[Install]
+WantedBy=timers.target

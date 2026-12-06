@@ -1,0 +1,10 @@
+[Unit]
+Description=Display a random Inky photoframe image every 30 minutes
+
+[Timer]
+OnCalendar=*:0/30
+Persistent=true
+Unit=refresh-photoframe-slideshow.service
+
+[Install]
+WantedBy=timers.target
