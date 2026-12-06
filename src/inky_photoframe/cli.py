@@ -105,30 +105,45 @@ def _slideshow_main(argv: list[str]) -> None:
         for path in folder.iterdir()
         if path.is_file() and path.suffix.lower() == ".png"
     )
-    matching_images: list[Path] = []
-    valid_png_count = 0
-    for path in png_files:
+    candidates = random.Random(args.random_seed).sample(
+        png_files,
+        k=min(3, len(png_files)),
+    )
+    print(
+        f"... found {len(png_files)} PNG file(s); checking up to "
+        f"{len(candidates)} random candidate(s)."
+    )
+
+    selected_image: Path | None = None
+    attempts = 0
+    for path in candidates:
+        attempts += 1
         try:
             with Image.open(path) as image:
                 if image.format != "PNG":
                     continue
                 width, height = image.size
                 image.verify()
-                valid_png_count += 1
-                if min_width <= width <= max_width and min_height <= height <= max_height:
-                    matching_images.append(path)
-        except (OSError, ValueError):
+                if not (
+                    min_width <= width <= max_width
+                    and min_height <= height <= max_height
+                ):
+                    continue
+        except (EOFError, OSError, SyntaxError, ValueError):
             continue
 
-    print(
-        f"... found {valid_png_count} PNG image(s); {len(matching_images)} match "
-        f"the {DISPLAY_TARGET_SIZE[0]}x{DISPLAY_TARGET_SIZE[1]} target dimensions "
-        f"(±{DISPLAY_SIZE_TOLERANCE:.0%})."
-    )
-    if not matching_images:
-        parser.error(f"no PNG images in {folder} match the target size range")
+        selected_image = path
+        break
 
-    selected_image = random.Random(args.random_seed).choice(matching_images)
+    if selected_image is None:
+        parser.error(
+            f"no valid PNG image in {folder} matched the "
+            f"{DISPLAY_TARGET_SIZE[0]}x{DISPLAY_TARGET_SIZE[1]} target dimensions "
+            f"(±{DISPLAY_SIZE_TOLERANCE:.0%}) after checking {attempts} "
+            "random candidate(s)"
+        )
+
+    print(f"... checked {attempts} random candidate(s).")
     print(f"Selected image: {selected_image.name}")
     _show_image(selected_image, parser)
 
